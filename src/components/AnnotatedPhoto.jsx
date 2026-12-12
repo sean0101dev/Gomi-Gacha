@@ -27,9 +27,10 @@ export function AnnotatedPhoto({ src, width, height, items = [], activeId, onSel
           '--cat': categoryMeta(item.category).color }}
         aria-label={`${index + 1}. ${label}`} aria-pressed={item.id === activeId}
         onClick={() => onSelect?.(item.id)}>
-        <span className="box__tag" aria-hidden="true"><b>{index + 1}</b>{label}</span>
+        <span className="box__tag" aria-hidden="true">
+          <b>{index + 1}</b><span className="box__name">{label}</span>
+        </span>
       </button>;
     })}
-    {loading && <div className="annotated-photo__scan" aria-hidden="true"><span /></div>}
   </figure>;
 }

@@ -5,7 +5,7 @@ import './camera.css';
 
 /** onCapture receives { blob, width, height, capturedAt }; no recognition is performed here.
  * onReset lets the host clear results and cancel any future recognition request. */
-export function CameraCapture({ onCapture, onReset, renderResults, captureOptions }) {
+export function CameraCapture({ onCapture, onReset, renderResults, captureOptions, idleHint, hideResults = false }) {
   const [phase, setPhase] = useState('idle');
   const [message, setMessage] = useState('');
   const [photo, setPhoto] = useState(null);
@@ -165,20 +165,25 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
       </div>
       {frozen && <img src={photo.url} alt="Captured items for this scan" />}
       {['idle', 'error', 'requesting'].includes(phase) && <div className="camera-capture__overlay">
+        <svg className="camera-capture__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+          <path d="M17 13l3-5h8l3 5h7a4 4 0 014 4v20a4 4 0 01-4 4H10a4 4 0 01-4-4V17a4 4 0 014-4z" />
+          <circle cx="24" cy="27" r="8" />
+          <path d="M34 19h2" />
+        </svg>
         <p>{pending ? 'Waiting for camera…' : phase === 'error' ? 'Camera unavailable' : 'Ready when you are'}</p>
-        <span>{pending ? 'Allow camera access when your browser asks.' : 'Your photo stays on this device in this prototype.'}</span>
+        <span>{pending ? 'Allow camera access when your browser asks.' : (idleHint ?? 'Your photo stays on this device in this prototype.')}</span>
       </div>}
       {(phase === 'live' || frozen) && <span className="camera-capture__badge">{frozen ? 'Captured photo' : 'Live view'}</span>}
     </div>
     <p className="camera-capture__status" role="status" aria-live="polite">
-      {message || (frozen ? 'Photo captured. Recognition is not connected yet.' : phase === 'live' ? 'Fit one or more whole items inside the square, with a little space around them.' : phase === 'capturing' ? 'Capturing photo…' : pending ? 'Waiting for permission or a live camera frame.' : 'Open the camera to begin.')}
+      {message || (frozen ? 'Photo captured. Recognition is not connected yet.' : phase === 'live' ? 'Fit one or more whole items inside the square, with a little space around them.' : phase === 'capturing' ? 'Capturing photo…' : pending ? 'Waiting for permission or a live camera frame.' : hideResults ? '' : 'Open the camera to begin.')}
     </p>
     <div className="camera-capture__actions">
       {frozen ? <button onClick={reset}>Scan again</button> : pending ? <button onClick={() => { release(); setPhase('idle'); }}>Cancel</button> : phase === 'live' || phase === 'capturing' ? <button onClick={scan} disabled={phase !== 'live' || !guide}>{phase === 'capturing' ? 'Capturing…' : 'Scan'}</button> : <button onClick={openCamera}>{phase === 'error' ? 'Try camera again' : 'Open camera'}</button>}
     </div>
-    <section className="camera-capture__results" aria-label="Results">
+    {!hideResults && <section className="camera-capture__results" aria-label="Results">
       <h2>Results</h2>
       {frozen && renderResults ? renderResults(photo) : <p>{frozen ? 'This photo is ready for a future identification service. No items have been identified.' : 'Capture a photo to prepare a scan.'}</p>}
-    </section>
+    </section>}
   </section>;
 }

@@ -43,14 +43,15 @@ export const ItemCard = forwardRef(function ItemCard({ item, index, open, onTogg
       <button type="button" aria-expanded={open} aria-controls={bodyId} onClick={onToggle}>
         <span className="item-card__num" aria-hidden="true">{index + 1}</span>
         <span className="item-card__title">
-          <strong>{itemLabel(item, lang)}</strong>
+          <strong>{itemLabel(item, lang)}</strong>{' '}
           <span className="chip">{pick(meta.name, lang)}</span>
         </span>
         {low && <span className="badge-warn">{t('item.lowConfidence')}</span>}
         <span className="item-card__chevron" aria-hidden="true" />
       </button>
     </h3>
-    <div id={bodyId} className="item-card__body" hidden={!open}>
+    <div id={bodyId} className="item-card__disclosure" aria-hidden={!open} inert={!open ? true : undefined}>
+    <div className="item-card__body">
       <dl className="facts">
         <div><dt>{t('item.sortAs')}</dt><dd><strong>{pick(meta.name, lang)}</strong><span>{pick(meta.how, lang)}</span></dd></div>
         <div><dt>{t('item.confidence')}</dt><dd><ConfidenceMeter value={item.confidence} low={low} /></dd></div>
@@ -84,6 +85,7 @@ export const ItemCard = forwardRef(function ItemCard({ item, index, open, onTogg
           {item.rule.putOutBy && <p>{t('item.putOutBy', { time: item.rule.putOutBy })}</p>}
         </> : <p>{t('item.noSchedule')}</p>}
       </section>
+    </div>
     </div>
   </li>;
 });

@@ -5,7 +5,7 @@ import { SUPPORTED_LANGS } from '../i18n/strings.js';
 /** EN | 日本語 segmented toggle. Both labels are always shown in their own language. */
 export function LanguageToggle() {
   const { lang, setLang, t } = useLanguage();
-  return <div className="lang-toggle" role="group" aria-label={t('language.group')}>
+  return <div className="lang-toggle" data-lang={lang} role="group" aria-label={t('language.group')}>
     {SUPPORTED_LANGS.map(code => <button key={code} type="button" lang={code}
       aria-pressed={lang === code} onClick={() => setLang(code)}>
       {t(`language.${code}`)}
@@ -19,7 +19,7 @@ export function TopBar({ onBack, backLabel }) {
   return <div className="top-bar">
     {onBack
       ? <button type="button" className="top-bar__back" onClick={onBack}>
-          <span aria-hidden="true">‹</span> {backLabel}
+          <span className="top-bar__back-icon" aria-hidden="true" />{backLabel}
         </button>
       : <span className="top-bar__brand"><span className="top-bar__logo" aria-hidden="true" />{t('appName')}</span>}
     <LanguageToggle />

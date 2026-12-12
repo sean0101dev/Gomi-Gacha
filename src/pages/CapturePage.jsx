@@ -42,7 +42,7 @@ export function CapturePage({ ward, onSubmit }) {
       <p className="lead">{t('capture.lead')}</p>
     </header>
 
-    <CameraCapture onCapture={captured => onSubmit({ ...captured, source: 'camera' })} />
+    <CameraCapture hideResults idleHint={t('capture.cameraHint')} onCapture={captured => onSubmit({ ...captured, source: 'camera' })} />
 
     <div className="divider"><span>{t('capture.divider')}</span></div>
 
@@ -53,6 +53,7 @@ export function CapturePage({ ward, onSubmit }) {
         <strong>{busy ? t('capture.preparing') : t('capture.upload')}</strong>
         <span>{t('capture.uploadHint')}</span>
       </span>
+      <span className="upload-button__arrow" aria-hidden="true" />
     </label>
     {error && <p className="form-error" role="alert">{error}</p>}
 

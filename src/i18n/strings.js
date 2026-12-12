@@ -13,7 +13,8 @@ export const strings = {
     capture: {
       eyebrow: 'Sorting rules for {ward}',
       title: 'Snap your trash.',
-      lead: 'Take a photo of one or more items. We’ll point out each one and show how to sort it.',
+      lead: 'Photograph one or more items to see how to sort each one.',
+      cameraHint: 'Keep each item fully inside the square.',
       divider: 'or',
       upload: 'Choose a photo',
       uploadHint: 'From your camera roll or files',
@@ -59,7 +60,8 @@ export const strings = {
     capture: {
       eyebrow: '{ward}の分別ルール',
       title: 'ごみを撮ってみよう。',
-      lead: 'ごみを1つ以上撮影してください。それぞれのごみを見つけて、分け方を表示します。',
+      lead: 'ごみを撮影すると、一つひとつの分け方がわかります。まとめて撮っても大丈夫です。',
+      cameraHint: 'ごみ全体が四角い枠に収まるようにしてください。',
       divider: 'または',
       upload: '写真を選ぶ',
       uploadHint: 'カメラロールやファイルから',
