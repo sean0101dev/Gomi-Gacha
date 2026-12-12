@@ -1,8 +1,23 @@
 import { test, expect } from '@playwright/test';
 
+async function stubAnalyzeRequest(page) {
+  const requests = [];
+  await page.route('**/api/v1/analyze', async route => {
+    requests.push(route.request().postDataBuffer());
+    await route.fulfill({ contentType: 'application/json', body: JSON.stringify({
+      municipality: 'Nakano City, Tokyo', catalog_version: 'browser-test', item_number: 1,
+      items: [{ id: 'item-1', status: 'identified', name: 'Integration PET bottle',
+        sorting_category: 'PET bottle collection', preparation: ['Remove the label and cap.'],
+        identification_confidence: 0.91, bbox: [0.1, 0.1, 0.6, 0.9] }],
+    }) });
+  });
+  return requests;
+}
+
 // Host integration complements the unchanged patterned-pixel component coverage.
 test('App uses the exact camera JPEG for results, releases tracks, and can take another photo', async ({ page }) => {
   const errors = [];
+  const requests = await stubAnalyzeRequest(page);
   page.on('pageerror', e => errors.push(e.message));
   await page.addInitScript(() => {
     const getMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
@@ -42,7 +57,10 @@ test('App uses the exact camera JPEG for results, releases tracks, and can take 
   expect(result).toMatchObject({ sameBlob: true, sameBytes: true, stopped: true, type: 'image/jpeg', height: result.width });
   expect(result.width).toBeGreaterThan(0);
   expect(result.width).toBeLessThanOrEqual(1024);
-  await expect(page.getByText('4 items found')).toBeVisible();
+  await expect(page.getByText('1 item found')).toBeVisible();
+  expect(requests).toHaveLength(1);
+  expect(requests[0].toString('latin1')).toContain('name="region_id"');
+  expect(requests[0].toString('latin1')).toContain('JP-131148');
   await page.getByRole('button', { name: 'New photo', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Open camera', exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Open camera', exact: true }).click();
@@ -92,6 +110,7 @@ test('narrow screen, reduced motion, language and rapid item selection remain us
 });
 
 test('file input recovers from an unreadable image and submits a valid photo', async ({ page }) => {
+  await stubAnalyzeRequest(page);
   await page.goto('/');
   const input = page.locator('input[type=file]');
   await input.setInputFiles({ name: 'broken.png', mimeType: 'image/png', buffer: Buffer.from('not an image') });
@@ -99,7 +118,7 @@ test('file input recovers from an unreadable image and submits a valid photo', a
   await expect(input).toBeEnabled();
   await input.setInputFiles('src/assets/sample-trash.svg');
   await expect(page.getByAltText('Your photo with the detected items outlined')).toBeVisible();
-  await expect(page.getByText('4 items found')).toBeVisible();
+  await expect(page.getByText('1 item found')).toBeVisible();
 });
 
 test('denied camera leaves upload available and supports a retry', async ({ page }) => {

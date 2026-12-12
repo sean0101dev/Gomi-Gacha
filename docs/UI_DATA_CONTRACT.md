@@ -7,16 +7,16 @@ Owner: Design (UI). Code source of truth: `src/api/contract.js` (JSDoc types + `
 ```
 CapturePage ──(camera / file / sample)──▶ App.submit({ blob, width, height, source })
 App ──▶ analyzeImage(blob, { wardId })  (src/api/analyze.js)
-      ├─ no VITE_API_BASE_URL → mock data (src/api/mockResponse.js)
-      └─ VITE_API_BASE_URL set → POST {base}/analyze  (multipart: image, ward)
+      ├─ camera / upload → POST /api/v1/analyze (multipart: image, region_id)
+      └─ explicit sample / ?mock=… → mock data (src/api/mockResponse.js)
 ResultsPage ◀── { status: 'loading' | 'ready' | 'error', data }
 ```
 
-**App teammate:** to go live, create `.env.local` with `VITE_API_BASE_URL=http://<backend>:<port>` and restart `npm run dev`. If the endpoint or field names differ, change only `analyzeImage` (request) or `normalizeResponse` (response mapping). The components don't need to change.
+Local development proxies `/api` to `GOMI_API_TARGET` (copy `.env.example` to `.env.local` to override it), so an HTTPS frontend does not make mixed-content requests to the HTTP backend. `src/api/analyze.js` maps the backend's `municipality`, `sorting_category`, `preparation`, `identification_confidence` and `[x1, y1, x2, y2]` bounding boxes to the normalized shape below. A production host must provide the same `/api` proxy or configure an HTTPS `VITE_API_BASE_URL`.
 
 Preview UI states with a URL param: `?mock=empty`, `?mock=error` (also forces mock data).
 
-## Response (what Backend returns)
+## Normalized response (what the UI consumes)
 
 ```json
 {

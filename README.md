@@ -15,13 +15,13 @@ npm run dev
 
 Open the URL printed by Vite and choose **Try with a sample photo** to see the annotated photo and item cards. Switch between English and Japanese from the top bar. The sample always uses mock results with illustrative collection days.
 
-You can also upload a photo or use the camera. The camera captures the square inside the guide and shows a preview with **Retake** and **Scan**. For a phone on your local network, run `npm run dev:https` and follow the [phone camera setup](docs/CAMERA_CAPTURE.md#iphone-15--chrome-local-https).
+You can also upload a photo or use the camera. The camera captures the square inside the guide as a JPEG and shows a preview with **Retake** and **Scan**. **Scan** submits the preview for analysis. For a phone on your local network, run `npm run dev:https` and follow the [phone camera setup](docs/CAMERA_CAPTURE.md#iphone-15--chrome-local-https).
 
 ## Run the backend
 
 The [FastAPI setup guide](backend/README.md) covers the API, mock mode, live recognition with Nebius, and optional PostgreSQL. Test the backend directly through Swagger or a multipart upload.
 
-The web app defaults to mock analysis. Connecting it to the Phase 1 backend still requires a response adapter. The [UI response format](docs/UI_DATA_CONTRACT.md) uses `category`, `label`, and object-shaped photo boxes. The [Phase 1 API contract](docs/reference/nakano/phase-one-contract.json) returns `sorting_category`, `name`, and coordinate arrays.
+Camera and uploaded photos call the backend through Vite's same-origin `/api` proxy. Copy `.env.example` to `.env.local` and set `GOMI_API_TARGET` to the backend URL if you need to override the default. The frontend adapter maps the [Phase 1 API response](docs/reference/nakano/phase-one-contract.json) to the [UI data contract](docs/UI_DATA_CONTRACT.md), which also covers deployment.
 
 ## Verify locally
 
@@ -30,7 +30,11 @@ npm test
 npm run build
 ```
 
-See the [camera guide](docs/CAMERA_CAPTURE.md#verification) for browser tests and the [backend guide](backend/README.md#tests) for API tests.
+See the [camera guide](docs/CAMERA_CAPTURE.md#verification) for browser tests and the [backend guide](backend/README.md#tests) for API tests. With the preview running and the configured team backend reachable, you can also run the live Nebius and PostgreSQL check.
+
+```sh
+LIVE_BACKEND=1 PLAYWRIGHT_CHANNEL=chrome npm run test:browser -- tests/browser/live-backend.spec.js
+```
 
 ## Project references
 
