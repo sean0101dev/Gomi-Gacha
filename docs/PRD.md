@@ -1,10 +1,10 @@
-# BinSense Hackathon PRD
+# Gomi Gacha Hackathon PRD
 
-BinSense helps residents of Nakano City, Tokyo, sort household waste from a phone photo. In Phase 1, a person can photograph one or more items and see what each item is, how to dispose of it under Nakano City rules, and any special instructions that apply.
+Gomi Gacha helps residents of Nakano City, Tokyo, sort household waste from a phone photo. In Phase 1, a person can photograph one or more items and see what each item is, how to dispose of it under Nakano City rules, and any special instructions that apply.
 
 # Applied AI Hackathon Tokyo
 
-+81Builders is hosting a one-day build in Shinjuku on December 12, 2026. The event asks teams to make an AI tool that helps a real person do a real task. The published team size is two to four, so the four-person BinSense team fits. [Organizer’s event page](https://luma.com/zw9ciuhc)
++81Builders is hosting a one-day build in Shinjuku on December 12, 2026. The event asks teams to make an AI tool that helps a real person do a real task. The published team size is two to four, so the four-person Gomi Gacha team fits. [Organizer’s event page](https://luma.com/zw9ciuhc)
 
 - **10:30 JST** · Building begins.
 
@@ -178,7 +178,7 @@ The targets below assume the team is lining up the build around noon JST. If a c
 
 # Starting point
 
-The existing BinSense mockup illustrates how to show one photo with separate item results. Nakano City already offers an app with an item dictionary and collection reminders, plus an AI chatbot documented for text questions. The proposed demo shows the value of identifying and sorting several items from one photo. [Nakano sorting app](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/bunbetsu-app.html) · [Nakano chatbot](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/chatbot.html)
+The existing Gomi Gacha mockup illustrates how to show one photo with separate item results. Nakano City already offers an app with an item dictionary and collection reminders, plus an AI chatbot documented for text questions. The proposed demo shows the value of identifying and sorting several items from one photo. [Nakano sorting app](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/bunbetsu-app.html) · [Nakano chatbot](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/chatbot.html)
 
 # Research for Phase 1
 
