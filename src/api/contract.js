@@ -1,8 +1,8 @@
 /**
  * Analyze API data contract (shared with Backend + App). Full example: docs/UI_DATA_CONTRACT.md
  *
- * Request:  POST {VITE_API_BASE_URL}/analyze   multipart/form-data
- *           image: JPEG file, ward: "nakano"
+ * Request:  POST {VITE_API_BASE_URL}/api/v1/analyze   multipart/form-data
+ *           image: JPEG file, region_id: "JP-131148" (Nakano)
  *
  * @typedef {{ en: string, ja: string }} Localized   Bilingual text. A plain string is also accepted.
  *
@@ -71,12 +71,13 @@ export function normalizeResponse(raw) {
     items: items.map((item, index) => ({
       id: String(item?.id ?? `item-${index + 1}`),
       category: typeof item?.category === 'string' ? item.category : 'unknown',
+      status: item?.status ?? 'identified',
       label: item?.label ?? null,
       confidence: clamp01(Number(item?.confidence)),
       bbox: normalizeBox(item?.bbox, raw?.image),
       alternatives: (Array.isArray(item?.alternatives) ? item.alternatives : [])
         .filter(alt => typeof alt?.category === 'string')
-        .map(alt => ({ category: alt.category, confidence: clamp01(Number(alt.confidence)) }))
+        .map(alt => ({ category: alt.category, confidence: alt.confidence == null ? null : clamp01(Number(alt.confidence)), condition: alt?.condition ?? null }))
         .sort((a, b) => b.confidence - a.confidence),
       noteKeys: Array.isArray(item?.noteKeys) ? item.noteKeys : [],
       notes: Array.isArray(item?.notes) ? item.notes : [],

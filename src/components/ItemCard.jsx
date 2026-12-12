@@ -30,6 +30,7 @@ function WeekStrip({ days, color }) {
 export const ItemCard = forwardRef(function ItemCard({ item, index, open, onToggle }, ref) {
   const { lang, t } = useLanguage();
   const meta = categoryMeta(item.category);
+  const conditional = item.status === 'conditional';
   const low = item.confidence < CONFIDENCE_THRESHOLD;
   const bodyId = `item-${item.id}-details`;
   const tips = [
@@ -57,16 +58,16 @@ export const ItemCard = forwardRef(function ItemCard({ item, index, open, onTogg
         <div><dt>{t('item.confidence')}</dt><dd><ConfidenceMeter value={item.confidence} low={low} /></dd></div>
       </dl>
 
-      {low && item.alternatives.length > 0 && <section className="alternatives">
-        <p className="alternatives__hint">{t('item.lowConfidenceHint')}</p>
-        <h4>{t('item.alternatives')}</h4>
+      {(low || conditional) && item.alternatives.length > 0 && <section className="alternatives">
+        <p className="alternatives__hint">{t(conditional ? 'item.conditionalHint' : 'item.lowConfidenceHint')}</p>
+        <h4>{t(conditional ? 'item.sortingOptions' : 'item.alternatives')}</h4>
         <ul>
           {item.alternatives.map(alt => {
             const altMeta = categoryMeta(alt.category);
-            return <li key={alt.category} style={{ '--cat': altMeta.color }}>
-              <span className="alternatives__name">{pick(altMeta.name, lang)}</span>
-              <span className="alternatives__pct">{percent(alt.confidence)}</span>
-              <span className="alternatives__how">{pick(altMeta.how, lang)}</span>
+            return <li key={alt.condition || alt.category} style={{ '--cat': altMeta.color }}>
+              <span className="alternatives__name">{conditional ? alt.condition : pick(altMeta.name, lang)}</span>
+              <span className="alternatives__pct">{conditional ? pick(altMeta.name, lang) : percent(alt.confidence)}</span>
+              {!conditional && <span className="alternatives__how">{pick(altMeta.how, lang)}</span>}
             </li>;
           })}
         </ul>

@@ -46,6 +46,11 @@ export const categories = {
     name: { en: 'Oversized', ja: '粗大ごみ' },
     how: { en: 'Book a pickup with the ward and buy a sticker.', ja: '区に申し込み、処理券を貼って出してください。' },
   },
+  conditional: {
+    color: 'var(--cat-unknown)',
+    name: { en: 'Depends on condition', ja: '状態による分別' },
+    how: { en: 'Check the item’s condition before choosing an option.', ja: '状態に応じた分別方法を確認してください。' },
+  },
   unknown: {
     color: 'var(--cat-unknown)',
     name: { en: 'Unknown', ja: '不明' },
