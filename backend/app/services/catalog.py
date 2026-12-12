@@ -9,6 +9,7 @@ from app.schemas import (
     CatalogItemSummary,
     DisposalOutcome,
     DisposalRule,
+    DisposalRuleResponse,
     RegionInfo,
 )
 from app.services.repository import CatalogReleaseSnapshot, CatalogRepository
@@ -76,6 +77,16 @@ OUTCOME_CATEGORY_DISPLAY: dict[str, str] = {
     "burnable": "Combustible waste",
     "bottles_cans_pet": "Bottles, cans, and PET bottles",
 }
+
+
+def _to_rule_response(rule: DisposalRule) -> DisposalRuleResponse:
+    return DisposalRuleResponse(
+        id=rule.id,
+        kind=rule.kind,
+        condition=rule.condition,
+        category_id=rule.category_id,
+        instruction_en=rule.instruction_en,
+    )
 
 
 def _normalize(text: str | None) -> str:
@@ -296,8 +307,8 @@ class NakanoCatalogService:
                 source_url=source_url,
                 next_action=None,
                 identification_confidence=confidence,
-                rules=standard_rules,
-                special_rules=special_rules,
+                rules=[_to_rule_response(r) for r in standard_rules],
+                special_rules=[_to_rule_response(r) for r in special_rules],
             )
 
         # Case B: カタログ942件にマッチした通常品目
@@ -308,14 +319,12 @@ class NakanoCatalogService:
             preparation = [inst] if inst else []
             rules = (
                 [
-                    DisposalRule(
+                    DisposalRuleResponse(
                         id=f"{matched.id}.default",
-                        catalog_item_id=matched.id,
                         kind="standard",
                         condition=None,
                         category_id=matched.default_category_id,
                         instruction_en=inst,
-                        source_url=DEFAULT_NAKANO_GUIDE_URL,
                     )
                 ]
                 if inst

@@ -92,6 +92,12 @@ def test_analyze_matches_phase_one_contract_fixture() -> None:
         / "phase-one-contract.json"
     )
     expected = json.loads(contract_path.read_text(encoding="utf-8"))["example_ui_response"]
+    for item in expected["items"]:
+        for key in ("rules", "special_rules"):
+            item[key] = [
+                {k: v for k, v in r.items() if k not in ("catalog_item_id", "source_url")}
+                for r in item[key]
+            ]
 
     app = create_app(app_settings=Settings(mock_mode=True, database_url=""))
     img_bytes = _make_sample_jpeg_bytes((1600, 1200))

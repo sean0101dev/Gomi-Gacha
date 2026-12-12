@@ -54,6 +54,8 @@ class AIAnalyzeOutput(BaseModel):
 
 
 class DisposalRule(BaseModel):
+    """DB / シード読み込み用の内部ルールモデル"""
+
     id: str
     catalog_item_id: str
     kind: Literal["standard", "special"]
@@ -61,6 +63,16 @@ class DisposalRule(BaseModel):
     category_id: str | None = None
     instruction_en: str
     source_url: str
+
+
+class DisposalRuleResponse(BaseModel):
+    """APIレスポンス用のルールモデル（親と重複する catalog_item_id / source_url を除外）"""
+
+    id: str
+    kind: Literal["standard", "special"]
+    condition: str | None = None
+    category_id: str | None = None
+    instruction_en: str
 
 
 class DisposalOutcome(BaseModel):
@@ -79,8 +91,8 @@ class AnalyzedWasteItem(BaseModel):
     source_url: str | None = None
     next_action: Literal["retake_photo"] | None = None
     identification_confidence: float | None = Field(default=None, ge=0.0, le=1.0)
-    rules: list[DisposalRule] = Field(default_factory=list)
-    special_rules: list[DisposalRule] = Field(default_factory=list)
+    rules: list[DisposalRuleResponse] = Field(default_factory=list)
+    special_rules: list[DisposalRuleResponse] = Field(default_factory=list)
 
 
 class AnalyzeResponse(BaseModel):
