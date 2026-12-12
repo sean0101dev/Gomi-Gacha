@@ -30,6 +30,7 @@ function WeekStrip({ days, color }) {
 export const ItemCard = forwardRef(function ItemCard({ item, index, open, onToggle }, ref) {
   const { lang, t } = useLanguage();
   const meta = categoryMeta(item.category);
+  const sortingLabel = item.sortingCategory ?? pick(meta.name, lang);
   const conditional = item.status === 'conditional';
   const low = item.confidence < CONFIDENCE_THRESHOLD;
   const bodyId = `item-${item.id}-details`;
@@ -45,7 +46,7 @@ export const ItemCard = forwardRef(function ItemCard({ item, index, open, onTogg
         <span className="item-card__num" aria-hidden="true">{index + 1}</span>
         <span className="item-card__title">
           <strong>{itemLabel(item, lang)}</strong>{' '}
-          <span className="chip">{pick(meta.name, lang)}</span>
+          <span className="chip">{sortingLabel}</span>
         </span>
         {low && <span className="badge-warn">{t('item.lowConfidence')}</span>}
         <span className="item-card__chevron" aria-hidden="true" />
@@ -54,7 +55,7 @@ export const ItemCard = forwardRef(function ItemCard({ item, index, open, onTogg
     <div id={bodyId} className="item-card__disclosure" aria-hidden={!open} inert={!open ? true : undefined}>
     <div className="item-card__body">
       <dl className="facts">
-        <div><dt>{t('item.sortAs')}</dt><dd><strong>{pick(meta.name, lang)}</strong><span>{pick(meta.how, lang)}</span></dd></div>
+        <div><dt>{t('item.sortAs')}</dt><dd><strong>{sortingLabel}</strong>{!item.sortingCategory && <span>{pick(meta.how, lang)}</span>}</dd></div>
         <div><dt>{t('item.confidence')}</dt><dd><ConfidenceMeter value={item.confidence} low={low} /></dd></div>
       </dl>
 
@@ -64,9 +65,10 @@ export const ItemCard = forwardRef(function ItemCard({ item, index, open, onTogg
         <ul>
           {item.alternatives.map(alt => {
             const altMeta = categoryMeta(alt.category);
+            const altSortingLabel = alt.sortingCategory ?? pick(altMeta.name, lang);
             return <li key={alt.condition || alt.category} style={{ '--cat': altMeta.color }}>
-              <span className="alternatives__name">{conditional ? alt.condition : pick(altMeta.name, lang)}</span>
-              <span className="alternatives__pct">{conditional ? pick(altMeta.name, lang) : percent(alt.confidence)}</span>
+              <span className="alternatives__name">{conditional ? alt.condition : altSortingLabel}</span>
+              <span className="alternatives__pct">{conditional ? altSortingLabel : percent(alt.confidence)}</span>
               {!conditional && <span className="alternatives__how">{pick(altMeta.how, lang)}</span>}
             </li>;
           })}

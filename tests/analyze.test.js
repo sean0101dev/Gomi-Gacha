@@ -53,15 +53,17 @@ describe('real analyze API integration', () => {
     const conditional = { ...payload, items: [{
       ...payload.items[0], status: 'conditional', sorting_category: null,
       outcomes: [{ condition: 'If clean', sorting_category: 'Recyclable plastics' },
-        { condition: 'If soiled', sorting_category: 'Combustible waste' }],
+        { condition: 'If soiled', sorting_category: 'Combustible waste' },
+        { condition: 'If accepted', sorting_category: 'Special recycling' }],
     }] };
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => conditional }));
     const result = await analyzeImage(new Blob(['jpeg'], { type: 'image/jpeg' }));
     expect(result.items[0].status).toBe('conditional');
     expect(result.items[0].category).toBe('conditional');
     expect(result.items[0].alternatives).toEqual([
-      { category: 'plastic', confidence: null, condition: 'If clean' },
-      { category: 'burnable', confidence: null, condition: 'If soiled' },
+      { category: 'plastic', sortingCategory: 'Recyclable plastics', confidence: null, condition: 'If clean' },
+      { category: 'burnable', sortingCategory: 'Combustible waste', confidence: null, condition: 'If soiled' },
+      { category: 'unknown', sortingCategory: 'Special recycling', confidence: null, condition: 'If accepted' },
     ]);
   });
 
