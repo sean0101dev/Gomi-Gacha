@@ -7,7 +7,7 @@ import { prepareImageFile } from '../api/prepareImage.js';
 import sampleUrl from '../assets/sample-trash.svg';
 
 /**
- * Page 1. Any of the three inputs calls onSubmit({ blob, width, height, source }),
+ * Page 1. Camera (after Take photo → Scan), file picker or sample calls onSubmit({ blob, width, height, source }),
  * which moves the app to the results page and starts analysis.
  */
 export function CapturePage({ ward, onSubmit }) {
@@ -37,12 +37,16 @@ export function CapturePage({ ward, onSubmit }) {
   return <main className="page capture-page">
     <TopBar />
     <header className="page-header">
-      <p className="eyebrow">{t('capture.eyebrow', { ward: pick(ward.name, lang) })}</p>
+      <p className="eyebrow eyebrow--leaf">{t('capture.eyebrow', { ward: pick(ward.name, lang) })}</p>
       <h1>{t('capture.title')}</h1>
       <p className="lead">{t('capture.lead')}</p>
     </header>
 
-    <CameraCapture onCapture={captured => onSubmit({ ...captured, source: 'camera' })} />
+    {/* Taking a photo only shows a preview; nothing is sent until the user taps Scan. */}
+    <CameraCapture onScan={captured => onSubmit({ ...captured, source: 'camera' })}
+      labels={{ takePhoto: t('camera.takePhoto'), takingPhoto: t('camera.takingPhoto'),
+        retake: t('camera.retake'), scan: t('camera.scan'), reviewStatus: t('camera.reviewStatus'),
+        liveBadge: t('camera.liveBadge'), capturedBadge: t('camera.capturedBadge') }} />
 
     <div className="divider"><span>{t('capture.divider')}</span></div>
 
@@ -53,9 +57,10 @@ export function CapturePage({ ward, onSubmit }) {
         <strong>{busy ? t('capture.preparing') : t('capture.upload')}</strong>
         <span>{t('capture.uploadHint')}</span>
       </span>
+      <span className="icon icon--arrow" aria-hidden="true" />
     </label>
     {error && <p className="form-error" role="alert">{error}</p>}
 
-    <button type="button" className="link-button" onClick={useSample}>{t('capture.sample')}</button>
+    <button type="button" className="link-button" onClick={useSample}>{t('capture.sample')} <span aria-hidden="true">→</span></button>
   </main>;
 }

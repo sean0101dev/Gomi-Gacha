@@ -39,9 +39,9 @@ describe('capture flow', () => {
     render(<CameraCapture onCapture={onCapture} onReset={onReset} />);
     fireEvent.click(screen.getByText('Open camera'));
     await act(async () => {});
-    expect(screen.queryByText('Scan')).toBeNull();
+    expect(screen.queryByText('Take photo')).toBeNull();
     ready();
-    fireEvent.click(screen.getByText('Scan'));
+    fireEvent.click(screen.getByText('Take photo'));
     await screen.findByAltText('Captured items for this scan');
     expect(draw).toHaveBeenCalledWith(screen.getByLabelText('Live camera view'), 528, 108, 864, 864, 0, 0, 864, 864);
     expect(onCapture).toHaveBeenCalledTimes(1);
@@ -51,12 +51,32 @@ describe('capture flow', () => {
     expect(screen.getByText(/Recognition is not connected yet/)).toBeTruthy();
     expect(screen.queryByLabelText('Square crop guide')).toBeNull();
     expect(URL.createObjectURL).toHaveBeenCalledWith(onCapture.mock.calls[0][0].blob);
-    fireEvent.click(screen.getByText('Scan again'));
+    fireEvent.click(screen.getByText('Retake'));
     expect(onReset).toHaveBeenCalledOnce();
     expect(URL.revokeObjectURL).toHaveBeenCalledWith('blob:photo');
     await act(async () => {}); ready();
-    expect(screen.getByText('Scan')).toBeTruthy();
+    expect(screen.getByText('Take photo')).toBeTruthy();
     expect(screen.getByLabelText('Square crop guide')).toBeTruthy();
+  });
+  it('hands off for recognition only when Scan is tapped, never on Take photo or Retake', async () => {
+    const onScan = vi.fn(), onCapture = vi.fn();
+    render(<CameraCapture onScan={onScan} onCapture={onCapture} labels={{ scan: 'スキャン' }} />);
+    await open();
+    fireEvent.click(screen.getByText('Take photo'));
+    await screen.findByAltText('Captured items for this scan');
+    expect(onCapture).toHaveBeenCalledOnce();
+    expect(onScan).not.toHaveBeenCalled();
+    expect(screen.getByText(/Retake it if needed/)).toBeTruthy();
+    fireEvent.click(screen.getByText('Retake'));
+    await act(async () => {}); ready();
+    expect(onScan).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByText('Take photo'));
+    await screen.findByAltText('Captured items for this scan');
+    fireEvent.click(screen.getByText('スキャン'));
+    fireEvent.click(screen.getByText('スキャン'));
+    expect(onScan).toHaveBeenCalledOnce();
+    expect(onScan.mock.calls[0][0]).toMatchObject({ width: 864, height: 864 });
+    expect(onScan.mock.calls[0][0].blob).toBe(onCapture.mock.calls[1][0].blob);
   });
   it('shows permission recovery and allows another request', async () => {
     getUserMedia.mockRejectedValueOnce({ name: 'NotAllowedError' });
@@ -65,7 +85,7 @@ describe('capture flow', () => {
     await screen.findByText(/Camera access was blocked/);
     fireEvent.click(screen.getByText('Try camera again'));
     await act(async () => {}); ready();
-    expect(screen.getByText('Scan')).toBeTruthy();
+    expect(screen.getByText('Take photo')).toBeTruthy();
   });
   it('blocks insecure origins without requesting media', () => {
     Object.defineProperty(window, 'isSecureContext', { value: false });
@@ -88,16 +108,16 @@ describe('capture flow', () => {
     HTMLCanvasElement.prototype.toBlob.mockImplementation(cb => encoded.promise.then(cb));
     const onCapture = vi.fn();
     const view = render(<CameraCapture onCapture={onCapture} />);
-    await open(); fireEvent.click(screen.getByText('Scan')); view.unmount();
+    await open(); fireEvent.click(screen.getByText('Take photo')); view.unmount();
     await act(async () => encoded.resolve(new Blob(['photo'], { type: 'image/jpeg' })));
     expect(stop).toHaveBeenCalled(); expect(onCapture).not.toHaveBeenCalled();
     expect(URL.createObjectURL).not.toHaveBeenCalled();
   });
   it('keeps live view available after an empty capture', async () => {
     HTMLCanvasElement.prototype.toBlob.mockImplementation(cb => cb(null));
-    render(<CameraCapture />); await open(); fireEvent.click(screen.getByText('Scan'));
+    render(<CameraCapture />); await open(); fireEvent.click(screen.getByText('Take photo'));
     await screen.findByText(/photo was empty/);
-    expect(screen.getByText('Scan').disabled).toBe(false);
+    expect(screen.getByText('Take photo').disabled).toBe(false);
   });
   it('stops the camera when the page is hidden', async () => {
     render(<CameraCapture />); await open();

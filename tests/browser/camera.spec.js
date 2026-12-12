@@ -5,9 +5,9 @@ test('mobile viewport captures an actual synthetic video frame and can retake', 
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
   await page.getByRole('button', { name: 'Open camera', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Scan', exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Take photo', exact: true })).toBeVisible();
   await page.waitForTimeout(300);
-  await page.getByRole('button', { name: 'Scan', exact: true }).click();
+  await page.getByRole('button', { name: 'Take photo', exact: true }).click();
   const photo = page.getByAltText('Captured items for this scan');
   await expect(photo).toBeVisible();
   const first = await photo.getAttribute('src');
@@ -23,12 +23,15 @@ test('mobile viewport captures an actual synthetic video frame and can retake', 
   await page.waitForTimeout(300);
   expect(await photo.getAttribute('src')).toBe(first);
   expect(await page.locator('video').evaluate(video => video.srcObject)).toBeNull();
-  await expect(page.getByText('Photo captured. Recognition is not connected yet.')).toBeVisible();
+  await expect(page.getByText('Check your photo. Retake it if needed, or tap Scan to identify the items.')).toBeVisible();
   await page.screenshot({ path: '/private/tmp/binsense-camera-captured.png', fullPage: true });
-  await page.getByRole('button', { name: 'Scan again' }).click();
-  await page.getByRole('button', { name: 'Scan', exact: true }).click();
+  await page.getByRole('button', { name: 'Retake' }).click();
+  await page.getByRole('button', { name: 'Take photo', exact: true }).click();
   await expect(photo).toBeVisible();
   expect(await photo.getAttribute('src')).not.toBe(first);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  // Only Scan hands the photo off: it opens the results page.
+  await page.getByRole('button', { name: 'Scan', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'What’s in your photo' })).toBeVisible();
   expect(errors).toEqual([]);
 });

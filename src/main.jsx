@@ -2,6 +2,7 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.jsx';
 import { LanguageProvider } from './i18n/LanguageContext.jsx';
+import './styles/tokens.css';
 import './page.css';
 import './components/components.css';
 

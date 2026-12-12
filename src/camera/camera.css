@@ -8,6 +8,9 @@
 .camera-capture__badge { position: absolute; top: 12px; left: 12px; padding: 6px 10px; background: #fff; color: #243a22; border-radius: 4px; font-size: 12px; font-weight: 600; }
 .camera-capture__status { min-height: 44px; font-size: 14px; line-height: 1.5; color: #4e584a; margin: 16px 0 12px; }
 .camera-capture__actions button { width: 100%; min-height: 52px; padding: 12px 20px; border: 0; border-radius: 8px; background: #294e34; color: white; font: inherit; font-weight: 650; cursor: pointer; touch-action: manipulation; }
+.camera-capture__split { display: flex; gap: 8px; }
+.camera-capture__split button { flex: 1; }
+.camera-capture__split .camera-capture__retake { background: #e5e7e1; color: #20251f; }
 .camera-capture__actions button:disabled { opacity: .65; cursor: wait; }
 .camera-capture button:focus-visible { outline: 3px solid #9a6200; outline-offset: 4px; }
 .camera-capture__results { margin-top: 28px; border-top: 1px solid #ccd1c8; padding-top: 20px; }

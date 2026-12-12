@@ -28,7 +28,7 @@ export function ResultsPage({ photo, analysis, ward, onBack, onRetry }) {
   return <main className="page results-page">
     <TopBar onBack={onBack} backLabel={t('results.back')} />
     <header className="page-header page-header--compact">
-      <p className="eyebrow">{t('results.wardLabel', { ward: wardName })}</p>
+      <p className="eyebrow eyebrow--leaf">{t('results.wardLabel', { ward: wardName })}</p>
       <h1>{t('results.title')}</h1>
     </header>
 
@@ -71,8 +71,8 @@ export function ResultsPage({ photo, analysis, ward, onBack, onRetry }) {
       <p className="footnote">{t('results.scheduleDisclaimer')}</p>
     </>}
 
-    {analysis.status !== 'loading' && <button type="button" className="button button--secondary" onClick={onBack}>
-      {t('results.newPhoto')}
+    {analysis.status !== 'loading' && <button type="button" className="button button--soft" onClick={onBack}>
+      <span>{t('results.newPhoto')}</span><span className="icon icon--arrow" aria-hidden="true" />
     </button>}
   </main>;
 }

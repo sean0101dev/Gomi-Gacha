@@ -17,11 +17,12 @@ export function LanguageToggle() {
 export function TopBar({ onBack, backLabel }) {
   const { t } = useLanguage();
   return <div className="top-bar">
-    {onBack
-      ? <button type="button" className="top-bar__back" onClick={onBack}>
-          <span aria-hidden="true">‹</span> {backLabel}
-        </button>
-      : <span className="top-bar__brand"><span className="top-bar__logo" aria-hidden="true" />{t('appName')}</span>}
+    <div className="top-bar__start">
+      {onBack && <button type="button" className="icon-button" onClick={onBack} aria-label={backLabel}>
+        <span className="icon icon--back" aria-hidden="true" />
+      </button>}
+      <span className="wordmark">{t('appName')}</span>
+    </div>
     <LanguageToggle />
   </div>;
 }

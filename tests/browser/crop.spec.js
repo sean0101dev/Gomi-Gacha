@@ -41,7 +41,7 @@ for (const [width, height, output] of [[1200, 800, 640], [800, 1200, 640], [2400
     }
     await assertGuide();
     if (width === 1200) await page.screenshot({ path: '/private/tmp/binsense-square-live.png', fullPage: true });
-    await page.getByRole('button', { name: 'Scan', exact: true }).click();
+    await page.getByRole('button', { name: 'Take photo', exact: true }).click();
     const photo = page.getByAltText('Captured items for this scan');
     await expect(photo).toBeVisible();
     const inspectPhoto = () => photo.evaluate(async img => {
@@ -66,7 +66,7 @@ for (const [width, height, output] of [[1200, 800, 640], [800, 1200, 640], [2400
     }
     assertPhoto(await inspectPhoto());
     await expect(guide).toHaveCount(0);
-    await page.getByRole('button', { name: 'Scan again' }).click();
+    await page.getByRole('button', { name: 'Retake' }).click();
     await expect(guide).toBeVisible();
     await page.setViewportSize({ width: 740, height: 430 });
     await expect.poll(async () => {
@@ -75,7 +75,7 @@ for (const [width, height, output] of [[1200, 800, 640], [800, 1200, 640], [2400
       return Math.abs(box.x + box.width / 2 - video.x - video.width / 2);
     }).toBeLessThan(.5);
     await assertGuide();
-    await page.getByRole('button', { name: 'Scan', exact: true }).click();
+    await page.getByRole('button', { name: 'Take photo', exact: true }).click();
     await expect(photo).toBeVisible();
     assertPhoto(await inspectPhoto());
   });
