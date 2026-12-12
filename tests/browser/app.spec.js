@@ -21,6 +21,8 @@ test('App uses the exact camera JPEG for results, releases tracks, and can take 
   await page.goto('/');
   await page.getByRole('button', { name: 'Open camera', exact: true }).click();
   await expect(page.getByRole('img', { name: 'Square crop guide' })).toBeVisible();
+  await page.getByRole('button', { name: 'Take photo', exact: true }).click();
+  await expect(page.getByAltText('Captured items for this scan')).toBeVisible();
   await page.getByRole('button', { name: 'Scan', exact: true }).click();
   const photo = page.getByAltText('Your photo with the detected items outlined');
   await expect(photo).toBeVisible();

@@ -31,8 +31,12 @@ Reference: [MDN secure camera contexts](https://developer.mozilla.org/en-US/docs
 - Suggested Lauren integration surface: `src/main.jsx` and `src/page.css` for surrounding layout. These are proposed file boundaries for review, not a claim that Lauren has agreed to these paths. Component-specific layout changes can be coordinated in `camera.css`.
 - All camera selectors are prefixed `camera-capture`; no global styles in the camera directory. The live video uses centered `object-fit: contain`; a fixed square guide selects the captured area. Frozen preview shows the encoded crop in full, with letterboxing as needed.
 
+**Review step (2026-12-12):** the live button is **Take photo**. After a photo is taken the user sees the frozen preview and a split button: **Retake** (left) reopens the live camera, **Scan** (right) confirms. `onScan({ blob, width, height, capturedAt })` fires once, only on Scan. That is where the host sends the photo for recognition, so no AI request happens for photos the user discards. `onCapture` still fires on every Take photo (preview only). `labels` overrides the button/status/badge copy (see `DEFAULT_CAMERA_LABELS`); the app passes EN/JA strings from `src/i18n/strings.js`. Without `onScan`, only Retake is shown (old behavior).
+
 ```jsx
 <CameraCapture
+  onScan={photo => { /* send for recognition here */ }}
+  labels={{ takePhoto: 'Take photo', retake: 'Retake', scan: 'Scan' }}
   captureOptions={{ maxEdge: 1024, quality: 0.85 }}
   onCapture={({ blob, width, height, capturedAt }) => {
     // Future backend receives THIS frozen JPEG Blob, never the changing live video.
@@ -49,7 +53,7 @@ Reference: [MDN secure camera contexts](https://developer.mozilla.org/en-US/docs
 
 ## Behavior
 
-Open camera → permission/frame pending (can cancel) → live with central square guide → Scan → capturing (button disabled) → frozen photo and empty results placeholder → Scan again opens a new live view. Back camera is preferred, audio is never requested. Permission/device errors have retry guidance. Late media requests after cancel/unmount are stopped. Tracks stop after capture, when hidden, and on unmount; return from background requires reopening. The photo remains until reset/unmount, without persistence or upload.
+Open camera → permission/frame pending (can cancel) → live with central square guide → Take photo → capturing (button disabled) → frozen preview with Retake | Scan → Retake opens a new live view; Scan hands the photo to `onScan`. Back camera is preferred, audio is never requested. Permission/device errors have retry guidance. Late media requests after cancel/unmount are stopped. Tracks stop after capture, when hidden, and on unmount; return from background requires reopening. The photo remains until reset/unmount, without persistence or upload.
 
 ## Verification
 

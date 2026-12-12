@@ -3,9 +3,22 @@ import { cameraError, captureFrame, stopStream } from './capture.js';
 import { fixedSquareGuide, displayRectToSource } from './crop.js';
 import './camera.css';
 
-/** onCapture receives { blob, width, height, capturedAt }; no recognition is performed here.
- * onReset lets the host clear results and cancel any future recognition request. */
-export function CameraCapture({ onCapture, onReset, renderResults, captureOptions, idleHint, hideResults = false }) {
+/** Default button/status copy; hosts can override any key via the `labels` prop (e.g. for Japanese). */
+export const DEFAULT_CAMERA_LABELS = Object.freeze({
+  takePhoto: 'Take photo',
+  takingPhoto: 'Taking photo…',
+  retake: 'Retake',
+  scan: 'Scan',
+  reviewStatus: 'Check your photo. Retake it if needed, or tap Scan to identify the items.',
+  liveBadge: 'Live view',
+  capturedBadge: 'Captured photo',
+});
+
+/** onCapture receives { blob, width, height, capturedAt } as soon as a photo is taken; no recognition is performed here.
+ * onScan (optional) receives the same object only when the user confirms the photo with Scan — send it for recognition there.
+ * onReset lets the host clear results and cancel any future recognition request (also called by Retake). */
+export function CameraCapture({ onCapture, onReset, onScan, renderResults, captureOptions, labels, idleHint, hideResults = false }) {
+  const text = { ...DEFAULT_CAMERA_LABELS, ...labels };
   const [phase, setPhase] = useState('idle');
   const [message, setMessage] = useState('');
   const [photo, setPhoto] = useState(null);
@@ -33,6 +46,7 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
   const generation = useRef(0);
   const busy = useRef(false);
   const mounted = useRef(false);
+  const scanned = useRef(false);
 
   const release = useCallback(() => {
     generation.current += 1;
@@ -96,7 +110,7 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
     }
   }
 
-  async function scan() {
+  async function takePhoto() {
     if (phase !== 'live' || busy.current) return;
     busy.current = true;
     setPhase('capturing');
@@ -112,7 +126,7 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
           Math.abs(visibleGuide.top - viewport.top - expected.y) > 0.5 ||
           Math.abs(visibleGuide.width - expected.width) > 0.5 || Math.abs(visibleGuide.height - expected.height) > 0.5) {
         updateGuide();
-        throw new Error('The camera layout changed. Please tap Scan again.');
+        throw new Error(`The camera layout changed. Please tap ${text.takePhoto} again.`);
       }
       // Read the visible guide at click time, even during a resize/orientation transition.
       const region = displayRectToSource({ x: visibleGuide.left - viewport.left, y: visibleGuide.top - viewport.top,
@@ -124,11 +138,12 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
       if (preview.current) URL.revokeObjectURL(preview.current);
       preview.current = url;
       setPhoto({ ...captured, url });
+      scanned.current = false;
       release();
       setPhase('captured');
       // Consumer errors must not turn a valid photo into a camera failure.
       try { await onCapture?.(captured); }
-      catch { if (mounted.current && generation.current === current + 1) setMessage('The photo was captured, but could not be handed off. Scan again to retry.'); }
+      catch { if (mounted.current && generation.current === current + 1) setMessage(`The photo was captured, but could not be handed off. Tap ${text.retake} to try again.`); }
     } catch (error) {
       if (mounted.current && current === generation.current) {
         busy.current = false;
@@ -136,6 +151,13 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
         setPhase('live');
       }
     }
+  }
+
+  function confirmScan() {
+    if (!photo || scanned.current) return;
+    scanned.current = true;
+    const { blob, width, height, capturedAt } = photo;
+    onScan?.({ blob, width, height, capturedAt });
   }
 
   function reset() {
@@ -173,13 +195,16 @@ export function CameraCapture({ onCapture, onReset, renderResults, captureOption
         <p>{pending ? 'Waiting for camera…' : phase === 'error' ? 'Camera unavailable' : 'Ready when you are'}</p>
         <span>{pending ? 'Allow camera access when your browser asks.' : (idleHint ?? 'Your photo stays on this device in this prototype.')}</span>
       </div>}
-      {(phase === 'live' || frozen) && <span className="camera-capture__badge">{frozen ? 'Captured photo' : 'Live view'}</span>}
+      {(phase === 'live' || frozen) && <span className="camera-capture__badge">{frozen ? text.capturedBadge : text.liveBadge}</span>}
     </div>
     <p className="camera-capture__status" role="status" aria-live="polite">
-      {message || (frozen ? 'Photo captured. Recognition is not connected yet.' : phase === 'live' ? 'Fit one or more whole items inside the square, with a little space around them.' : phase === 'capturing' ? 'Capturing photo…' : pending ? 'Waiting for permission or a live camera frame.' : hideResults ? '' : 'Open the camera to begin.')}
+      {message || (frozen ? (onScan ? text.reviewStatus : 'Photo captured. Recognition is not connected yet.') : phase === 'live' ? 'Fit one or more whole items inside the square, with a little space around them.' : phase === 'capturing' ? 'Capturing photo…' : pending ? 'Waiting for permission or a live camera frame.' : hideResults ? '' : 'Open the camera to begin.')}
     </p>
     <div className="camera-capture__actions">
-      {frozen ? <button onClick={reset}>Scan again</button> : pending ? <button onClick={() => { release(); setPhase('idle'); }}>Cancel</button> : phase === 'live' || phase === 'capturing' ? <button onClick={scan} disabled={phase !== 'live' || !guide}>{phase === 'capturing' ? 'Capturing…' : 'Scan'}</button> : <button onClick={openCamera}>{phase === 'error' ? 'Try camera again' : 'Open camera'}</button>}
+      {frozen ? <div className="camera-capture__split">
+          <button type="button" className="camera-capture__retake" onClick={reset}>{text.retake}</button>
+          {onScan && <button type="button" className="camera-capture__scan" onClick={confirmScan}>{text.scan}</button>}
+        </div> : pending ? <button onClick={() => { release(); setPhase('idle'); }}>Cancel</button> : phase === 'live' || phase === 'capturing' ? <button onClick={takePhoto} disabled={phase !== 'live' || !guide}>{phase === 'capturing' ? text.takingPhoto : text.takePhoto}</button> : <button onClick={openCamera}>{phase === 'error' ? 'Try camera again' : 'Open camera'}</button>}
     </div>
     {!hideResults && <section className="camera-capture__results" aria-label="Results">
       <h2>Results</h2>

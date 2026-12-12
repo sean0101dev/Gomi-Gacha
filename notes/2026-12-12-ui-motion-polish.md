@@ -41,3 +41,8 @@ Rejected: moving/scaling the camera or crop guide, scanning beams, staggered det
 - Port 5173 was occupied by different frontend revisions with separate API settings, so the final browser run used an isolated Vite server for this checkout on port 5199. Do not use failures from that unrelated preview as evidence about this branch.
 
 Real iPhone 15 + Chrome camera/network/certificate acceptance remains pending. Desktop synthetic camera checks do not establish real-device acceptance. Backend results remain the teammate’s existing sample/API behavior until the separate backend commit is integrated; no recognition changes were made here.
+
+## Frontend integration update
+
+- Integrated the latest `origin/feat/frontend` camera-preview → Retake / Scan confirmation flow and design-token system without replacing either behavior.
+- The combined implementation passed 29 unit tests, 11 Chrome browser tests and a production build. Browser coverage includes the new explicit confirmation flow.

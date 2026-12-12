@@ -22,6 +22,15 @@ export const strings = {
       preparing: 'Preparing photo…',
       uploadError: 'That file couldn’t be opened as an image. Try another photo.',
     },
+    camera: {
+      takePhoto: 'Take photo',
+      takingPhoto: 'Taking photo…',
+      retake: 'Retake',
+      scan: 'Scan',
+      reviewStatus: 'Check your photo. Retake it if needed, or tap Scan to identify the items.',
+      liveBadge: 'Live view',
+      capturedBadge: 'Captured photo',
+    },
     results: {
       back: 'New photo',
       title: 'What’s in your photo',
@@ -68,6 +77,15 @@ export const strings = {
       sample: 'サンプル写真で試す',
       preparing: '写真を準備しています…',
       uploadError: 'この画像を開けませんでした。別の写真をお試しください。',
+    },
+    camera: {
+      takePhoto: '撮影する',
+      takingPhoto: '撮影中…',
+      retake: '撮り直す',
+      scan: 'スキャン',
+      reviewStatus: '写真を確認してください。撮り直すか、「スキャン」をタップしてごみを判定します。',
+      liveBadge: 'ライブ',
+      capturedBadge: '撮影した写真',
     },
     results: {
       back: '撮り直す',
