@@ -18,7 +18,7 @@ Every team must use at least one sponsored tool and explain its use in the submi
 
 # Demo checks
 
-- On the demo phone, take one photo containing a clear PET drink bottle, a drink can, and an eligible plastic food tray. The results show three named items that match the photo.
+- On the demo phone, place a clear PET drink bottle, a drink can, and an eligible plastic food tray fully inside the central square crop guide, then tap Scan. The frozen preview and the image handed to the backend contain only the guided region. The results show three named items that match that cropped photo.
 
 - The PET bottle result explains how to dispose of the bottle and where to put its cap and label. The can result gives its own sorting and preparation instructions.
 
@@ -30,7 +30,7 @@ Every team must use at least one sponsored tool and explain its use in the submi
 
 # In scope
 
-- **Capture a photo.** Use the phone camera from a web app designed for mobile screens. A photo may contain multiple items.
+- **Capture a cropped photo.** Show a fixed central square guide over the live phone camera. Users place one or more complete items inside it, leaving a little margin. Scan crops the guided region and freezes that cropped photo. The guide selects a region; it does not control camera autofocus. Export JPEG with a configurable resolution/quality limit, rather than requiring PNG. Future upload uses this same cropped image, not the full frame.
 
 - **Identify the items.** Send the photo to the Python backend, which uses Nebius Token Factory to identify items and returns separate results for the photo.
 
@@ -44,7 +44,7 @@ Every team must use at least one sponsored tool and explain its use in the submi
 
 # Proposed results flow
 
-In the demo, a Nakano resident takes one photo of three items after a meal. The web app sends one photo to Python. Nebius returns one observation per item it sees. Python matches those observations to reviewed Nakano rules and gives the web app the result for each item.
+In the demo, a Nakano resident takes one photo of three items after a meal. The web app crops the central guided region, shows that frozen crop, and sends that same JPEG to Python. Nebius returns one observation per item it sees. Python matches those observations to reviewed Nakano rules and gives the web app the result for each item.
 
 | Item | What the user sees |
 | --- | --- |
@@ -136,9 +136,32 @@ The team chose one owner for each area. The responsibilities below are a propose
 
 - **Lauren (UI/UX).** Design the mobile camera and results flow. Define how the app shows each item, its sorting instructions, and cases that need more information.
 
-- **Chambers (Web App).** Build the mobile screens, connect camera capture and the backend, and verify the flow on the demo phone.
+- **Chambers (Web App).** Next, extend the existing React camera component with a fixed central square crop guide, crop-to-JPEG capture, matching frozen preview, and retake. Keep region selection separate from image cropping/encoding so a future detector can supply the region. Verify the geometry and photo handoff locally, then on iPhone 15 + Chrome. Backend integration remains a separate checkpoint; the current camera slice makes no recognition request.
 
 Start by agreeing on one example response with multiple item results. That gives data research a format to fill in, backend a response to return, and UI/UX and web app a shared example to design and build against.
+
+# Chambers: next camera capture plan (confirmed 2026-12-12)
+
+**Decision and status.** Implement fixed-square cropping first. Automatic object detection/cropping is deferred; it is not a dependency of this slice. The local React implementation now includes the central guide, crop/resize/JPEG encoding, matching frozen preview and handoff. Local validation passed 17 component/geometry tests, 5 desktop browser tests and the production build; see [implementation details](CAMERA_CAPTURE.md). Actual iPhone 15 + Chrome acceptance is still pending; the last reported phone attempt could not reach the local HTTPS page. Mac-side HTTPS was rechecked successfully during implementation; phone reachability has not been confirmed.
+
+**User flow.** Open camera → live view with a central square guide → put one or more complete items inside → Scan → freeze only the cropped JPEG → hand off that same Blob → Scan again restores live view and the guide. Keep the current user-initiated camera permission flow. Do not add automatic camera activation on page load.
+
+**Implementation boundaries.** Extend `src/camera/CameraCapture.jsx`, `capture.js` and `camera.css`; preserve existing permission/retry/cancel and cleanup behavior. Determine the guide's rectangle within the actual displayed video image, then map it to native video pixels, accounting for scaling, letterboxing and any cropping. Clamp the region to the source frame. On Scan, crop and encode once; frozen preview and `onCapture` consume the same cropped Blob. Width and height in the handoff describe the encoded output, not the original frame. Keep resolution/quality configurable and document chosen defaults; exact values and a backend byte limit are not yet agreed. Do not claim a guaranteed size reduction or accuracy gain without measurement.
+
+Separate region selection from crop/resize/encode, using a small explicit rectangle contract in source-image pixels. A future detector may supply this rectangle while reusing preview, encoding and handoff. Do not implement the detector or a general plugin system now. Multiple detector boxes and item-to-crop mapping will require later work.
+
+**Acceptance for this slice.**
+
+- A visible central square guide works at mobile viewport sizes and remains inside the actual video image; one frame can contain multiple items.
+- Scan produces a nonempty square JPEG containing the guide's region only; output pixels are capped without upscaling smaller crops. The frozen preview shows exactly the handed-off image.
+- Test source-to-display mapping with portrait and landscape source video, letterboxing and resized layouts. Use an image/pattern with distinguishable inside/outside regions so a full-frame capture or offset crop fails the test.
+- Scan again restores the guide/live view and clears the previous crop; existing error handling and media cleanup continue to work.
+- No recognition call, fake classification, automatic object box, background removal, transparent PNG, sticker, SVG or tracking is added.
+- Pass appropriate automated checks and production build; separately verify trusted HTTPS, live capture, crop alignment and retake on the actual iPhone. A desktop synthetic camera does not satisfy phone acceptance.
+
+**Suggested work budget.** Check current component and phone-access blocker (0–5 min); implement guide/mapping/crop/encode (5–20 min); run focused geometry and flow checks/build (20–25 min); phone validation when reachable (25–30 min). This is a planning estimate, not a completion guarantee. Lauren can review guide size, instruction wording and preview layout; coordinate before changing shared styles. No new visual direction is required.
+
+Detailed local handoff: [Fixed-square crop plan](../notes/2026-12-12-fixed-square-crop-plan.md).
 
 # Hackathon build schedule
 
@@ -184,4 +207,4 @@ The existing BinSense mockup illustrates how to show one photo with separate ite
 
 **Rule sources.** Nakano City publishes Japanese and English household guides, and the Tokyo open data catalog lists a Nakano sorting CSV under CC BY. Start with a small set of CSV entries, credit the data source, and check each demo item and exception against the current city guidance. [Nakano household sorting guides](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/leaflet.html) · [Nakano sorting dataset](https://spec.api.metro.tokyo.lg.jp/spec/t131148d0000000139-318e70c466477a12f8e58d715c3eca27-0?lang=ja)
 
-**Phone camera.** A web page can request the phone’s camera through a file input. Browser behavior varies. A proposed fallback is a separate photo picker. Verify both paths on the actual demo phone before committing to broader support. [MDN camera capture reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/capture)
+**Phone camera.** The selected flow uses live `getUserMedia` video, user-triggered Scan and a fixed central square crop. A trusted secure origin and camera permission are required. Real-device reachability and capture remain to be verified. A file-picker fallback is deferred from this camera slice. [MDN getUserMedia reference](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)
