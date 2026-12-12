@@ -1,35 +1,42 @@
 # Gomi Gacha
 
-Gomi Gacha helps residents of Nakano City, Tokyo, sort household waste from a phone photo. Take one picture of several items and get a separate result for each, with its disposal category and any preparation steps.
+Gomi Gacha is a mobile web app for sorting household waste in Nakano City, Tokyo. Its goal is to turn one photo of several items into separate results with a disposal category and preparation steps for each item.
 
-For example, a single scan can explain where to put a PET bottle’s cap and label, how to prepare a drink can, and how to sort a food tray depending on whether it rinses clean. If an item can’t be identified, the app asks for a retake and keeps the other results visible.
+For example, the Phase 1 backend explains where to put a PET bottle’s cap and label, how to prepare a drink can, and how to sort a food tray depending on whether it rinses clean. Built for Applied AI Hackathon Tokyo, the backend uses Nebius Token Factory for item recognition and applies Nakano’s catalog and reviewed disposal rules.
 
-Built for Applied AI Hackathon Tokyo, the Phase 1 backend uses Nebius Token Factory to identify items and matches the results against Nakano’s waste catalog and reviewed disposal rules.
+## Run the web demo
 
-- [Backend setup and API](backend/README.md)
-- [Phase 1 product requirements](docs/PRD.md)
-- [Nakano data sources and photo analysis flow](docs/reference/nakano/README.md)
-
-## Contributing
-
-Start feature branches from `develop` and open pull requests back into `develop`. Keep `main` for stable milestones.
-
-## Local camera prototype
+Use Node.js 24 to install dependencies and start Vite from the repository root.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open the printed localhost URL on the development machine. For an iPhone, use `npm run dev:https` and follow the certificate, integration, and acceptance instructions in [Camera capture](docs/CAMERA_CAPTURE.md). This slice captures only the central square guide as a size-limited JPEG and freezes that crop; identification is not connected.
+Open the URL printed by Vite and choose **Try with a sample photo** to see the annotated photo and item cards. Switch between English and Japanese from the top bar. The sample always uses mock results with illustrative collection days.
 
-Checks: `npm test`, `npm run build`. Desktop camera flow: keep HTTPS running, then `PLAYWRIGHT_CHANNEL=chrome npm run test:browser` (installed Chrome required).
+You can also upload a photo or use the camera. The camera captures the square inside the guide and shows a preview with **Retake** and **Scan**. For a phone on your local network, run `npm run dev:https` and follow the [phone camera setup](docs/CAMERA_CAPTURE.md#iphone-15--chrome-local-https).
 
-## UI (two pages, EN / 日本語)
+## Run the backend
 
-`npm run dev`, then open the URL and tap **Try with a sample photo** to see the full flow with no camera or backend. Results use mock data until `VITE_API_BASE_URL` is set in `.env.local`. See [UI data contract](docs/UI_DATA_CONTRACT.md) for the response format, category codes and how to wire the real endpoint.
+The [FastAPI setup guide](backend/README.md) covers the API, mock mode, live recognition with Nebius, and optional PostgreSQL. Test the backend directly through Swagger or a multipart upload.
 
-- Copy (EN/JA): `src/i18n/` — no runtime translation
-- Pages: `src/pages/CapturePage.jsx`, `src/pages/ResultsPage.jsx`
-- Components: `src/components/` (photo boxes, expandable item cards, language toggle)
-- API seam: `src/api/analyze.js`; mock: `src/api/mockResponse.js`
+The web app defaults to mock analysis. Connecting it to the Phase 1 backend still requires a response adapter. The [UI response format](docs/UI_DATA_CONTRACT.md) uses `category`, `label`, and object-shaped photo boxes. The [Phase 1 API contract](docs/reference/nakano/phase-one-contract.json) returns `sorting_category`, `name`, and coordinate arrays.
+
+## Verify locally
+
+```sh
+npm test
+npm run build
+```
+
+See the [camera guide](docs/CAMERA_CAPTURE.md#verification) for browser tests and the [backend guide](backend/README.md#tests) for API tests.
+
+## Project references
+
+- [Phase 1 product requirements](docs/PRD.md)
+- [Nakano data sources and photo analysis flow](docs/reference/nakano/README.md)
+
+## Contributing
+
+Start feature branches from `develop` and open pull requests back into `develop`. Keep `main` for stable milestones.

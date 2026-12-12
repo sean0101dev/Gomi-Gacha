@@ -76,6 +76,12 @@ The default region is Nakano City (`JP-131148`). The image size limit is 10 MiB 
 
 Analysis returns `municipality`, `catalog_version`, `item_number`, and `items`. Use `preparation` for disposal steps, `outcomes` for conditional results, and `next_action: retake_photo` for an unidentified item. An optional `bbox` stores normalized `[x1, y1, x2, y2]` coordinates for the item in the photo.
 
+## Frontend integration
+
+The web app sends camera and file uploads to `{VITE_API_BASE_URL}/analyze` when an API base URL is configured. With the backend running on the same computer, `http://127.0.0.1:8000/api/v1` reaches the FastAPI route. The frontend sends an extra `ward` field. The API uses its default region, Nakano City, when `region_id` is omitted.
+
+The [UI response format](../docs/UI_DATA_CONTRACT.md) still needs an adapter for the Phase 1 payload. In particular, it expects `category`, `label`, `confidence`, and `{x, y, width, height}` boxes. This API sends `sorting_category`, `name`, `identification_confidence`, and `[x1, y1, x2, y2]` boxes. Use the standalone API examples above to verify backend results and the [web demo](../README.md#run-the-web-demo) to verify the browser flow.
+
 ## Tests
 
 Run from `backend/` with the virtual environment active. The API tests use mocks and the checked-in catalog.
