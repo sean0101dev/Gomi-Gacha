@@ -1,6 +1,6 @@
 # Nakano data and photo handoff
 
-![BinSense photo lookup and Nakano data flow](data-flow.png)
+![Gomi Gacha photo lookup and Nakano data flow](data-flow.png)
 
 The mobile web app uploads one photo to Python. Python sends the photo and all **15 Nakano category definitions** to Nebius Token Factory in a single request. Python matches each observation to the local catalog, applies reviewed Nakano rules, and returns one card per item. This reference follows the [Phase 1 PRD](../../PRD.md).
 
