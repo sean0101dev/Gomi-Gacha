@@ -1,0 +1,103 @@
+/* ============================================================
+   Design tokens — the ONLY place raw colors, fonts, sizes,
+   radii and shadows are defined. Everything else uses var(--…).
+   Botanical "apothecary" system: warm cream + deep olive.
+   ============================================================ */
+:root {
+  /* Color — surfaces */
+  --color-background: #F4F6E6;
+  --color-surface: #E9EDD6;
+  --color-surface-alt: #F8F9EF;
+  --color-border: #DDE2C8;
+
+  /* Color — brand */
+  --color-primary: #3F5A2C;
+  --color-primary-dark: #2F4521;
+  --color-primary-soft: #DCE4C3;
+
+  /* Color — text */
+  --color-text-primary: #2A3520;
+  --color-text-secondary: #5E6852;
+  --color-text-muted: #8C9480;
+  --color-text-on-primary: #F4F6E6;
+  --color-text-on-primary-muted: rgba(244, 246, 230, 0.75);
+
+  /* Color — accents (used sparingly) */
+  --color-star: #E8B923;          /* only "small yellow" exception: low-confidence cues */
+  --color-star-empty: #CFCFC0;
+  --color-badge-bg: rgba(169, 185, 143, 0.7);
+  --color-danger: #9A3B2E;
+  --color-focus: #3F5A2C;
+  --color-photo-bg: #2A3520;
+
+  /* Color — trash categories (earthy, muted; distinguishable on photo boxes).
+     Referenced from src/i18n/categories.js as var(--cat-<code>). */
+  --cat-burnable: #A4573A;
+  --cat-non_burnable: #5F6B73;
+  --cat-plastic: #9A7428;
+  --cat-pet_bottle: #3F7A6B;
+  --cat-bottles_cans: #3E5C7A;
+  --cat-paper: #7A5C3A;
+  --cat-hazardous: #8E3B46;
+  --cat-bulky: #6A5480;
+  --cat-unknown: #6F7565;
+
+  /* Typography — families */
+  --font-display: "Gelasio", "Young Serif", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", Georgia, serif;
+  --font-logo: "Cormorant Garamond", "Cinzel", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --font-body: "DM Sans", "Outfit", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI",
+    system-ui, -apple-system, sans-serif;
+
+  /* Typography — scale (mobile px) */
+  --text-hero: 28px;
+  --text-section: 20px;
+  --text-card: 17px;
+  --text-body: 14px;
+  --text-button: 15px;
+  --text-link: 13px;
+  --text-small: 12px;
+  --text-eyebrow: 11px;
+  --text-logo: 22px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --leading-tight: 1.2;
+  --leading-body: 1.5;
+  --tracking-eyebrow: 0.08em;
+
+  /* Spacing — 4px base */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --screen-padding: 20px;
+  --section-gap: 28px;
+  --content-max: 540px;
+
+  /* Radius */
+  --radius-container: 18px;
+  --radius-card: 16px;
+  --radius-image: 12px;
+  --radius-button: 10px;
+  --radius-icon: 12px;
+  --radius-small: 6px;
+  --radius-pill: 999px;
+
+  /* Sizing */
+  --button-height: 48px;
+  --icon-button: 40px;
+  --tap-min: 44px;
+
+  /* Elevation */
+  --shadow-soft: 0 4px 16px rgba(63, 90, 44, 0.08);
+  --shadow-raised: 0 8px 24px rgba(63, 90, 44, 0.14);
+
+  /* Motion */
+  --ease: cubic-bezier(.2, .7, .3, 1);
+  --duration: .2s;
+}
