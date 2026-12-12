@@ -71,13 +71,19 @@ export function mapAnalyzeResponse(raw) {
       return {
         id: item?.id ?? `item-${index + 1}`,
         category: item?.status === 'unidentified' ? 'unknown' : category,
+        sortingCategory: item?.status === 'unidentified' ? null : item?.sorting_category,
         label: { en: label, ja: name || label },
         confidence: item?.identification_confidence ?? 0,
         bbox,
         status: ['identified', 'conditional', 'unidentified'].includes(item?.status) ? item.status : 'identified',
         alternatives: (Array.isArray(item?.outcomes) ? item.outcomes : [])
-          .map(outcome => ({ category: mapCategory(outcome?.sorting_category), confidence: null, condition: outcome?.condition || null }))
-          .filter(outcome => outcome.category !== 'unknown' && outcome.category !== category),
+          .filter(outcome => typeof outcome?.sorting_category === 'string' && outcome.sorting_category.trim())
+          .map(outcome => ({
+            category: mapCategory(outcome.sorting_category),
+            sortingCategory: outcome.sorting_category,
+            confidence: null,
+            condition: outcome.condition || null,
+          })),
         notes: instructions.map(text => ({ en: text, ja: text })),
         noteKeys: [],
         rule: null,

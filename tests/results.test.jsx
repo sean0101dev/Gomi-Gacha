@@ -6,6 +6,7 @@ import { LanguageToggle } from '../src/components/TopBar.jsx';
 import { ResultsPage } from '../src/pages/ResultsPage.jsx';
 import { mockResponse } from '../src/api/mockResponse.js';
 import { normalizeResponse } from '../src/api/contract.js';
+import { mapAnalyzeResponse } from '../src/api/analyze.js';
 
 const ward = { id: 'nakano', name: { en: 'Nakano City', ja: '中野区' } };
 const photo = { url: 'blob:x', width: 600, height: 600 };
@@ -27,6 +28,22 @@ describe('results page', () => {
     expect(box.style.left).toBe('8%');
     expect(box.style.width).toBe('22%');
     expect(screen.getByRole('button', { name: /PET bottle PET bottles/ }).getAttribute('aria-expanded')).toBe('true');
+  });
+
+  it('displays the API sorting label and preparation for an identified laptop', () => {
+    const data = normalizeResponse(mapAnalyzeResponse({ items: [{
+      id: 'item-1',
+      name: 'Laptop',
+      status: 'identified',
+      sorting_category: 'Computers (separate recycling)',
+      preparation: ['Contact the manufacturer for collection.'],
+      identification_confidence: 0.92,
+    }] }));
+
+    renderResults({ status: 'ready', data });
+    expect(screen.getByRole('button', { name: /Laptop Computers \(separate recycling\)/ })).toBeTruthy();
+    expect(screen.getByText('Contact the manufacturer for collection.')).toBeTruthy();
+    expect(screen.queryByText('Unknown')).toBeNull();
   });
 
   it('tapping a box opens its card; low confidence shows alternatives', () => {

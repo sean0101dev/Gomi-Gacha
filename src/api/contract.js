@@ -15,6 +15,7 @@
  *
  * @typedef {Object} Alternative
  * @property {string} category        Category code, see src/i18n/categories.js
+ * @property {string|null} [sortingCategory]  Display label from the analyze API.
  * @property {number} confidence      0–1
  *
  * @typedef {Object} Rule
@@ -24,7 +25,8 @@
  *
  * @typedef {Object} DetectedItem
  * @property {string} id
- * @property {string} category        Category code (top guess)
+ * @property {string} category        Category code for local presentation
+ * @property {string|null} [sortingCategory]  Display label from the analyze API.
  * @property {Localized} [label]      What the object is, e.g. "PET bottle". Falls back to category name.
  * @property {number} confidence      0–1
  * @property {BBox|null} bbox
@@ -71,13 +73,19 @@ export function normalizeResponse(raw) {
     items: items.map((item, index) => ({
       id: String(item?.id ?? `item-${index + 1}`),
       category: typeof item?.category === 'string' ? item.category : 'unknown',
+      sortingCategory: typeof item?.sortingCategory === 'string' ? item.sortingCategory.trim() || null : null,
       status: item?.status ?? 'identified',
       label: item?.label ?? null,
       confidence: clamp01(Number(item?.confidence)),
       bbox: normalizeBox(item?.bbox, raw?.image),
       alternatives: (Array.isArray(item?.alternatives) ? item.alternatives : [])
         .filter(alt => typeof alt?.category === 'string')
-        .map(alt => ({ category: alt.category, confidence: alt.confidence == null ? null : clamp01(Number(alt.confidence)), condition: alt?.condition ?? null }))
+        .map(alt => ({
+          category: alt.category,
+          sortingCategory: typeof alt.sortingCategory === 'string' ? alt.sortingCategory.trim() || null : null,
+          confidence: alt.confidence == null ? null : clamp01(Number(alt.confidence)),
+          condition: alt.condition ?? null,
+        }))
         .sort((a, b) => b.confidence - a.confidence),
       noteKeys: Array.isArray(item?.noteKeys) ? item.noteKeys : [],
       notes: Array.isArray(item?.notes) ? item.notes : [],
