@@ -12,6 +12,7 @@ from app.schemas import (
     DisposalRuleResponse,
     RegionInfo,
 )
+from app.services.image_utils import normalize_bbox
 from app.services.repository import CatalogReleaseSnapshot, CatalogRepository
 
 DEFAULT_NAKANO_GUIDE_URL = "https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/leaflet.html"
@@ -241,6 +242,7 @@ class NakanoCatalogService:
         reviewed_rules_by_item = self._reviewed_rules_by_item[rid]
 
         item_dom_id = f"item-{index}"
+        norm_bbox = normalize_bbox(obs.bbox)
 
         # 識別不能なアイテムは retake_photo を返す
         if not obs.label_ja and not obs.label_en:
@@ -255,6 +257,7 @@ class NakanoCatalogService:
                 source_url=None,
                 next_action="retake_photo",
                 identification_confidence=obs.identification_confidence,
+                bbox=norm_bbox,
                 rules=[],
                 special_rules=[],
             )
@@ -307,6 +310,7 @@ class NakanoCatalogService:
                 source_url=source_url,
                 next_action=None,
                 identification_confidence=confidence,
+                bbox=norm_bbox,
                 rules=[_to_rule_response(r) for r in standard_rules],
                 special_rules=[_to_rule_response(r) for r in special_rules],
             )
@@ -341,6 +345,7 @@ class NakanoCatalogService:
                 source_url=DEFAULT_NAKANO_GUIDE_URL,
                 next_action=None,
                 identification_confidence=confidence,
+                bbox=norm_bbox,
                 rules=rules,
                 special_rules=[],
             )
@@ -360,6 +365,7 @@ class NakanoCatalogService:
             source_url=DEFAULT_NAKANO_GUIDE_URL,
             next_action=None,
             identification_confidence=confidence,
+            bbox=norm_bbox,
             rules=[],
             special_rules=[],
         )

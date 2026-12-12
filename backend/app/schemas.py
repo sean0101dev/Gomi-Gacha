@@ -44,6 +44,10 @@ class AIObservationItem(BaseModel):
     visible_evidence: list[str] = Field(default_factory=list)
     category_hint: str | None = None
     identification_confidence: float | None = Field(default=None, ge=0.0, le=1.0)
+    bbox: list[float] | None = Field(
+        default=None,
+        description="バウンディングボックス [x1, y1, x2, y2]（0.0〜1.0 または 0〜1000）",
+    )
 
 
 class AIAnalyzeOutput(BaseModel):
@@ -91,6 +95,10 @@ class AnalyzedWasteItem(BaseModel):
     source_url: str | None = None
     next_action: Literal["retake_photo"] | None = None
     identification_confidence: float | None = Field(default=None, ge=0.0, le=1.0)
+    bbox: list[float] | None = Field(
+        default=None,
+        description="正規化バウンディングボックス [x1, y1, x2, y2]（0.0〜1.0）",
+    )
     rules: list[DisposalRuleResponse] = Field(default_factory=list)
     special_rules: list[DisposalRuleResponse] = Field(default_factory=list)
 

@@ -45,6 +45,7 @@ class GeneralItemLLMClient(BaseLLMClient):
                     visible_evidence=["Metal ice pick"],
                     category_hint="ceramics_glass_metal",
                     identification_confidence=0.89,
+                    bbox=[0.1, 0.2, 0.7, 0.8],
                 )
             ]
         )
@@ -93,6 +94,7 @@ def test_analyze_matches_phase_one_contract_fixture() -> None:
     )
     expected = json.loads(contract_path.read_text(encoding="utf-8"))["example_ui_response"]
     for item in expected["items"]:
+        item["bbox"] = None
         for key in ("rules", "special_rules"):
             item[key] = [
                 {k: v for k, v in r.items() if k not in ("catalog_item_id", "source_url")}
@@ -130,6 +132,7 @@ def test_analyze_general_catalog_item() -> None:
     body = res.json()
     assert body["item_number"] == 1
     item = body["items"][0]
+    assert item["bbox"] == [0.1, 0.2, 0.7, 0.8]
     assert item["catalog_item_id"] == "nk_9bcf659ca3e5"
     assert item["status"] == "identified"
     assert item["sorting_category"] == "Ceramics, glass, and metal waste"

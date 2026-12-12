@@ -40,12 +40,14 @@ def _build_user_prompt(instruction: str, categories: list[AICategoryDefinition])
         '      "visible_text": ["string"],\n'
         '      "visible_evidence": ["string"],\n'
         '      "category_hint": "one of the category IDs above or null",\n'
-        '      "identification_confidence": 0.95\n'
+        '      "identification_confidence": 0.95,\n'
+        '      "bbox": [0.10, 0.20, 0.45, 0.85]\n'
         "    }\n"
         "  ]\n"
         "}\n"
         "Rules:\n"
         "- List every visible household waste item separately (if two identical bottles appear, include two entries).\n"
+        "- For each item, provide `bbox` as `[x1, y1, x2, y2]` normalized to 0.0–1.0 (`x1 < x2`, `y1 < y2`, where [0,0] is top-left and [1,1] is bottom-right), or null if the boundary cannot be determined.\n"
         "- If an object is obscured or cannot be identified reliably, set label_ja, label_en, category_hint, and identification_confidence to null and explain why in visible_evidence.\n"
         "- If no waste items are visible, return {\"items\": []}.\n"
     )

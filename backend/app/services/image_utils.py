@@ -49,3 +49,30 @@ def validate_and_preprocess_image(
             return output.getvalue(), "image/jpeg"
     except UnidentifiedImageError as exc:
         raise ImageValidationError("有効な画像ファイルとして読み込めませんでした。") from exc
+
+
+def normalize_bbox(raw_bbox: list[float] | None) -> list[float] | None:
+    """
+    モデルが返した bbox を [x1, y1, x2, y2] (0.0〜1.0) に安全正規化する。
+    0〜1000 スケールで返ってきた場合も自動補正する。
+    """
+    if not raw_bbox or len(raw_bbox) != 4:
+        return None
+    try:
+        vals = [float(v) for v in raw_bbox]
+    except (TypeError, ValueError):
+        return None
+
+    # 1.0 を超える値が含まれていれば 0〜1000 スケールとみなして正規化
+    if any(v > 1.0 for v in vals):
+        vals = [v / 1000.0 for v in vals]
+
+    x1 = max(0.0, min(1.0, min(vals[0], vals[2])))
+    y1 = max(0.0, min(1.0, min(vals[1], vals[3])))
+    x2 = max(0.0, min(1.0, max(vals[0], vals[2])))
+    y2 = max(0.0, min(1.0, max(vals[1], vals[3])))
+
+    if (x2 - x1) < 0.01 or (y2 - y1) < 0.01:
+        return None
+
+    return [round(x1, 4), round(y1, 4), round(x2, 4), round(y2, 4)]
