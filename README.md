@@ -1,27 +1,46 @@
 # Gomi Gacha
 
-A project for a four-person team.
+Gomi Gacha is a mobile web app for sorting household waste in Nakano City, Tokyo. Its goal is to turn one photo of several items into separate results with a disposal category and preparation steps for each item.
 
-Start feature branches from `develop` and open pull requests back into `develop`. Keep `main` for stable milestones.
+For example, the Phase 1 backend explains where to put a PET bottle’s cap and label, how to prepare a drink can, and how to sort a food tray depending on whether it rinses clean. Built for Applied AI Hackathon Tokyo, the backend uses Nebius Token Factory for item recognition and applies Nakano’s catalog and reviewed disposal rules.
 
-## Local camera prototype
+## Run the web demo
+
+Use Node.js 24 to install dependencies and start Vite from the repository root.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open the printed localhost URL on the development machine. For an iPhone, use `npm run dev:https` and follow the certificate, integration, and acceptance instructions in [Camera capture](docs/CAMERA_CAPTURE.md). This slice captures only the central square guide as a size-limited JPEG and freezes it for review; pressing Scan submits it for identification.
+Open the URL printed by Vite and choose **Try with a sample photo** to see the annotated photo and item cards. Switch between English and Japanese from the top bar. The sample always uses mock results with illustrative collection days.
 
-Checks: `npm test`, `npm run build`. Desktop camera flow: keep HTTPS running, then `PLAYWRIGHT_CHANNEL=chrome npm run test:browser` (installed Chrome required).
+You can also upload a photo or use the camera. The camera captures the square inside the guide as a JPEG and shows a preview with **Retake** and **Scan**. **Scan** submits the preview for analysis. For a phone on your local network, run `npm run dev:https` and follow the [phone camera setup](docs/CAMERA_CAPTURE.md#iphone-15--chrome-local-https).
 
-With the preview running, `LIVE_BACKEND=1 PLAYWRIGHT_CHANNEL=chrome npm run test:browser -- tests/browser/live-backend.spec.js` performs a real Nebius + PostgreSQL analysis instead of intercepting the API request. The live test requires the configured team backend to be reachable.
+## Run the backend
 
-## UI (two pages, EN / 日本語)
+The [FastAPI setup guide](backend/README.md) covers the API, mock mode, live recognition with Nebius, and optional PostgreSQL. Test the backend directly through Swagger or a multipart upload.
 
-`npm run dev`, then open the URL. Camera and uploaded photos call the real backend through the same-origin `/api` proxy; `GOMI_API_TARGET` in `.env.local` overrides the local backend address in `.env.example`. The explicitly labeled **Try with a sample photo** action remains mock-only for UI previews. See [UI data contract](docs/UI_DATA_CONTRACT.md) for field mapping and deployment requirements.
+Camera and uploaded photos call the backend through Vite's same-origin `/api` proxy. Copy `.env.example` to `.env.local` and set `GOMI_API_TARGET` to the backend URL if you need to override the default. The frontend adapter maps the [Phase 1 API response](docs/reference/nakano/phase-one-contract.json) to the [UI data contract](docs/UI_DATA_CONTRACT.md), which also covers deployment.
 
-- Copy (EN/JA): `src/i18n/` — no runtime translation
-- Pages: `src/pages/CapturePage.jsx`, `src/pages/ResultsPage.jsx`
-- Components: `src/components/` (photo boxes, expandable item cards, language toggle)
-- API seam: `src/api/analyze.js`; mock: `src/api/mockResponse.js`
+## Verify locally
+
+```sh
+npm test
+npm run build
+```
+
+See the [camera guide](docs/CAMERA_CAPTURE.md#verification) for browser tests and the [backend guide](backend/README.md#tests) for API tests. With the preview running and the configured team backend reachable, you can also run the live Nebius and PostgreSQL check.
+
+```sh
+LIVE_BACKEND=1 PLAYWRIGHT_CHANNEL=chrome npm run test:browser -- tests/browser/live-backend.spec.js
+```
+
+## Project references
+
+- [Phase 1 product requirements](docs/PRD.md)
+- [Nakano data sources and photo analysis flow](docs/reference/nakano/README.md)
+
+## Contributing
+
+Start feature branches from `develop` and open pull requests back into `develop`. Keep `main` for stable milestones.

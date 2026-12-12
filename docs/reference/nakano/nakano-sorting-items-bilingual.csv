@@ -1,0 +1,1213 @@
+﻿ごみの品目,インデックス,種別,説明,GIS搭載用住所,経度,緯度,分類,item_id,item_name_en,category_en,instructions_en
+アイスピック,あいすぴっく,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9bcf659ca3e5,Ice pick,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+アイス枕,あいすまくら,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_902b041888a0,Ice pillow,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+アイロン,あいろん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_823c37c04e68,Iron,"Ceramics, glass, and metal waste",
+アイロン台,あいろんだい,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_419c8a1c022d,Ironing board,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+アイロンプリント紙（捺染紙）,あいろんぷりんとし（なっせんし）,燃やすごみ,古紙再生の妨げとなるため集団回収（古紙回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6a3b3e7b354b,Iron-on print paper (printed paper),Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+空き缶（飲食用以外のもの）,あきかん（いんしょくよういがいのもの）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ecdd41d09fa5,Empty cans (other than for food and drink),"Ceramics, glass, and metal waste",
+空き缶（飲食用）,あきかん（いんしょくよう）,びん・缶・ペットボトル,ペットフード缶含みます。水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0e0da7e6531c,Empty can (for food and drink),"Bottles, cans, and PET bottles",Pet-food cans are included. Rinse lightly with water to remove residue before setting them out.
+空き箱,あきばこ,古紙（集団回収）,汚れやにおいが取れないものは燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e96d6837991a,Empty box,Paper and cardboard (community collection),Put items with stains or odors that cannot be removed out as burnable waste.
+空きびん（飲食用以外のもの）,あきびん（いんしょくよういがいのもの）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2d0215d29461,Empty non-food glass bottle,"Ceramics, glass, and metal waste",
+空きびん（飲食用）,あきびん（いんしょくよう）,びん・缶・ペットボトル,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_db40f1f86167,Empty food or drink bottle,"Bottles, cans, and PET bottles",Rinse lightly with water to remove residue before setting it out.
+アクセサリー（金属製）,あくせさりー（きんぞくせい）,陶器・ガラス・金属ごみ,プラスチック製のものは燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c81328995c74,Accessories (metal),"Ceramics, glass, and metal waste",Put plastic versions out as burnable waste.
+足ふきマット,あしふきまっと,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_174a1d3516be,Foot wipe mat,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+足踏みミシン,あしふみみしん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1f690c027a40,Foot treadle sewing machine,Bulky waste,
+アタッシュケース（金属製）,あたっしゅけーす（きんぞくせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f84303fac773,Attache case (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+アタッシュケース（木製・プラスチック製）,あたっしゅけーす（もくせい・ぷらすちっくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_04815ec3138b,Attache case (wooden/plastic),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+圧着はがき,あっちゃくはがき,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_99ec4fd7fdde,Crimp postcard,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+厚紙,あつがみ,古紙（集団回収）,汚れやにおいが取れないものは燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ea366c517044,Cardboard,Paper and cardboard (community collection),Put items with stains or odors that cannot be removed out as burnable waste.
+圧力鍋,あつりょくなべ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_47a4b20e9f87,Pressure cooker,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+油とり紙,あぶらとりかみ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ba47e6c90201,Oil absorbing paper,Burnable waste,
+油（食用油以外）,あぶら（しょくようあぶらいがい）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e9088099cf48,Oil (other than edible oil),Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+油（食用の植物油）,あぶら（しょくようのしょくぶつあぶら）,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_11b65a88e922,Oil (edible vegetable oil),Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+編み機,あみき,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bc00f6896b8d,Knitting machine,Bulky waste,
+網戸,あみど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_13f214c71ba5,Screen door,Bulky waste,
+アルバム,あるばむ,燃やすごみ,金属部分が外せる場合は、外して陶器・ガラス・金属ごみへ出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_84224c1aa684,Album,Burnable waste,"If the metal parts are removable, remove them and put them out with ceramics, glass, and metal waste."
+アルミ缶（飲食用以外のもの）,あるみかん（いんしょくよういがいのもの）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e02d88cfe3b3,Aluminum cans (other than food and beverage use),"Ceramics, glass, and metal waste",
+アルミ缶（飲食用）,あるみかん（いんしょくよう）,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_71577769a98b,Aluminum can (for food and drink),"Bottles, cans, and PET bottles",
+アルミコーティング紙,あるみこーてぃんぐし,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3efe7a59464a,Aluminum coated paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+アルミホイル,あるみほいる,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_337ec05edbbe,Aluminum foil,"Ceramics, glass, and metal waste",
+あんか,あんか,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e430d612f6ec,Anka,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+安全ピン,あんぜんぴん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f78263040795,Safety pin,"Ceramics, glass, and metal waste",
+アンテナ（BSアンテナなど）,あんてな（びーえすあんてななど）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_eb701923ae32,"Antenna (BS antenna, etc.)",Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"アンプ
+※オーディオ機器","あんぷ
+※おーでぃおきき",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e09f57c61375,Amplifier *Audio equipment,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+石,いし,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e6df66d46112,Stone,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+衣装ケース（プラスチック製）,いしょうけーす（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_edf9b9d3b995,Costume case (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+衣装ケース（木製）,いしょうけーす（もくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5f6b201c1efc,Costume case (wooden),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+いす（金属製）,いす（きんぞくせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2388b4d68b52,Chair (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+いす（プラスチック製）,いす（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_488b6cc8b35a,Chair (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+いす（木製）,いす（もくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4989c7bd00db,Chair (wooden),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+板（ガラス製）,いた（がらすせい）,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。一辺が30cmを超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_afc1090b6fbf,Plate (glass),"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents. If any side exceeds 30 cm, it is bulky waste."
+板（金属製）,いた（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7346d5345c6f,Plate (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+板（木製・プラスチック製）,いた（もくせい・ぷらすちっくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_eb48e901d3af,Board (wooden/plastic),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+一面鏡・姿見,いちめんきょう・すがたみ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d9472117eb07,One-sided mirror/full-length mirror,Bulky waste,
+"一輪車
+※子供用遊具","いちりんしゃ
+※こどもようゆうぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_835879b98b10,Unicycle (children’s play equipment),Bulky waste,
+一升びん,いっしょうびん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75cb3801c17b,1.8-liter bottle (issho bottle),"Bottles, cans, and PET bottles",
+一斗缶,いっとかん,陶器・ガラス・金属ごみ,中身が入っている場合は収集できません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_48d6b3f6baa3,18-liter metal can (itto can),"Ceramics, glass, and metal waste","Items that still contain their contents cannot be collected. Contact the retailer, manufacturer, or a specialist disposal company."
+"犬小屋
+※ペット小屋","いぬごや
+※ぺっとこや",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5666db214f8e,Dog house *Pet house,Bulky waste,
+鋳物（食器類）,いもの（しょっきるい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0a4889b4badf,Castings (tableware),"Ceramics, glass, and metal waste",
+イヤホン,いやほん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bf761951b730,earphones,"Ceramics, glass, and metal waste",
+医療廃棄物（業務用）,いりょうようはいきぶつ（ぎょうむよう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7be7c02dc24b,Medical waste (commercial use),Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+医療廃棄物（在宅用）,いりょうようはいきぶつ（ざいたくよう）,燃やすごみ,注射針は区では収集できません。受診した病院または購入した薬局に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_92975e0a6dcb,Medical waste (for home use),Burnable waste,The ward does not collect injection needles. Contact the hospital where you received treatment or the pharmacy where you bought them.
+衣類,いるい,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_24e039318c7f,Clothing,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+衣類乾燥機,いるいかんそうき,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f4cb12237401,Clothes dryer,Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+衣類（汚れたもの）,いるい（よごれたもの）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c367ba792448,Clothing (dirty),Burnable waste,
+入れ歯,いれば,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bf6bed8e164b,Dentures,"Ceramics, glass, and metal waste",
+色鉛筆,いろえんぴつ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6bd2142a2606,Colored pencil,Burnable waste,
+引火物各種,いんかぶつかくしゅ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_aa08c7b06d2f,Various flammable materials,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+印鑑（石・金属製）,いんかん（いし・きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7b27055ea874,Seal (stone/metal),"Ceramics, glass, and metal waste",
+印鑑（角・牙・木製）,いんかん（つの・きば・もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f5275fd476a8,Seal (horn/tusk/wooden),Burnable waste,
+印鑑（プラスチック製）,いんかん（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a4033b2581f8,Seal (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+インク,いんく,燃やすごみ,紙や布にしみこませて出してください。多量の場合は販売店または専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6fccac71e3fc,Ink,Burnable waste,"Absorb it into paper or cloth before setting it out. For large quantities, contact the retailer or a specialist disposal company."
+インクカートリッジ（プリンター用）,いんくかーとりっじ（ぷりんたーよう）,インクカートリッジ（拠点回収）,"インクカートリッジ（プリンター用）は社会福祉協議会が集めています。区役所、リサイクル展示室、区民活動センターに設置してある「インクカートリッジ回収箱」へ入れてください。
+回収箱に出せない場合は、燃やすごみにお出しください。
+詳しくは区のホームページをご覧ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d013474.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0fa1d8be9a18,Ink cartridge (for printer),Ink cartridges (drop-off),"The Council of Social Welfare collects used printer ink cartridges. Use the collection boxes at the ward office, Recycling Exhibition Room, or neighborhood activity centers. If you cannot use a collection box, put it out as burnable waste. For details, see the ward website. https://www.city.tokyo-nakano.lg.jp/dept/473000/d013474.html"
+インクリボン,いんくりぼん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6e1bdd06e2ca,Ink ribbon,Burnable waste,
+ウインドファン,うぃんどふぁん,粗大ごみ,200㎝未満のものに限ります。200㎝を超える場合は販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f39e5836a40f,Wind fan,Bulky waste,"Only items under 200 cm are accepted. If it exceeds 200 cm, contact the retailer, manufacturer, or a specialist disposal company."
+植木,うえき,燃やすごみ,50cm以下に切って出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4d0e598dff9b,Plants,Burnable waste,Cut it into lengths of 50 cm or less before setting it out.
+植木鉢（素焼き、陶器製・金属製）,うえきばち（すやき・とうきせい・きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4f0951d60542,"Flower pot (unglazed, ceramic/metal)","Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+植木鉢（プラスチック製）,うえきばち（ぷらすちっくせい）,資源プラスチック,"汚れを落としてからお出しください。
+プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_05af41c84e8d,Flower pot (plastic),Recyclable plastics,"Clean it before setting it out. Items containing materials other than plastic are burnable waste. If any side exceeds 30 cm, it is bulky waste."
+ウォシュレット（簡易便座）,うぉしゅれっと（かんいべんざ）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_de99053ba08f,Washlet (simple toilet seat),Bulky waste,
+"ウォーキングマシン
+※健康器具","うぉーきんぐましん
+※けんこうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_747724c7fa33,Walking machine *Health equipment,Bulky waste,
+浮き輪,うきわ,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ccf7faa7fd65,Float ring,Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+うちわ,うちわ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6dc0b57ebfb2,Fan,Burnable waste,
+"ウッドカーペット
+※敷物","うっどかーぺっと
+※しきもの",粗大ごみ,200㎝以下に切って出してください。200cmを超える場合は専門業者に相談して下さい。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3491a2ee9978,Wood carpet *Rug,Bulky waste,"Cut it into lengths of 200 cm or less before setting it out. If it exceeds 200 cm, contact a specialist disposal company."
+腕時計,うでどけい,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_edad61ef4cf3,Watch,"Ceramics, glass, and metal waste",
+"乳母車（ベビーカー）
+※乳児用具","うばぐるま（べびーかー）
+※にゅうじようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ef3355e401ae,Baby carriage (stroller) *Infant equipment,Bulky waste,
+梅酒（果実酒）を漬けるびん,うめしゅ（かじつしゅ）をつけるびん,陶器・ガラス・金属ごみ,ふたは、プラスチック製なら燃やすごみ、金属製なら陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b076beeffb2c,Bottle for soaking plum wine (fruit wine),"Ceramics, glass, and metal waste","Put a plastic lid out as burnable waste and a metal lid out with ceramics, glass, and metal waste."
+"羽毛ふとん
+※布団","うもうふとん
+※ふとん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a59d888a0dc4,Down comforter *Futon,Bulky waste,
+ウレタン製品,うれたんせいひん,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a77e0d75a67f,Urethane products,Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+運動靴,うんどうぐつ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_727283d7f6a2,Sports shoes,Burnable waste,
+エアコン,えあこん,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_238c41e1b932,Air conditioner,Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+"エアロバイク
+※健康器具","えあろばいく
+※けんこうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0b64a91c144b,Exercise bike *Health equipment,Bulky waste,
+映写機（プロジェクター）,えいしゃき（ぷろじぇくたー）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fc48f6930f8d,Movie projector,Bulky waste,
+栄養ドリンクのびん,えいようどりんくのびん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5c7acd770cb3,Energy drink bottle,"Bottles, cans, and PET bottles",
+ＳＤカード,えすでぃーかーど,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_17005dc9b0f1,SD card,"Ceramics, glass, and metal waste",
+枝切りはさみ,えだきりばさみ,陶器・ガラス・金属ごみ,危険のないよう先端を紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。一辺が30cmを超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_747a8011bf1b,Branch cutting scissors,"Ceramics, glass, and metal waste","Wrap the tip safely in paper or similar material, bag it separately from other waste, and label the bag with its contents. If any side exceeds 30 cm, it is bulky waste."
+枝（木）,えだ（き）,燃やすごみ,"50cm以下に切って出してください。
+一度に45リットルのごみ袋で5袋以上出す場合は有料（臨時ごみ）になります。清掃事務所（電話番号03-3387-5353）にご相談ください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c137af173fa2,Branch (tree),Burnable waste,Cut it into lengths of 50 cm or less. A fee applies for a special collection of five or more 45-liter bags at once. Contact the sanitation office at 03-3387-5353.
+絵の具チューブ（金属製）,えのぐちゅーぶ（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c0fde4aaa0b0,Paint tube (metal),"Ceramics, glass, and metal waste",
+絵の具チューブ（プラスチック製）,えのぐちゅーぶ（ぷらすちっくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cffe65e6cac7,Paint tube (plastic),Burnable waste,
+絵本,えほん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5d02d6d31c64,Picture book,Paper and cardboard (community collection),
+ＭＤケース,えむでぃけーす,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e07ec2f5f76c,MD case,Recyclable plastics,
+"ＭＤプレーヤー
+※オーディオ機器","えむでぃぷれーやー
+※おーでぃおきき",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7693ec5732fe,MD player *Audio equipment,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ＭＤプレーヤー（ポータブル）,えむでぃぷれーやー（ぽーたぶる）,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_307377b335df,MD player (portable),Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+ＭＤラジカセ,えむでぃらじかせ,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5183bc7d2b58,MD radio cassette player,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ＭＤ（ミニディスク）,えむでぃ（みにでぃすく）,燃やすごみ,ケースは資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75679dcd902c,MD (Mini Disc),Burnable waste,Put the case out as recyclable plastics.
+エレクトーン,えれくとーん,粗大ごみ,鍵盤2段式の場合は、販売店または専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9410ec96b4e4,Electone,Bulky waste,"For an instrument with two tiers of keys, contact the retailer or a specialist disposal company."
+園芸用支柱（金属製）,えんげいようしちゅう（きんぞくせい）,陶器・ガラス・金属ごみ,一辺の長さが30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_78e38565e341,Gardening prop (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+園芸用支柱（プラスチック・木製）,えんげいようしちゅう（ぷらすちっく・もくせい）,燃やすごみ,一辺の長さが30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b041e6172814,Gardening support (plastic/wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+エンジンオイル,えんじんおいる,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b78e34835d54,Engine oil,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+延長コード,えんちょうこーど,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ba517eddc46e,Extension cord,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+鉛筆,えんぴつ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4e840ad99d76,Pencil,Burnable waste,
+鉛筆削り器（手動・電動・携帯用）,えんぴつけずりき（しゅどう・でんどうよう・けいたいよう）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5de43c28dca2,Pencil sharpener (manual/electric/portable),"Ceramics, glass, and metal waste",
+ACアダプター,えーしーあだぷたー,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f3d3e31fcb41,AC adapter,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+オイル缶,おいるかん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_df179fda80bc,Oil can,"Ceramics, glass, and metal waste",
+"オイルヒーター
+※暖房器具","おいるひーたー
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e1f39c1b89fb,Oil heater *Heating equipment,Bulky waste,
+オイル（食用の植物油）,おいる（しょくようのしょくぶつあぶら）,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_88f09da417d1,Oil (edible vegetable oil),Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+お菓子の缶,おかしのかん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_47894aa850cc,Sweets can,"Bottles, cans, and PET bottles",
+お菓子の箱（紙製）,おかしのはこ（かみせい）,古紙（集団回収）,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_841bff505967,Sweets box (paper),Paper and cardboard (community collection),"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+お菓子の袋（プラスチック製）,おかしのふくろ（ぷらすちっくせい）,資源プラスチック,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_882f3759ff3f,Sweets bag (plastic),Recyclable plastics,"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+置時計,おきどけい,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3da2ba794bb9,Table clock,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+置物（金属・陶器製）,おきもの（きんぞく・とうきせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_548a0c9d8117,Ornament (metal/ceramic),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+置物（プラスチック製）,おきもの（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_241c14181199,Figurine (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+置物（木製）,おきもの（もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_39546b379db7,Figurine (wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+おけ・たらい（金属製）,おけ・たらい（きんぞくせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9cad99baf81f,Pail/trough (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+おけ・たらい（プラスチック製）,おけ・たらい（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2c61d004253d,Pail/trough (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+おけ・たらい（木製）,おけ・たらい（もくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f1b4018e1665,Wooden pail or washbasin,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+おたま（金属・陶器製）,おたま（きんぞく・とうきせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cc12e13e9299,Ladle (metal/ceramic),"Ceramics, glass, and metal waste",
+おたま（プラスチック製）,おたま（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_11ec8587843e,Ladle (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+おたま（木製）,おたま（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_08fd9380d252,Ladle (wooden),Burnable waste,
+落ち葉,おちば,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_61e5dd125a6e,Fallen leaves,Burnable waste,
+お風呂マット,おふろまっと,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c7c7cb2f3bf8,Bath mat,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+お盆（金属製）,おぼん（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_56723e997615,Obon (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+お盆（プラスチック製）,おぼん（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_275869e8bbd6,Obon (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+お盆（木製）,おぼん（もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a51e79cf3fa3,Obon (wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+"おまる
+※トイレ","おまる
+※といれ",粗大ごみ,汚物は取り除いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_19c67c0d74ce,Child’s potty,Bulky waste,Remove any excrement before setting it out.
+おむつ（紙製・布製）,おむつ（かみせい・ぬのせい）,燃やすごみ,汚物は取り除いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9fae9b79d338,Diaper (paper/cloth),Burnable waste,Remove any excrement before setting it out.
+おもちゃ（金属製）,おもちゃ（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2e004b875daa,Toy (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+おもちゃ（プラスチック製）,おもちゃ（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+電動式の物は、電池を取り外して陶器・ガラス・金属ごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b58a970f0638,Toy (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. For battery-powered items, remove the batteries and put the item out with ceramics, glass, and metal waste. If any side exceeds 30 cm, it is bulky waste."
+おもちゃ（木製）,おもちゃ（もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_62b25da4e5b2,Toy (wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+"折りたたみ椅子
+※椅子","おりたたみいす
+※いす",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1208269452a5,Folding chair *Chair,Bulky waste,
+折りたたみ傘,おりたたみかさ,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8d1b50720aaf,Folding umbrella,"Ceramics, glass, and metal waste",
+折りたたみ自転車,おりたたみじてんしゃ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_dd46a215a62d,Folding bicycle,Bulky waste,
+オリーブオイル,おりーぶおいる,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fc9271f88e2d,Olive oil,Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+オルガン,おるがん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75504b15789d,Organ,Bulky waste,
+オルゴール,おるごーる,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d753e0f08f38,Music box,"Ceramics, glass, and metal waste",
+温水洗浄便座,おんすいせんじょうべんざ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b0213aa7b636,Warm water flush toilet seat,Bulky waste,
+温度計,おんどけい,陶器・ガラス・金属ごみ,水銀を含む場合は、他のごみとは別の袋に入れ、中身が何かを表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_df6523d86621,Thermometer,"Ceramics, glass, and metal waste","If it contains mercury, bag it separately from other waste and label the bag with its contents."
+ＯＡ用紙（コピー用紙）,おーえーようし（こぴーようし）,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9a8bba7f85c3,OA paper (copy paper),Paper and cardboard (community collection),
+オーディオラック,おーでぃおらっく,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f215537e1c7,Audio rack,Bulky waste,
+オートバイ,おーとばい,区では収集しないもの,"指定引取所や廃棄二輪車取扱店にお持ち込みください。
+最寄りの指定引取所や廃棄二輪車取扱店の所在地など、詳しくは二輪車リサイクルコールセンター（電話番号050-3000-0727）に直接お問い合わせいただくか、下記ホームページをご覧ください。
+・二輪車リサイクルコールセンター（外部サイト）
+https://www.jarc.or.jp/motorcycle/",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fd7c68001df1,Motorcycle,Items the ward does not collect,"Take it to a designated collection site or a dealer that accepts discarded motorcycles. For the nearest location and details, contact the Motorcycle Recycling Call Center at 050-3000-0727 or visit https://www.jarc.or.jp/motorcycle/."
+オーブントースター,おーぶんとーすたー,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a0c097dc5d17,Toaster oven,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"オーブンレンジ
+※電子レンジ","おーぶんれんじ
+※でんしれんじ",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4e089a87df3d,Microwave oven *Microwave oven,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+絵画,かいが,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_41f63588ae16,Painting,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+貝殻,かいがら,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5ab3b0b1722b,Seashell,Burnable waste,
+懐中電灯,かいちゅうでんとう,陶器・ガラス・金属ごみ,電池は抜いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f105f666356,Flashlight,"Ceramics, glass, and metal waste",Remove the batteries first.
+カイロ（充電式）,かいろ（じゅうでんしき）,陶器・ガラス・金属ごみ,電池は抜いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d476d8d1ca09,Cairo (rechargeable),"Ceramics, glass, and metal waste",Remove the batteries first.
+カイロ（使い捨て）,かいろ（つかいすて）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e0c349a854f5,Disposable hand warmer,"Ceramics, glass, and metal waste",
+鏡,かがみ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bf4f3ca1fd77,Mirror,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+鍵,かぎ,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1c59564ec66e,Key,"Ceramics, glass, and metal waste",
+掛時計,かけどけい,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c49c0d25f0af,Wall clock,"Ceramics, glass, and metal waste",
+傘,かさ,陶器・ガラス・金属ごみ,折りたたみ傘、30cm超の傘を含む,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bbb6574d7029,Umbrella,"Ceramics, glass, and metal waste",Includes folding umbrellas and umbrellas over 30 cm long.
+傘立て,かさたて,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e4e36932cc8a,Umbrella stand,Bulky waste,
+加湿器,かしつき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_807ddaef2049,Humidifier,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+カセットコンロ,かせっとこんろ,陶器・ガラス・金属ごみ,一辺が30cmを超える場合は粗大ごみです。カセットボンベは必ず外してください。外したボンベは、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_821adefa3f93,Cassette stove,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Remove the cassette gas canister. Bag the removed canister separately from other waste and label the bag with its contents."
+カセットテープ,かせっとてーぷ,燃やすごみ,ケースは資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_227aae2b23c1,Cassette tape,Burnable waste,Put the case out as recyclable plastics.
+カセットボンベ,かせっとぼんべ,陶器・ガラス・金属ごみ,できるだけ中身を使い切り、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_33b12548ff93,Portable stove gas canister,"Ceramics, glass, and metal waste","Use up as much of the contents as possible, bag it separately from other waste, and label the bag with its contents."
+カタログ,かたろぐ,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3f435649d45b,Catalog,Paper and cardboard (community collection),
+活性炭,かっせいたん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ac5d46025b6d,Activated carbon,Burnable waste,
+カッター,かったー,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2cdec724be04,Cutter,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+カップめんの容器・フタ（紙製）,かっぷめんのようき・ふた（かみせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_37a3febbd0a6,Cup noodle container/lid (paper),Burnable waste,
+カップめんの容器・フタ（プラスチック製）,かっぷめんのようき・ふた（ぷらすちっくせい）,資源プラスチック,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a62a7093112b,Cup noodle container/lid (plastic),Recyclable plastics,Rinse lightly with water to remove residue before setting it out.
+カップ（紙製・木製）,かっぷ（かみせい・もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_eda05b4c4614,Cup (paper/wooden),Burnable waste,
+カップ（金属製・陶器製）,かっぷ（きんぞくせい・とうきせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b3f036d47abc,Cup (metal/ceramic),"Ceramics, glass, and metal waste",
+カップ（プラスチック製）,かっぷ（ぷらすちっくせい）,資源プラスチック,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0bc9681fd585,Cup (plastic),Recyclable plastics,Rinse lightly with water to remove residue before setting it out.
+かつら,かつら,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fe05f377295a,Wig,Burnable waste,
+門松,かどまつ,粗大ごみ,一辺が30cm以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_955244604d0b,Kadomatsu,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+かなづち（トンカチ）,かなづち（とんかち）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7419667caf2a,Kanazuchi (tonkerchief),"Ceramics, glass, and metal waste",
+かばん（革製・布製・ビニール製）,かばん（かわせい・ぬのせい・びにーるせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b99be8049e35,Bag (leather/cloth/vinyl),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+画びょう,かびょう,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_343f9fa99a7d,Thumbtack,"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+花びん（陶器製・ガラス製）,かびん（とうきせい・がらすせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_60304cfe23f6,Vase (ceramic/glass),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+花びん（プラスチック製）,かびん（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b5318bab9263,Vase (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+かま（鎌）,かま（かま）,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ccbd29485a38,Kama (Sickle),"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+紙おむつ,かみおむつ,燃やすごみ,汚物は取り除いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9c7f2493cd9f,Disposable diaper,Burnable waste,Remove any excrement before setting it out.
+紙コップ,かみこっぷ,燃やすごみ,防水加工がされている紙は古紙（集団回収）に出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f6f95061eee,Paper cup,Burnable waste,Waterproofed paper cannot go into community paper collection.
+紙皿,かみざら,燃やすごみ,防水加工がされている紙は古紙（集団回収）に出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3f9becf02835,Paper plate,Burnable waste,Waterproofed paper cannot go into community paper collection.
+カミソリ（替刃・使い捨てのもの）,かみそり（かえば・つかいすてのもの）,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_267430171727,Razor (replaceable blade/disposable),"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+カミソリ（電動のもの）,かみそり（でんどうのもの）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0ad0ffacb2b7,Razor (electric),"Ceramics, glass, and metal waste",
+紙粘土,かみねんど,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1c705c190b27,Paper clay,Burnable waste,
+紙箱,かみばこ,古紙（集団回収）,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_81276f55ed0f,Paper box,Paper and cardboard (community collection),"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+紙パック,かみぱっく,古紙（集団回収）,中を水ですすいで切り開き、ひもで十字に束ねて出してください。500mlの紙パックも出せます。汚れている場合や、中にアルミの貼ってある場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3659d059ba5d,Paper pack,Paper and cardboard (community collection),"Rinse out the carton, cut it open, and bundle cartons with string tied crosswise. The collection also accepts 500 mL cartons. Soiled or aluminum-lined cartons are burnable waste."
+紙袋,かみぶくろ,古紙（集団回収）,持ち手が布製・ビニール製の場合、その部分は外して燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_246a107b3a90,Paper bag,Paper and cardboard (community collection),"If the handle is made of cloth or vinyl, remove it and put that part out as burnable waste."
+カメラ,かめら,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8ed84c233a43,Camera,"Ceramics, glass, and metal waste",
+カラスネット,からすねっと,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b951dbd7d3be,Crow Net,Burnable waste,
+カラーボックス,からーぼっくす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4c8fb99b99cd,Color box,Bulky waste,
+カレンダー,かれんだー,古紙（集団回収）,金属部分は外して陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e6f6d06c4445,Calendar,Paper and cardboard (community collection),"Remove the metal parts and put them out with ceramics, glass, and metal waste."
+革靴,かわぐつ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_085c7e1eaef6,Leather shoes,Burnable waste,
+革バッグ,かわばっぐ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_31b113b1ab32,Leather bag,Burnable waste,
+換気扇,かんきせん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_459bfff149d9,Ventilation fan,Bulky waste,
+缶きり器,かんきりき,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_651d390f940d,Can opener,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+緩衝材（プラスチック製）,かんしょうざい（ぷらすちっくせい）,資源プラスチック,紙製のものは燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bee385b05ada,Cushioning material (plastic),Recyclable plastics,Put paper versions out as burnable waste.
+乾燥剤,かんそうざい,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_be136d81bbd6,Desiccant,Burnable waste,
+乾電池（アルカリ・マンガン・リチウム一次電池）,かんでんち（あるかり・まんがん・りちうむいちじでんち）,乾電池（拠点回収）,"区立施設などに設置してある「乾電池回収ボックス」へ入れてください。出せない場合は陶器・ガラス・金属ごみへ。
+ボタン電池や小型二次電池（充電式電池）など区で回収していない電池は、区内のリサイクル協力店へ。詳しくは区のＨＰをご覧ください。http://www.city.tokyo-nakano.lg.jp/dept/473000/d001349.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cd4d06124aa6,"Dry batteries (alkaline, zinc-carbon, or primary lithium)",Dry-cell and button batteries (drop-off),"Use dry-cell collection boxes at ward facilities and other locations. If you cannot use a collection box, put the batteries out with ceramics, glass, and metal waste. Take batteries that the ward does not collect, such as button cells and small rechargeable batteries, to a participating recycling retailer. See the ward website for details. http://www.city.tokyo-nakano.lg.jp/dept/473000/d001349.html"
+感熱紙,かんねつし,燃やすごみ,レシートなどは感熱紙です。古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e7f60765e8d1,Thermal paper,Burnable waste,Receipts are usually thermal paper. Keep thermal paper out of community paper collection because it interferes with paper recycling.
+缶（飲食用以外のもの）,かん（いんしょくよういがいのもの）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fda942767614,Cans (other than food and drink),"Ceramics, glass, and metal waste",
+缶（飲食用）,かん（いんしょくよう）,びん・缶・ペットボトル,水で軽くすすいで汚れを落としてからお出しください。ペットフードの缶も出せます。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2d821af1700e,Can (for food and drink),"Bottles, cans, and PET bottles",Rinse lightly with water to remove residue before setting it out. Pet-food cans are also accepted.
+カーテンレール,かーてんれーる,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_892529d76111,Curtain rail,Bulky waste,
+カーテン(レースカーテン・遮光カーテン除く）,かーてん（れーすかーてん・しゃこうかーてんのぞく）,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は粗大ごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7efbed9f8ba4,Curtains (excluding lace curtains and blackout curtains),Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as bulky waste. The Recycling Exhibition Room also accepts these items."
+カード類（プラスチック製）,かーどるい（ぷらすちっくせい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d9f0488919fb,Cards (plastic),Recyclable plastics,
+カーナビ,かーなび,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9a20b1c791c3,Car navigation system,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+カーナビ(ポータブル),かーなび（ぽーたぶる）,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_077899b34be5,Car navigation (portable),Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+"カーペット
+※敷物","かーぺっと
+※しきもの",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4e388c88486a,Carpet *Rug,Bulky waste,
+カーボン紙,かーぼんし,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_251d240a9c75,Carbon paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+学習机,がくしゅうづくえ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1393773f3192,Study desk,Bulky waste,
+額縁（金属製）,がくぶち（きんぞくせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_33567624761d,Picture frame (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+額縁（プラスチック製）,がくぶち（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6c07cf177919,Picture frame (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+額縁（木製）,がくぶち（もくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_071dd32252d6,Picture frame (wooden),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ガスオーブンレンジ,がすおーぶんれんじ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3ed55f9eae2e,Gas combination oven,Bulky waste,
+ガスコンロ（ガステーブル）,がすこんろ（がすてーぶる）,粗大ごみ,乾電池があれば火災の原因になるので取り除いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f8c4489c2ceb,Gas stove (gas table),Bulky waste,"Remove any dry-cell batteries, as they can cause a fire."
+"ガスストーブ
+※暖房器具","がすすとーぶ
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6c012e51107d,Gas space heater,Bulky waste,
+ガスボンベ（プロパン・アセチレン・酸素等）,がすぼんべ（ぷろぱん・あせちれん・さんそとう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_95b6d4364403,"Gas cylinder (propane, acetylene, oxygen, etc.)",Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ガソリン,がそりん,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_26763b352e28,Gasoline,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+楽器ケース（金属製）,がっきけーす（きんぞくせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a82dfb05ae88,Musical instrument case (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+楽器ケース（木製・プラスチック製）,がっきけーす（もくせい・ぷらすちっくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_94ce589d3ee7,Musical instrument case (wooden/plastic),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ガム,がむ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_444dc65d07a6,Gum,Burnable waste,
+ガムテープ,がむてーぷ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_40adb5284111,Gum tape,Burnable waste,
+ガラス,がらす,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_aba7fcaa3276,Glass,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+ガラス板,がらすいた,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5681f256090a,Glass plate,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+ガラス製品（食器・コップなど）,がらすせいひん（しょっき・こっぷなど）,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記してだしてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7e9ec5747f0a,"Glassware (tableware, cups, etc.)","Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+キックボード（キックスケーター）,きっくぼーど（きっくすけーたー）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d1c5f1b8fe32,Kickboard (kick skater),Bulky waste,
+キッチンペーパー,きっちんぺーぱー,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1b351bcf3a12,Kitchen paper,Burnable waste,
+"キッチンワゴン
+※ワゴン","きっちんわごん
+※わごん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_54a57e3b7f50,Kitchen wagon *Wagon,Bulky waste,
+木づち,きづち,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_99c332c7ab15,Mallet,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+木の板,きのいた,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。詳しくは清掃事務所（03-3387-5353）にご相談ください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_29bab7566695,Wooden board,Burnable waste,"If any side exceeds 30 cm, it is bulky waste. For details, contact the sanitation office at 03-3387-5353."
+キャップ（金属製）,きゃっぷ（きんぞくせい）,陶器・ガラス・金属ごみ,飲食用の缶のキャップは、缶本体といっしょにびん・缶・ペットボトル回収に出すことができます。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_025f20765685,Cap (metal),"Ceramics, glass, and metal waste","Caps from food or drink cans can go out alongside the cans in bottles, cans, and PET bottle collection."
+キャップ（プラスチック製）,きゃっぷ（ぷらすちっくせい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3b5d5dff575f,Cap (plastic),Recyclable plastics,
+教科書,きょうかしょ,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fcd2ef7b3320,Textbook,Paper and cardboard (community collection),
+鏡台,きょうだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6eb8494c4efc,Mirror stand,Bulky waste,
+キリ,きり,陶器・ガラス・金属ごみ,危険のないよう先端を紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f53fe4d67bea,Awl,"Ceramics, glass, and metal waste","Wrap the tip safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+キルティング製品,きるてぃんぐせいひん,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_71bea7a1f6e6,Quilting products,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+金紙,きんがみ,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6ecf9b83bde9,Gold paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+金庫,きんこ,粗大ごみ,"一辺が30cm以下の場合は陶器・ガラス・金属ごみです。
+耐火金庫は区で収集できません。販売店やメーカー、専門業者に依頼してください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_427d68b4836a,Safe,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste. The ward does not collect fireproof safes. Contact the retailer, manufacturer, or a specialist disposal company."
+キーホルダー（金属製）,きーほるだー（きんぞくせい）,陶器・ガラス・金属ごみ,プラスチック製のものは燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ab3e28e64c8f,Key chain (metal),"Ceramics, glass, and metal waste",Put plastic versions out as burnable waste.
+キーボード（楽器）,きーぼーど（がっき）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_63ff15d3f427,Keyboard (musical instrument),Bulky waste,
+キーボード（パソコン用）,きーぼーど（ぱそこんよう）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_23b6251f0399,Keyboard (for PC),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"ギター
+※楽器","ぎたー
+※がっき",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c667b445a3a7,Guitar *Musical instrument,Bulky waste,
+ギターケース,ぎたーけーす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d1a3a0ab8028,Guitar case,Bulky waste,
+牛乳パック,ぎゅうにゅうぱっく,古紙（集団回収）,軽くすすいでから開き、乾かして出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ab597af8f73e,Milk carton,Paper and cardboard (community collection),"Rinse lightly, open it out, and let it dry before setting it out."
+銀紙,ぎんがみ,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bab3cf22ac45,Silver paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+空気入れ（金属製）,くうきいれ（きんぞくせい）,粗大ごみ,一辺が30cm以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_faaea48cc2e4,Air pump (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+空気入れ（プラスチック製）,くうきいれ（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d033613a3a52,Air pump (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+空気清浄機,くうきせいじょうき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e7955ef3b4d0,Air purifier,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+くぎ,くぎ,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d0b55d5b81ff,Nail,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+くし（髪用：金属製）,くし（かみよう：きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75bda30d3867,Comb (for hair: metal),"Ceramics, glass, and metal waste",
+くし（髪用：プラスチック製）,くし（かみよう：ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a0aa10f4654b,Comb (for hair: plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+くし（髪用：木製）,くし（かみよう：もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2784aedfb64f,Comb (for hair: wooden),Burnable waste,
+串（金属製）,くし（きんぞくせい）,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_48bab8d002c9,Skewer (metal),"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+串（プラスチック製）,くし（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_60ca55a35f8a,Skewer (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+串（木製）,くし（もくせい）,燃やすごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a4f1ed1f5fee,Skewer (wooden),Burnable waste,Wrap it safely in paper or similar material before setting it out.
+薬のシート,くすりのしーと,資源プラスチック,カプセル・錠剤等のシート。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e202ea762c6d,Medicine sheet,Recyclable plastics,Sheets or blister packs for capsules and tablets.
+薬のびん,くすりのびん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_79af1ebfec05,Medicine bottle,"Ceramics, glass, and metal waste",
+薬（飲み薬）,くすり（のみぐすり）,燃やすごみ,工業薬品類については区では収集していません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e8c81fcc4095,Medicine (oral medicine),Burnable waste,"The ward does not collect industrial chemicals. Contact the retailer, manufacturer, or a specialist disposal company."
+果物ネット,くだものねっと,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ce5da5fcc2aa,Fruits Net,Recyclable plastics,
+口紅（ケース含む）,くちべに（けーすふくむ）,燃やすごみ,ケースが金属製の場合、ケースのみ陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_874040379052,Lipstick (including case),Burnable waste,"If the case is metal, put the case alone out with ceramics, glass, and metal waste."
+クッション,くっしょん,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3366d4606ac8,Cushion,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+くつ下,くつした,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c28d572d0272,Socks,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+靴（布製・革製）,くつ（ぬのせい・かわせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e8b71a5072ee,Shoes (cloth/leather),Burnable waste,
+首輪（犬用・猫用）,くびわ（いぬよう・ねこよう）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_af101e6e8d3d,Collar (for dogs/cats),Burnable waste,
+クリアファイル,くりあふぁいる,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f29bb6439071,Clear file,Recyclable plastics,
+クリップ,くりっぷ,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3483cf9cd3dc,Clip,"Ceramics, glass, and metal waste",
+クレヨン,くれよん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_74bf0bcac898,Crayon,Burnable waste,
+クーラーボックス,くーらーぼっくす,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_82551bb4070c,Cooler box,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+グラス（陶器製・ガラス製・金属製）,ぐらす（とうきせい・がらすせい・きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_062216aa7048,Glass (ceramic/glass/metal),"Ceramics, glass, and metal waste",
+グラス（プラスチック製）,ぐらす（ぷらすちっくせい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_20d676add6cb,Glass (plastic),Recyclable plastics,
+グローブ（野球用など）,ぐろーぶ（やきゅうようなど）,燃やすごみ,手袋も燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f293d455a2b0,"Glove (for baseball, etc.)",Burnable waste,Gloves are also burnable waste.
+軍手（布製・ゴム製）,ぐんて（ぬのせい・ごむせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6f767de9a44c,Work gloves (cloth/rubber),Burnable waste,
+蛍光管,けいこうかん,使用済蛍光管（拠点回収）,区立施設に設置してある「蛍光管回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e0331e0e53b4,Fluorescent tube,Fluorescent tubes (drop-off),"Use the fluorescent tube collection boxes at ward facilities. If you cannot use a collection box, put it out with ceramics, glass, and metal waste."
+蛍光管（割れているもの）,けいこうかん（われているもの）,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fd3efb47056d,Fluorescent tube (broken),"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+珪藻土製品,けいそうどせいひん,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_04f03550b897,Diatomite products,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+携帯音楽プレーヤー,けいたいおんがくぷれーやー,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fd9c3f5b8963,Portable music player,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+携帯ゲーム機器,けいたいげーむきき,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_449ad7b33fb6,Mobile game device,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+携帯電話,けいたいでんわ,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2c19a0e8b922,Mobile phone,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+毛糸,けいと,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f8f0fb56a495,Wool,Burnable waste,
+消しゴム,けしごむ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cb3970bb1426,Eraser,Burnable waste,
+化粧品のびん,けしょうひんのびん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_239cb5815ae8,Cosmetics bottle,"Ceramics, glass, and metal waste",
+血圧計（水銀式）,けつあつけい（すいぎんしき）,陶器・ガラス・金属ごみ,他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3c5b682fd113,Blood pressure monitor (mercury type),"Ceramics, glass, and metal waste",Bag it separately from other waste and label the bag with its contents.
+血圧計（デジタル式）,けつあつけい（でじたるしき）,陶器・ガラス・金属ごみ,電池は抜いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_90813a96f02c,Blood pressure monitor (digital type),"Ceramics, glass, and metal waste",Remove the batteries first.
+ケーブル,けーぶる,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3f177467d70e,cable,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+下駄,げた,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75a7d0ac5699,Geta,Burnable waste,
+下駄箱,げたばこ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_681400bf4847,Shoe rack,Bulky waste,
+玄関マット,げんかんまっと,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3bd6019d816f,Entrance mat,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+現像液,げんぞうえき,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_58a650c35ede,Photographic developer solution,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ゲーム機（家庭用・据置型）,げーむき（かていよう・すえおきがた）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5002a010657b,Game console (home/stationary),"Ceramics, glass, and metal waste",
+ゲームソフト（ケース含む）,げーむそふと（けーすふくむ）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6f4f19f07438,Game software (including case),Burnable waste,
+工業薬品類（塩酸・硫酸・硝酸等）,こうぎょうやくひんるい（えんさん・りゅうさん・しょうさんとう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_db53d8beb95b,"Industrial chemicals (hydrochloric acid, sulfuric acid, nitric acid, etc.)",Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+広告紙（ちらし）,こうこくし（ちらし）,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4acf02bede9e,Advertising paper (flyer),Paper and cardboard (community collection),
+固形燃料,こけいねんりょう,燃やすごみ,少量ずつ出してください。一回に出せる量は両手のひら１杯分くらいが目安です。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_89d318e09799,Solid fuel,Burnable waste,Set it out in small quantities. About two cupped handfuls per collection is the guideline.
+こたつ,こたつ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d1e906d0e142,Kotatsu,Bulky waste,
+こたつ板,こたついた,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9b1f32f87667,Kotatsu board,Bulky waste,
+"こたつ布団
+※布団","こたつふとん
+※ふとん",粗大ごみ,掛け布団、敷布団共に粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6789c287d133,Kotatsu Futon *Futon,Bulky waste,Both duvets and futon mattresses are bulky waste.
+コップ（紙製・木製）,こっぷ（かみせい・もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e8508ff2084b,Cup (paper/wooden),Burnable waste,
+コップ（陶器製・ガラス製・金属製）,こっぷ（とうきせい・がらすせい・きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5a2365b6dbf5,Cup (ceramic/glass/metal),"Ceramics, glass, and metal waste",
+コップ（プラスチック製）,こっぷ（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d36593ab2a0f,Cup (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+"琴
+※楽器","こと
+※がっき",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3b96b4d8032b,Koto *Musical instrument,Bulky waste,
+粉ミルクの缶,こなみるくのかん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8d8c017390b6,Can of powdered milk,"Bottles, cans, and PET bottles",
+コピー機（家庭用）,こぴーき（かていよう）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bea91f1ce136,Copy machine (home use),Bulky waste,
+コピー用紙,こぴーようし,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a1fbd60ea46a,Copy paper,Paper and cardboard (community collection),
+コルク栓,こるくせん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_51b92933c956,Cork stopper,Burnable waste,
+コンクリート製品,こんくりーとせいひん,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8817d4edb1a6,Concrete products,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+コンタクトレンズ,こんたくとれんず,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c5636a3d2b2c,Contact lenses,Burnable waste,
+コンパクト(鏡付き）,こんぱくと（かがみつき）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ba7a9437504c,Compact (with mirror),"Ceramics, glass, and metal waste",
+コンロ（カセットコンロ、卓上コンロ）,こんろ（かせっとこんろ、たくじょうこんろ）,陶器・ガラス・金属ごみ,一辺が30センチメートルを超える場合は粗大ごみです。カセットボンベは必ず外してください。外したボンベは、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_261e0e566627,"Stove (cassette stove, tabletop stove)","Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Remove the cassette gas canister. Bag the removed canister separately from other waste and label the bag with its contents."
+コート,こーと,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f5536ab4b93e,Coat,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+コード類,こーどるい,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a6bb56c42bc0,codes,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+コーン油,こーんあぶら,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7c1a82e86992,Corn oil,Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+"ござ
+※敷物","ござ
+※しきもの",粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5d02bc37a1fc,Mat *rug,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ごみ箱（金属製）,ごみばこ（きんぞくせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6962824a0b36,Trash can (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ごみ箱（プラスチック製）,ごみばこ（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_92e7f846e841,Trash can (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+ごみ箱（木製）,ごみばこ（もくせい）,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_35febcf6e94a,Trash can (wooden),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ゴム手袋,ごむてぶくろ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c500efc3ab3b,Rubber gloves,Burnable waste,
+ゴルフクラブ,ごるふくらぶ,粗大ごみ,5本1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a8985a9a7654,Golf club,Bulky waste,Collected in sets of five.
+ゴルフバッグ,ごるふばっぐ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_500ca715f815,Golf bag,Bulky waste,
+ゴルフボール,ごるふぼーる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_34024a5cd92c,Golf ball,Burnable waste,
+ゴーグル,ごーぐる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_71d5b3cf3b57,Goggles,Burnable waste,
+サイクリングマシーン（健康器具）,さいくりんぐましーん（けんこうきぐ）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6a70e6fa1c82,Cycling machine (health equipment),Bulky waste,
+サイドボード,さいどぼーど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c5f50db29b5f,Sideboard,Bulky waste,
+財布（布製・皮製）,さいふ（ぬのせい・かわせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2be65fbaab7e,Wallet (cloth/leather),Burnable waste,
+サインペン,さいんぺん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_980b683744cb,Signature pen,Burnable waste,
+作業着,さぎょうぎ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_04bd9ac42866,Work clothes,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+酒パック,さけぱっく,燃やすごみ,内側がアルミの紙は古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_08650bfee5d2,Sake pack,Burnable waste,Paper lined with aluminum interferes with paper recycling and cannot go into community paper collection.
+酒びん,さけびん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_97a5fa4fa257,Sake bottle,"Bottles, cans, and PET bottles",
+殺菌剤,さっきんざい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2e0ba4c9a98c,Antimicrobial agent,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+殺虫剤,さっちゅうざい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4378fdddc5d4,Insecticide,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+殺虫剤の容器（スプレー缶）,さっちゅうざいのようき（すぷれーかん）,陶器・ガラス・金属ごみ,できるだけ中身を使い切り、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2ebca16ccf76,Insecticide container (spray can),"Ceramics, glass, and metal waste","Use up as much of the contents as possible, bag it separately from other waste, and label the bag with its contents."
+殺虫剤の容器（プラスチック製）,さっちゅうざいのようき（ぷらすちっくせい）,資源プラスチック,水で軽くすすいでから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f3c40c7900fd,Insecticide container (plastic),Recyclable plastics,Rinse lightly with water before setting it out.
+錆びた缶,さびたかん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_11518518a63e,Rusty can,"Ceramics, glass, and metal waste",
+"サマーベッド
+※ベッド","さまーべっど
+※べっど",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_67ad561efab5,Summer bed *Bed,Bulky waste,
+サラダ油,さらだあぶら,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_440239759f39,Salad oil,Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+皿（紙製・木製）,さら（かみせい・もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_32856f100c42,Plate (paper/wooden),Burnable waste,
+皿（陶器製・ガラス製・金属製）,さら（とうきせい・がらすせい・きんぞくせい）,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4bd6cdf0ed5a,Plate (ceramic/glass/metal),"Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+皿（プラスチック製）,さら（ぷらすちっくせい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f5fec8d18e50,Plate (plastic),Recyclable plastics,
+酸素ボンベ,さんそぼんべ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_17dfb18fc57d,Oxygen cylinder,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+サンダル,さんだる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_68689b315ff7,Sandals,Burnable waste,
+"三輪車
+※子供用遊具","さんりんしゃ
+※こどもようゆうぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_67ab76bc37e7,Tricycle *Children's play equipment,Bulky waste,
+サーフボード,さーふぼーど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b1bf49bb0926,Surfboard,Bulky waste,
+"座椅子
+※いす","ざいす
+※いす",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c550f7a7d89c,Chair *Chair,Bulky waste,
+材木,ざいもく,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。ただし長さ200cm以内、厚さ10cm以内に限ります。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b8d79299dc24,Timber,Burnable waste,"If any side exceeds 30 cm, it is bulky waste, subject to a maximum length of 200 cm and a maximum thickness of 10 cm."
+"座卓
+※テーブル･座卓","ざたく
+※てーぶる・ざたく",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5367c14cf2af,Low table *Table/low table,Bulky waste,
+雑誌,ざっし,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3bb85e0ae5a7,Magazine,Paper and cardboard (community collection),
+座布団,ざぶとん,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_835243aef848,Zabuton,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ざる（金属製）,ざる（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_040be4a8f41f,Colander (metal),"Ceramics, glass, and metal waste",
+ざる（プラスチック製）,ざる（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3d92304314aa,Colander (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+ざる（木製）,ざる（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_71981dbc1778,Colander (wooden),Burnable waste,
+下着類,したぎるい,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a2e700404aca,Underwear,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+湿布薬,しっぷぐすり,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cd9f935e577f,Poultice,Burnable waste,
+竹刀,しない,粗大ごみ,5本1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_415e94552112,Bamboo sword,Bulky waste,Collected in sets of five.
+"芝刈り機
+※作業用具","しばかりき
+※さぎょうようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d35bdc4e20e9,Lawn mower *Work tool,Bulky waste,
+写真,しゃしん,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9c3250ff63e1,Photo,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+写真フィルム・ネガ,しゃしんふぃるむ・ねが,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_064dab722fb5,Photographic film negative,Burnable waste,
+写真プリント用紙,しゃしんぷりんとようし,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1dee4d37d8e6,Photo print paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+シャベル,しゃべる,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_95744623d117,Shovel,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+しゃもじ・へら（金属製）,しゃもじ・へら（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fc93544b2b7c,Rice scoop/spatula (metal),"Ceramics, glass, and metal waste",
+しゃもじ・へら（プラスチック製）,しゃもじ・へら（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_207b0d5e6c02,Rice scoop/spatula (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+しゃもじ・へら（木製）,しゃもじ・へら（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a65d1b1f1a0a,Rice scoop/spatula (wooden),Burnable waste,
+シャンプーのボトル,しゃんぷーのぼとる,資源プラスチック,軽くすすいでから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_99b74df395c7,Shampoo bottle,Recyclable plastics,Rinse lightly before setting it out.
+シャープペンシル,しゃーぷぺんしる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c69b7124911b,mechanical pencil,Burnable waste,
+"収納ケース（プラスチック製）
+※引き出し類","しゅうのうけーす（ぷらすちっくせい）
+※ひきだしるい",粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8797978c3fd6,Storage case (plastic) *Drawers,Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+"収納ケース（木製）
+※引き出し類","しゅうのうけーす（もくせい）
+※ひきだしるい",粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_625dac3006bb,Storage case (wooden) *Drawers,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+"シュレッダー
+※家庭用シュレッダー","しゅれっだー
+※かていようしゅれっだー",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ac99db7eb304,Shredder *Household shredder,Bulky waste,
+シュレッダーくず,しゅれっだーくず,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4e55939f3a64,Shredder waste,Burnable waste,
+消火器,しょうかき,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_762692e1a9fd,Fire extinguisher,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+消臭剤,しょうしゅうざい,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a3802b63df04,Deodorant,Burnable waste,
+消毒剤,しょうどくざい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a266c1dfa661,Disinfectant,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+照明器具,しょうめいきぐ,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1d7090b42b17,Lighting equipment,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+食品トレイ,しょくひんとれい,資源プラスチック,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_52225d581c70,Food tray,Recyclable plastics,Rinse lightly with water to remove residue before setting it out.
+食用の植物油,しょくようのしょくぶつあぶら,食用油（拠点回収）,天ぷら油、サラダ油、菜種油、コーン油等、食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_63233397774b,Edible vegetable oil,Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only, such as tempura oil, salad oil, rapeseed oil, and corn oil. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+書籍,しょせき,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cde2f5a95d8d,Books,Paper and cardboard (community collection),
+"食器洗い乾燥機
+※乾燥機","しょっきあらいかんそうき
+※かんそうき",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_71d41d6f23c7,Dishwasher/dryer *Dryer,Bulky waste,
+食器棚,しょっきだな,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fd8cc3ade419,Cupboard,Bulky waste,
+食器（紙製・木製）,しょっき（かみせい・もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e1a1b6bde680,Tableware (paper/wooden),Burnable waste,
+食器（陶器製・ガラス製・金属製）,しょっき（とうきせい・がらすせい・きんぞくせい）,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_705767a1f940,Tableware (ceramic/glass/metal),"Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+食器（プラスチック製）,しょっき（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0b89feeface9,Tableware (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+シンナー,しんなー,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3485501fd501,Thinner,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+新聞紙,しんぶんし,古紙（集団回収）,折込チラシも新聞と一緒にお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c68ddcb59eab,Newspaper,Paper and cardboard (community collection),Put advertising inserts out with the newspapers.
+シーツ,しーつ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は粗大ごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b91c2fd7461c,Sheets,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as bulky waste. The Recycling Exhibition Room also accepts these items."
+ＣＤ,しーでぃー,燃やすごみ,ケースは資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c5c5872053ca,CD,Burnable waste,Put the case out as recyclable plastics.
+ＣＤケース,しーでぃーけーす,資源プラスチック,紙は取り外して古紙（集団回収）へ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e777eb6fdff3,CD case,Recyclable plastics,Remove the paper and put it out for community paper collection.
+"ＣＤプレイヤー
+※オーディオ機器","しーでぃーぷれいやー
+※おーでぃおきき",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_412372056d9b,CD player *Audio equipment,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ＣＤプレイヤー（ポータブル）,しーでぃーぷれいやー（ぽーたぶる）,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_174833c3b96e,CD player (portable),Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+"ＣＤラジカセ
+※オーディオ機器","しーでぃーらじかせ
+※おーでぃおきき",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_59720c89a635,CD radio cassette player *Audio equipment,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"ＣＤラック（金属製）
+※オーディオラック","しーでぃーらっく（きんぞくせい）
+※おーでぃおらっく",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4c33b695baf9,CD rack (metal) *Audio rack,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"ＣＤラック（プラスチック製）
+※オーディオラック","しーでぃーらっく（ぷらすちっくせい）
+※おーでぃおらっく",粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6f7375c67316,CD rack (plastic) *Audio rack,Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+シール,しーる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_91e754e43ffb,Seal,Burnable waste,
+"磁気マットレス
+※布団用マットレス","じきまっとれす
+※ふとんようまっとれす",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bddad8adf313,Magnetic mattress *Futon mattress,Bulky waste,
+磁石,じしゃく,陶器・ガラス・金属ごみ,マット状の磁石も対象です。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_62efc3f769f5,Magnet,"Ceramics, glass, and metal waste",Magnetic sheets are also accepted.
+辞書・辞典,じしょ・じてん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_67f1d210b44e,Dictionary/Dictionary,Paper and cardboard (community collection),
+自転車,じてんしゃ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_32be7a7d24c1,Bicycle,Bulky waste,
+自転車のタイヤ・チューブ,じてんしゃのたいや・ちゅーぶ,燃やすごみ,30cm以下に切って出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8507a6defb0b,Bicycle tires and tubes,Burnable waste,Cut it into lengths of 30 cm or less before setting it out.
+自動車,じどうしゃ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1ab53e758143,Automobile,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+自動車のカバー,じどうしゃのかばー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8405b018e171,Car cover,Bulky waste,
+"自動車のシート
+※自動車部品","じどうしゃのしーと
+※じどうしゃぶひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0de53a43cff0,Automobile seat *Automotive parts,Bulky waste,
+自動車のタイヤ,じどうしゃのたいや,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_346cce60241b,Automobile tires,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+"自動車用スキーキャリア
+※車両装備品","じどうしゃようすきーきゃりあ
+※しゃりょうそうびひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8a98b71f58e5,Car ski carrier *Vehicle equipment,Bulky waste,
+"自動車用バンパー
+※自動車部品","じどうしゃようばんぱー
+※じどうしゃぶひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f11e9e3e997c,Automotive bumper *Automotive parts,Bulky waste,
+"自動車用ホイール
+※自動車部品","じどうしゃようほいーる
+※じどうしゃぶひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_321d02a286be,Automotive wheel *Automotive parts,Bulky waste,
+"自動車用ルーフボックス
+※車両装備品","じどうしゃようるーふぼっくす
+※しゃりょうそうびひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4fbf12ec016d,Automotive roof box *Vehicle accessories,Bulky waste,
+ジャケット,じゃけっと,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9473f8c11a81,Jacket,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+"じゅうたん
+※敷物","じゅうたん
+※しきもの",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_04a2a7c54607,Carpet *Rug,Bulky waste,
+充電器,じゅうでんき,陶器・ガラス・金属ごみ,販売店等のリサイクルルート（モバイル・リサイクル・ネットワーク）もご活用ください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e75f966780ae,Charger,"Ceramics, glass, and metal waste","You can also use retailer recycling programs, including the Mobile Recycling Network."
+18リットル缶,じゅうはちりっとるかん,陶器・ガラス・金属ごみ,中身が入っている場合は収集できません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3c29b59c203f,18 liter can,"Ceramics, glass, and metal waste","Items that still contain their contents cannot be collected. Contact the retailer, manufacturer, or a specialist disposal company."
+潤滑油（ブレーキ・エンジンオイル等）,じゅんかつゆ（ぶれーき・えんじんおいるとう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a6bac36db509,"Lubricating oil (brake/engine oil, etc.)",Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ジューサー,じゅーさー,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b80c644c24f1,Juicer,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ジョイントマット,じょいんとまっと,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4f05ccb364bb,Joint mat,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+浄水器,じょうすいき,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5bc8a3f21ef3,Water purifier,"Ceramics, glass, and metal waste",
+浄水器カートリッジ,じょうすいきかーとりっじ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c350a701e501,Water purifier cartridge,Burnable waste,
+じょうろ（金属製）,じょうろ（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b9b62b7d860f,Watering can (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+じょうろ（プラスチック製）,じょうろ（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3389bfbf3e8d,Watering can (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+除湿機,じょしつき,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ceb3a0de1bbd,Dehumidifier,Bulky waste,
+除湿剤,じょしつざい,燃やすごみ,プラスチック製の容器は資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_08faa099868e,Dehumidifier,Burnable waste,Put plastic containers out as recyclable plastics.
+除草剤,じょそうざい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ec698a958190,Herbicide,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+人工芝,じんこうしば,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cdf993d308dc,Artificial Grass,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+ジーンズ,じーんず,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ebec59588d49,Jeans,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+水槽（ガラス製）,すいそう（がらすせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_839863157062,Aquarium (glass),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+水槽（プラスチック製）,すいそう（ぷらすちっくせい）,粗大ごみ,"一辺が30㎝以下で、
+プラスチックのみでできた物は資源プラスチックへ、
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d7dde33cadc1,Aquarium (plastic),Bulky waste,"If no side exceeds 30 cm, put all-plastic items out as recyclable plastics and items containing other materials out as burnable waste."
+水筒（金属製）,すいとう（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_08fb3400a588,Water bottle (metal),"Ceramics, glass, and metal waste",
+水筒（プラスチック製）,すいとう（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_87ac2aceb260,Water bottle (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+炊飯器,すいはんき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_21b2ad93ac22,Rice cooker,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+スカーフ,すかーふ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7bbedd9e1f38,Scarf,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+姿見,すがたみ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7cc88be476e0,Full-length mirror,Bulky waste,
+スキャナー,すきゃなー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3304dd8d6afd,Scanner,Bulky waste,
+スキー板,すきーいた,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b82b76cc1b79,Skis,Bulky waste,
+スキーウェア,すきーうぇあ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5fda1023d33e,Skiwear,Burnable waste,
+スキー靴,すきーぐつ,粗大ごみ,一辺が30cm以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_05a6fb3ad60e,Ski shoes,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+スクーター,すくーたー,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1e3c3df7af88,Scooter,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+スケート靴,すけーとぐつ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9c31a624bdc3,Skate shoes,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+スケートボード,すけーとぼーど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_35ee1b4adf80,Skateboard,Bulky waste,
+すずり,すずり,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f90647b71c0,Suzuri,"Ceramics, glass, and metal waste",
+すだれ,すだれ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_630a4290407b,Blind,Bulky waste,
+ストッキング,すとっきんぐ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6b8996e71d5f,Stockings,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+ストロー（紙）,すとろー（かみ）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3c5d8ba61e6b,Straw (paper),Burnable waste,
+ストロー（プラスチック製）,すとろー（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_11b12af86d39,Straw (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+ストーブ（石油、ガス、電気）,すとーぶ（せきゆ、がす、でんき）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ed86caaaeaf1,"Space heaters (kerosene, gas, or electric)",Bulky waste,
+砂,すな,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e3b9205e078c,Sand,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+スニーカー,すにーかー,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4fa57a19fbea,Sneakers,Burnable waste,
+すのこ,すのこ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b8d98c6632e2,Slatted grid,Bulky waste,
+スノーボード,すのーぼーど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0a9dd81d4e9c,Snowboard,Bulky waste,
+スパイクシューズ,すぱいくしゅーず,燃やすごみ,金属部分が外せる場合は、外して陶器・ガラス・金属ごみへ出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_688433d750e4,Spiked shoes,Burnable waste,"If the metal parts are removable, remove them and put them out with ceramics, glass, and metal waste."
+スパナ,すぱな,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ea5c6feec524,Spanner,"Ceramics, glass, and metal waste",
+スピーカー,すぴーかー,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_697ae446ebf5,Speaker,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+スプレー缶,すぷれーかん,陶器・ガラス・金属ごみ,できるだけ中身を使い切り、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9b8c9593bfad,Spray can,"Ceramics, glass, and metal waste","Use up as much of the contents as possible, bag it separately from other waste, and label the bag with its contents."
+スプーン（陶器製・金属製）,すぷーん（とうきせい・きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_250cce187df4,Spoon (ceramic/metal),"Ceramics, glass, and metal waste",
+スプーン（プラスチック製）,すぷーん（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_545817f3fcae,Spoon (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+スプーン（木製）,すぷーん（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_df47db7387a0,Spoon (wooden),Burnable waste,
+スポンジ,すぽんじ,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d925a35923d2,Sponge,Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+スマートフォン,すまーとふぉん,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d5a9ff940ba3,Smartphone,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+炭（木炭・豆炭・練炭）,すみ（もくたん・まめたん・れんたん）,燃やすごみ,水で湿らせてから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_415bb6270d5e,"Charcoal (charcoal, bean charcoal, briquettes)",Burnable waste,Dampen it with water before setting it out.
+スリッパ,すりっぱ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7067c8ba3c9a,Slippers,Burnable waste,
+"スーツケース
+※バック","すーつけーす
+※ばっく",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8ef865596e70,Suitcase *Back,Bulky waste,
+ズボンプレッサー,ずぼんすぷれっさー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3039655d05d3,Trouser press,Bulky waste,
+生花,せいか,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9fca8b017b67,Fresh flowers,Burnable waste,
+製図台,せいずだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_92ac678d482b,Drafting table,Bulky waste,
+生理用品,せいりようひん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0a50f25a8a33,Sanitary products,Burnable waste,
+"石油ストーブ
+※暖房器具","せきゆすとーぶ
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e06227df0705,Oil stove *Heating equipment,Bulky waste,
+"石油ファンヒーター
+※暖房器具","せきゆふぁんひーたー
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0d725c5de040,Oil fan heater *Heating equipment,Bulky waste,
+石けん,せっけん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b7728d59eada,Soap,Burnable waste,
+石けんの包装紙,せっけんのほうそうし,燃やすごみ,においのついた紙は集団回収に出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1c2ce80a84e9,Soap wrapping paper,Burnable waste,Paper with a noticeable odor cannot go into community collection.
+石膏ボード,せっこうぼーど,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_710556e5d198,Gypsum board,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+接着剤容器,せっちゃくざいようき,燃やすごみ,金属製のものは陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8628bfb28c2c,Adhesive container,Burnable waste,"Put metal versions out with ceramics, glass, and metal waste."
+セロテープ,せろてーぷ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_267d15cd433c,Sellotape,Burnable waste,
+線香,せんこう,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e8abb03e7290,Incense stick,Burnable waste,
+線香の箱,せんこうのはこ,燃やすごみ,においのついた紙は古紙（集団回収）に出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c71f5cf6e0fb,Incense box,Burnable waste,Paper with a noticeable odor cannot go into community paper collection.
+洗剤の箱,せんざいのはこ,燃やすごみ,においのついた紙は古紙（集団回収）に出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8252fe85d411,Detergent box,Burnable waste,Paper with a noticeable odor cannot go into community paper collection.
+洗濯機,せんたくき,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7fc4848472c6,Washing machine,Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+洗濯ばさみハンガー（金属製）,せんたくばさみはんがー（きんぞくせい）,陶器・ガラス・金属ごみ,折りたたみ式のもの・30cm超のものを含みます。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fbaad428f02f,Clothespin hanger (metal),"Ceramics, glass, and metal waste",Includes folding types and items over 30 cm long.
+洗濯ばさみハンガー（プラスチック製）,せんたくばさみはんがー（ぷらすちっくせい）,燃やすごみ,折りたたみ式のもの・30cm超のものを含みます。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e0d8e1aedb24,Clothespin hanger (plastic),Burnable waste,Includes folding types and items over 30 cm long.
+栓抜き,せんぬき,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1a665d87fb0b,Bottle opener,"Ceramics, glass, and metal waste",
+扇風機,せんぷうき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_53c59fe61eb6,Electric fan,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+洗面器（金属製）,せんめんき（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_335f2116b8f5,Washbasin (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+洗面器（プラスチック製）,せんめんき（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ad424d73da37,Wash basin (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+洗面器（木製）,せんめんき（もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b2757ff8bd84,Washbasin (wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+双眼鏡,そうがんきょう,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0ead87a15ead,Binoculars,"Ceramics, glass, and metal waste",
+掃除機,そうじき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_110775ccd021,Vacuum cleaner,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"ソファー
+※いす","そふぁー
+※いす",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4fd6096ae7a7,Sofa *Chair,Bulky waste,
+"ソファーベッド
+※ベッド","そふぁーべっど
+※べっど",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_512cdcc2c63a,Sofa bed *Bed,Bulky waste,
+そろばん,そろばん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d192ade72d0b,Abacus,Burnable waste,
+ソーラーシステム,そーらーしすてむ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f96120a14974,Solar energy system,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+造花,ぞうか,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1c1b06f6f7be,Artificial flowers,Burnable waste,
+ぞうきん,ぞうきん,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cf2b43ef70fa,Cloth,Burnable waste,
+体温計（水銀使用のもの）,たいおんけい（すいぎんしようのもの）,陶器・ガラス・金属ごみ,他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c55e10d0b3d6,Thermometer (using mercury),"Ceramics, glass, and metal waste",Bag it separately from other waste and label the bag with its contents.
+体温計（電子体温計）,たいおんけい（でんしたいおんけい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1d63b5180fd4,Thermometer (electronic thermometer),"Ceramics, glass, and metal waste",
+耐火金庫,たいかきんこ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0be21c83dbba,Fireproof safe,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+体重計,たいじゅうけい,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a31628e3e027,Weight scale,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+タイツ,たいつ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0c4c1aec7f00,Tights,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+タイヤ,たいや,区では収集しないもの,"販売店やメーカー、専門業者に相談してください。
+※自転車のタイヤは30cm以下に切って燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_602dda17e832,Tire,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company. Cut bicycle tires into lengths of 30 cm or less and put them out as burnable waste."
+"タイヤチェーン
+※車両装備品","たいやちぇーん
+※しゃりょうそうびひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_11030150f648,Tire chain *Vehicle accessories,Bulky waste,
+タイル,たいる,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_132891a60ddf,Tile,"Ceramics, glass, and metal waste",
+タオル,たおる,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_142901e3a0fd,Towel,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+タオルケット,たおるけっと,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は粗大ごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9c82dccfe2b6,Towel blanket,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as bulky waste. The Recycling Exhibition Room also accepts these items."
+"高枝切りばさみ
+※作業用具","たかえだきりばさみ
+※さぎょうようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e0d6b850d28f,Taka branch cutting scissors *Work tool,Bulky waste,
+卓上計算機,たくじょうけいさんき,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f168a06e5547,Desk calculator,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+卓上コンロ,たくじょうこんろ,陶器・ガラス・金属ごみ,"一辺が30㎝を超える場合は粗大ごみです。
+カセットボンベは必ずはずしてください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9fc9284873d1,Tabletop stove,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Remove the cassette gas canister first."
+畳,たたみ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0435e8cc416c,Tatami,Bulky waste,
+卓球台,たっきゅうだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c3c4b6a4c2f1,Table tennis table,Bulky waste,
+タッパー,たっぱー,資源プラスチック,ゴムパッキンは外して燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e7503e405f15,Tapper,Recyclable plastics,Remove the rubber seal and put it out as burnable waste.
+棚,たな,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e8eff0ec655a,Shelf,Bulky waste,
+たばこの吸殻,たばこのすいがら,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_48e35754ac2f,Cigarette butt,Burnable waste,
+たばこの箱,たばこのすいがらはこ,古紙（集団回収）,セロハン・銀紙は取り除いて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1d9836bce8f0,Cigarette box,Paper and cardboard (community collection),Remove the cellophane and foil and put them out as burnable waste.
+タブレット,たぶれっと,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f7770249ba9,Tablet,"Ceramics, glass, and metal waste",
+卵の殻,たまごのから,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_99d692aaf1ff,Eggshell,Burnable waste,
+卵パック（紙製）,たまごぱっく（かみせい）,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_df7dcaafe3af,Egg carton (paper),Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+卵パック（プラスチック製）,たまごぱっく（ぷらすちっくせい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_50e2ab9dde65,Egg carton (plastic),Recyclable plastics,
+たわし（金属製）,たわし（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_51a4c758f937,Scrubber (metal),"Ceramics, glass, and metal waste",
+たわし（プラスチック製）,たわし（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0ec4a050ae0d,Scrubber (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+たわし（毛質製）,たわし（もうしつせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5cff1a82e93c,Scrubber (made of hair),Burnable waste,
+たんす,たんす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_666650d627a3,Chest of drawers,Bulky waste,
+反物,たんもの,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7febe6c4edc2,Cloth,Burnable waste,
+"台車
+※作業用具","だいしゃ
+※さぎょうようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_495f603e3aa7,Trolley *Working tools,Bulky waste,
+大理石製品,だいりせきせいひん,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d7f1801e4747,Marble products,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+脱臭剤,だっしゅうざい,燃やすごみ,プラスチック製の容器は資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6232e6327d0d,Deodorizer,Burnable waste,Put plastic containers out as recyclable plastics.
+断熱材,だんねつざい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_628582e1f660,Insulation material,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ダンベル,だんべる,粗大ごみ,水を入れるタイプのものは、水を抜いて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4acb77e08a3a,Dumbbell,Bulky waste,"If it holds water, drain it first and put it out as burnable waste."
+段ボール,だんぼーる,古紙（集団回収）,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1491a826f3dc,Cardboard,Paper and cardboard (community collection),"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+チェーンソー,ちぇーんそー,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9a1b98fc8a1d,Chainsaw,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+地球儀,ちきゅうぎ,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6440abb6cc5f,Globe,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+"チャイルドシート
+※車両装備品","ちゃいるどしーと
+※しゃりょうそうびひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f261ccb89399,Child seat *Vehicle equipment,Bulky waste,
+茶殻,ちゃがら,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1f22928ed678,Used tea leaves,Burnable waste,
+茶碗,ちゃわん,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a31944353ad3,Tea bowl,"Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+注射針,ちゅうしゃばり,区では収集しないもの,受診した病院や薬局に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_11ff756c993b,Syringe needle,Items the ward does not collect,Contact the hospital where you received treatment or a pharmacy.
+彫刻刀,ちょうこくとう,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_28422d9f2518,Chisel,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+ちらし（広告紙）,ちらし（こうこくし）,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7fc6c61aa5c2,Flyer (advertisement paper),Paper and cardboard (community collection),
+ちり紙,ちりがみ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_43130ba31759,Chirashi paper,Burnable waste,
+ちりとり（金属製）,ちりとり（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_934ae024d811,Dustpan (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ちりとり（プラスチック製）,ちりとり（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ce261150ae9e,Dustpan (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+使い捨てカイロ,つかいすてかいろ,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0b48ff68f998,Disposable hand warmer,"Ceramics, glass, and metal waste",
+使い捨てカメラ,つかいすてかめら,陶器・ガラス・金属ごみ,フラッシュ機能が付いていない物は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c46cb8d60478,Disposable camera,"Ceramics, glass, and metal waste",Items without a flash function are burnable waste.
+使い捨てライター,つかいすてらいたー,陶器・ガラス・金属ごみ,できるだけ中身を使い切り、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_41bac739af77,Disposable lighter,"Ceramics, glass, and metal waste","Use up as much of the contents as possible, bag it separately from other waste, and label the bag with its contents."
+机,つくえ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_145676361e97,Desk,Bulky waste,
+漬物石,つけものいし,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b2acd607a7a7,Pickle stone,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+漬物石（プラスチック製）,つけものいし（ぷらすちっくせい）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5e1f76a0a898,Pickle stone (plastic),Bulky waste,
+土,つち,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7c18dba3144b,Soil,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+突っ張り棒（金属製）,つっぱりぼう（きんぞくせい）,粗大ごみ,一辺が30cm以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d99e4257875f,Tension rod (metal),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+突っ張り棒（木製・プラスチック製）,つっぱりぼう（もくせい・ぷらすちっくせい）,粗大ごみ,一辺が30cm以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0f7524e81ff0,Tension rod (wooden/plastic),Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+つまようじ,つまようじ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b8c2060e2c3d,Toothpick,Burnable waste,
+爪切り,つめきり,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2fd091891abd,Nail clipper,"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+釣り糸,つりいと,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6545316500fe,Fishing line,Burnable waste,
+釣り竿（木製・プラスチック製・金属製）,つりざお（もくせい・ぷらすちっくせい・きんぞくせい）,粗大ごみ,5本1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f34e3831db16,Fishing rod (wooden/plastic/metal),Bulky waste,Collected in sets of five.
+釣り針,つりばり,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9c47ae3ddb34,Fishhook,"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+"つるはし
+※作業用具","つるはし
+※さぎょうようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_600ee66ca96d,Pickaxe *Work tool,Bulky waste,
+ティッシュペーパー,てぃっしゅぺーぱー,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_be420d2717c2,Tissue paper,Burnable waste,
+ティッシュペーパーの箱,てぃっしゅぺーぱーのはこ,古紙（集団回収）,ビニール部分は取り除いて資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4c9d1113e501,Tissue paper box,Paper and cardboard (community collection),Remove the vinyl parts and put them out as recyclable plastics.
+Ｔシャツ,てぃーしゃつ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_97867de36722,T-shirt,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+手提げ金庫,てさげきんこ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9c45f31078a5,Handheld safe,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+鉄板,てっぱん,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a5b1364964c2,Iron plate,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+鉄アレイ,てつあれい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f3204908008d,Iron array,Bulky waste,
+鉄の棒,てつのぼう,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b90b678217e9,Iron rod,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+鉄パイプ,てつぱいぷ,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3697d3d7e280,Iron pipe,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+テニスボール,てにすぼーる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9a9fcc385de7,Tennis ball,Burnable waste,
+"テニスラケット
+※ラケット類","てにすらけっと
+※らけっとるい",粗大ごみ,5本1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a4f86b580061,Tennis racket *Racquets,Bulky waste,Collected in sets of five.
+手袋（革製・ゴム製）,てぶくろ（かわせい・ごむせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ed91394feda3,Gloves (leather/rubber),Burnable waste,
+手袋（ビニール製）,てぶくろ（びにーるせい）,資源プラスチック,汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_46724265cbf9,Gloves (vinyl),Recyclable plastics,Clean it before setting it out.
+テレビアンテナ（屋外用）,てれびあんてな（おくがいよう）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_afe5649c07ca,TV antenna (for outdoor use),Bulky waste,
+テレビアンテナ（室内用）,てれびあんてな（しつないよう）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0cc6eba433d6,TV antenna (indoor),"Ceramics, glass, and metal waste",
+テレビアンテナ（パラボラ）,てれびあんてな（ぱらぼら）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fe8703f56168,TV antenna (parabolic),Bulky waste,
+テレビ台,てれびだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a4043482969e,TV stand,Bulky waste,
+テレビ（液晶、ブラウン管、プラズマ）,てれび（えきしょう、ぶらうんかん、ぷらずま）,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bff5249fc8e2,"TV (LCD, cathode ray tube, plasma)",Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+天体望遠鏡,てんたいぼうえんきょう,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1ba4135f4124,Astronomical telescope,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"テント
+※キャンプ用品","てんと
+※きゃんぷようひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6c82066b2447,Tent *Camping equipment,Bulky waste,
+天ぷら油,てんぷらあぶら,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d652c5dd5ef3,Tempura oil,Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+テーブル,てーぶる,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0fac3ba703c8,table,Bulky waste,
+テーブルクロス（ビニール製・布製）,てーぶるくろす（びにーるせい・ぬのせい）,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c59c2ef8dbb6,Tablecloth (vinyl/cloth),Bulky waste,
+ＤＶＤ,でぃーぶいでぃー,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bbb93bdb78eb,DVD,Burnable waste,
+ＤＶＤケース,でぃーぶいでぃーけーす,資源プラスチック,紙は取り外して古紙（集団回収）へ,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e54ce1e45d18,DVD case,Recyclable plastics,Remove the paper and put it out for community paper collection.
+"ＤＶＤプレイヤー
+※ビデオデッキ","でぃーぶいでぃーぷれいやー
+※びでおでっき",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_91690ea10341,DVD player *Video deck,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+デジタルカメラ,でじたるかめら,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0bce106300b2,Digital camera,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+デスクマット,ですくまっと,粗大ごみ,一辺が30cm以下の場合は資源プラスチックです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_275c4f30a24e,Desk mat,Bulky waste,"If no side exceeds 30 cm, put it out as recyclable plastics."
+電気あんか,でんきあんか,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f19bcae92277,Electric Anka,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+"電気カーペット
+※敷物","でんきかーぺっと
+※しきもの",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d35297b43f9f,Electric carpet *rug,Bulky waste,
+電気シェーバー,でんきしぇーばー,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5531f424caf6,Electric shaver,"Ceramics, glass, and metal waste",
+"電気ストーブ
+※暖房器具","でんきすとーぶ
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_38f0f8289716,Electric stove *Heating equipment,Bulky waste,
+電気鍋,でんきなべ,陶器・ガラス・金属ごみ,一辺が30cmを超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e3df4d9b5b62,Electric pot,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+電気ポット,でんきぽっと,陶器・ガラス・金属ごみ,一辺が30cmを超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_04e2de9d8915,Electric hot-water dispenser,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+電気毛布,でんきもうふ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_db4fbcd2733a,Electric blanket,Bulky waste,
+"電子オルガン
+※オルガン","でんしおるがん
+※おるがん",粗大ごみ,70㎏超えるものは区で収集できません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a6a530e042db,Electronic organ *Organ,Bulky waste,"The ward does not collect items over 70 kg. Contact the retailer, manufacturer, or a specialist disposal company."
+電子辞書,でんしじしょ,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_058643ef61df,Electronic dictionary,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+電子たばこ（本体）,でんしたばこ（ほんたい）,陶器・ガラス・金属ごみ,"内蔵の乾電池やバッテリーは取り外してください。
+取り外せない場合は、他のごみとは別の袋に入れ、中身が何か分かるように表記をして、陶器・ガラス・金属ごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_353c582ed51c,Electronic cigarette (body),"Ceramics, glass, and metal waste","Remove any built-in dry cells or batteries. If they cannot be removed, bag the item separately from other waste, label the bag with its contents, and put it out with ceramics, glass, and metal waste."
+電子ピアノ,でんしぴあの,粗大ごみ,70㎏超えるものは区で収集できません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fb0888eaa259,Electronic piano,Bulky waste,"The ward does not collect items over 70 kg. Contact the retailer, manufacturer, or a specialist disposal company."
+電子レンジ,でんしれんじ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bcfdcbc14178,Microwave oven,Bulky waste,
+電卓,でんたく,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9ea06cab1888,Calculator,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+電池（ボタン電池）,でんち（ぼたんでんち）,乾電池（拠点回収）,"中野区役所かリサイクル展示室の回収ボックスにセロハンテープ等で絶縁してお出しください。対象の電池やリサイクル協力店については、下記一般社団法人JBRCのホームページにてご確認ください。
+https://www.jbrc.com/",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b2d662d64701,Button-cell battery,Dry-cell and button batteries (drop-off),"Insulate the terminals with tape and use a collection box at Nakano Ward Office or the Recycling Exhibition Room. For eligible batteries and participating retailers, see JBRC at https://www.jbrc.com/."
+電池（リチウムイオン電池等充電式電池）,でんち（りちうむいおんでんちとうじゅうでんしきでんち）,陶器・ガラス・金属ごみ,"陶器・ガラス・金属ごみの日に出す際の注意
+・できるだけ電力を使い切り、端子部分やケーブルの差し込み口にテープを貼って絶縁する。
+・他のごみとは別の袋に入れ、中身が何か分かるように「充電式電池」などと表記する。
+小型充電式電池は以下でも回収しています
+・中野区役所１階、リサイクル展示室の回収ボックスでは、リサイクルマークがないものでも回収可。
+・リサイクルマークがあるものは、家電量販店などJBRC協力店のリサイクルボックスへ。
+https://www.jbrc.com/
+※ただし、膨張または変形しているものはごみ集積所や回収ボックスには出せません。清掃事務所にお持ちください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_dec98d4160b4,Rechargeable batteries (including lithium-ion),"Ceramics, glass, and metal waste","For ceramics, glass, and metal collection day: Use up as much of the charge as possible and insulate the terminals and cable ports with tape. Bag it separately and label it “rechargeable battery” (充電式電池) or otherwise identify the contents. The collection boxes on the first floor of Nakano Ward Office and at the Recycling Exhibition Room also accept small rechargeable batteries, including those without a recycling mark. Batteries with a recycling mark can go in collection boxes at participating JBRC retailers. See https://www.jbrc.com/. Take swollen or deformed batteries to the sanitation office and keep them out of collection points and boxes."
+電動カミソリ,でんどうかみそり,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f4ef4989db39,Electric razor,"Ceramics, glass, and metal waste",
+電動車いす,でんどうくるまいす,粗大ごみ,バッテリーは区では収集できません。販売店やメーカー、専門業者に依頼してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_85692df243ed,Electric wheelchair,Bulky waste,"The ward does not collect the battery. Contact the retailer, manufacturer, or a specialist disposal company."
+電動車いすのバッテリー,でんどうくるまいすのばってりー,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0b523bf2cb76,Electric wheelchair battery,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+電動自転車,でんどうじどうしゃ,粗大ごみ,バッテリーは取り外して、前かごに入れてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_39f1290be9dd,Electric bicycle,Bulky waste,Remove the battery and place it in the front basket.
+電動ドライバー,でんどうどらいばー,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f05151d67a76,Electric screwdriver,"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+電動のこぎり,でんどうのこぎり,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c1246e8c6ac9,Electric saw,Bulky waste,
+電動歯ブラシ,でんどうはぶらし,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b490430467b3,Electric toothbrush,"Ceramics, glass, and metal waste",
+電話機,でんわき,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_33311fd673cd,Telephone,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+電話帳,でんわちょう,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_441baef4f6f8,Phonebook,Paper and cardboard (community collection),
+砥石,といし,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3f5989e86573,Whetstone,"Ceramics, glass, and metal waste",
+トイレットペーパー,といれっとぺーぱー,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2e9f4f0f8da0,Toilet paper,Burnable waste,
+トイレットペーパーの芯,といれっとぺーぱーのしん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1e1bb3ae561b,Toilet paper roll,Paper and cardboard (community collection),
+トイレブラシ,といれぶらし,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8f97d1158c74,Toilet brush,Burnable waste,
+陶磁器（焼き物）,とうじき（やきもの）,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3e2ac07067f7,Ceramics (pottery),"Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+灯油,とうゆ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c2a6d9504eb3,Kerosene,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+灯油の容器,とうゆのようき,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。中身が入っている場合は収集できません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a50bb2b29265,Kerosene container,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste. Items that still contain their contents cannot be collected. Contact the retailer, manufacturer, or a specialist disposal company."
+時計,とけい,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6fd2f3add204,Clock,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+塗料（ラッカー・シンナー等）,とりょう（らっかー・しんなーとう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7327466d5984,"Paint and solvents (lacquer, thinner, etc.)",Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+トロフィー（金属製）,とろふぃー（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_807a823b2211,Trophy (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+トロフィー（プラスチック製、木製）,とろふぃー（ぷらすちっくせい・もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_be468d102f32,"Trophy (plastic, wooden)",Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+"トースター
+※オーブントースター","とーすたー
+※おーぶんとーすたー",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_00ccae285e09,Toaster *Toaster oven,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+土鍋,どなべ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75d799985a15,Earthen pot,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ドライバー,どらいばー,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3eeb25ee6621,Driver,"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+ドライヤー,どらいやー,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_45f7b7c0cd98,Hair dryer,"Ceramics, glass, and metal waste",
+ナイフ,ないふ,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_84ad13d8973d,Knife,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+長靴,ながぐつ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_84ed89a6b320,Boots,Burnable waste,
+流し台,ながしだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9b8d5092381e,Sink,Bulky waste,
+菜種油,なたねあぶら,食用油（拠点回収）,食用の植物油のみ拠点回収を行っています。拠点回収に出せない場合は、凝固剤で固めるか紙や布にしみこませて燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0b3ca4c3ac20,Rapeseed oil,Cooking oil (drop-off),"Drop-off collection accepts edible plant oils only. If you cannot use drop-off collection, solidify the oil with a solidifying agent or absorb it into paper or cloth, then put it out as burnable waste."
+納豆の容器（紙製）,なっとうのようき（かみせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2c41117ccc17,Natto container (paper),Burnable waste,
+納豆の容器（プラスチック製）,なっとうのようき（ぷらすちっくせい）,資源プラスチック,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a34888cd8609,Natto container (plastic),Recyclable plastics,Rinse lightly with water to remove residue before setting it out.
+鍋,なべ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ed6a2e4d3f04,Pot,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+生ごみ,なまごみ,燃やすごみ,水をよく切って出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fe3e7d57cb9e,Garbage,Burnable waste,Drain it well before setting it out.
+縄,なわ,燃やすごみ,30cm以下に切って出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c834cb3a3e2c,Rope,Burnable waste,Cut it into lengths of 30 cm or less before setting it out.
+臭いのついた紙,においのついたかみ,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_43f612866064,Paper with a smell,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+二段ベット,にだんべっと,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cd87678e6eb5,Bunk bed,Bulky waste,
+人形ケース（ガラス製）,にんぎょうけーす（がらすせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bb5992e9a1cb,Doll case (glass),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+人形ケース（プラスチック製）,にんぎょうけーす（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_36a920a514de,Doll case (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+人形ケース（木製）,にんぎょうけーす（もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_dde61400bffa,Doll case (wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+人形（紙製・木製）,にんぎょう（かみせい・もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_793d735a2c30,Doll (paper/wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+人形（陶器製・金属製）,にんぎょう（とうきせい・きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_598f1e655249,Doll (ceramic/metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+人形（プラスチック製）,にんぎょう（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_87db3cfc2ffd,Doll (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+ぬいぐるみ,ぬいぐるみ,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1820d30de19b,Plush toy,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+縫い針,ぬいばり,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9ed0c7ed247b,Sewing needle,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+ネガフィルム,ねがふぃるむ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ffe710f907ec,Negative film,Burnable waste,
+猫砂,ねこすな,燃やすごみ,汚物は取り除いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4cab5a761a95,Cat litter,Burnable waste,Remove any excrement before setting it out.
+ねじ,ねじ,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0f4bd2d99d7d,Screw,"Ceramics, glass, and metal waste",
+熱さまし用シート,ねつさましようしーと,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f26867c5298,Heat cooling sheet,Burnable waste,
+粘着テープ,ねんちゃくてーぷ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0752e7e4ca3a,Adhesive tape,Burnable waste,
+粘土（紙・油粘土）,ねんど（かみ・あぶらねんど）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d447db4ad504,Clay (paper/oil clay),Burnable waste,
+農薬類,のうやくるい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a5403e41720e,Pesticides,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+のこぎり,のこぎり,粗大ごみ,一辺が30cm以下の場合は陶器・ガラス・金属ごみです。危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5f3c3f7ed550,Saw,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste. Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+ノーカーボン紙,のーかーぼんし,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c226f17dbc7f,Carbonless paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+ノート,のーと,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f476f0590332,Note,Paper and cardboard (community collection),
+灰皿,はいざら,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7d7bf6a11d4d,Ashtray,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+廃油（エンジンオイル等）,はいゆ（えんじんおいるとう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_928d839b130a,"Waste oil (engine oil, etc.)",Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+はがき,はがき,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_92be41c59e81,Postcard,Paper and cardboard (community collection),
+はがき（写真付き）,はがき（しゃしんつき）,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d20f40ae748c,Postcard (with photo),Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+白熱電球,はくねつでんきゅう,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1aa3fd456815,Incandescent light bulb,"Ceramics, glass, and metal waste",
+白熱灯,はくねつとう,陶器・ガラス・金属ごみ,購入時の筒や空ケース等に入れて出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cf52bd5eee28,Incandescent lamp,"Ceramics, glass, and metal waste","Put it out in its original packaging tube, an empty case, or similar protective packaging."
+はさみ,はさみ,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2072756d12ac,Scissors,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+はしご,はしご,粗大ごみ,長さ1.8m以下のものに限ります。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fb680f5999a3,Ladder,Bulky waste,Only items 1.8 m long or shorter are accepted.
+箸（金属製）,はし（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0fce9a059ba4,Chopsticks (metal),"Ceramics, glass, and metal waste",
+箸（プラスチック製）,はし（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c4a2014e52e3,Chopsticks (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+箸（木製）,はし（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6bc312119ba3,Chopsticks (wooden),Burnable waste,
+鉢（素焼き・陶器製）,はち（すやき・とうきせい）,陶器・ガラス・金属ごみ,"一辺が30㎝を超える場合は粗大ごみです。
+割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5b6173502054,Pot (unglazed/ceramic),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste. Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+鉢（プラスチック製）,はち（ぷらすちっくせい）,資源プラスチック,"汚れを落としてからお出しください。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9f319ff50ab5,Pot (plastic),Recyclable plastics,"Clean it before setting it out. If any side exceeds 30 cm, it is bulky waste."
+発泡スチロール,はっぽうすちろーる,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_951256c5e86a,Styrofoam,Recyclable plastics,
+発電機,はつでんき,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_689c2e031038,Generator,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+花火,はなび,燃やすごみ,"使用済みのものに限ります。水で濡らしてから出してください。
+未使用のものは区では収集しません。販売店やメーカー、専門業者に相談してください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a37f9dee8744,Fireworks,Burnable waste,"Only used items are accepted. Wet them with water before setting them out. The ward does not collect unused items. Contact the retailer, manufacturer, or a specialist disposal company."
+歯ブラシ,はぶらし,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+電動歯ブラシは陶器・ガラス・金属ごみにお出しください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f18918a44a6c,Toothbrush,Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. Put electric toothbrushes out with ceramics, glass, and metal waste."
+歯磨きのチューブ,はみがきのちゅーぶ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ae596d912604,Toothpaste tube,Burnable waste,
+刃物,はもの,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ea8857cacfb0,Bladed tools,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+針金,はりがね,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b65a59987295,Wire,"Ceramics, glass, and metal waste",
+針（縫い針）,はり（ぬいばり）,陶器・ガラス・金属ごみ,危険のないよう紙などで包んで出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_303d6577d784,Needle (sewing needle),"Ceramics, glass, and metal waste",Wrap it safely in paper or similar material before setting it out.
+"ハロゲンヒーター
+※暖房器具","はろげんひーたー
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6a0fb45d744d,Halogen heater *Heating equipment,Bulky waste,
+ハンガー（金属製）,はんがー（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7bf3487bc6eb,Hanger (metal),"Ceramics, glass, and metal waste",
+ハンガー（プラスチック製）,はんがー（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_64ecb6867f8e,Hanger (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+ハンガー（木製）,はんがー（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d75d9658b83a,Hanger (wooden),Burnable waste,
+ハンドバッグ,はんどばっぐ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d1749555c9e7,Handbag,Burnable waste,
+ハードディスク,はーどでぃすく,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e1b283590764,Hard disk,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ハーモニカ,はーもにか,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e57d1ad45890,Harmonica,"Ceramics, glass, and metal waste",
+バイク,ばいく,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ea9e0cc6253d,Motorbike,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+バイクカバー,ばいくかばー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2ba6bd3a6abb,Bike cover,Bulky waste,
+バインダー（プラスチック製）,ばいんだー（ぷらすちっくせい）,燃やすごみ,金属部分が外せる場合は、資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bf7ae2f32c5b,Binder (plastic),Burnable waste,"If the metal parts can be removed, put the remaining item out as recyclable plastics."
+バケツ（金属製）,ばけつ（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_eaff74945d51,Bucket (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+バケツ（プラスチック製）,ばけつ（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_618e725c6f58,Bucket (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+バターの箱（紙製）,ばたーのはこ（かみせい）,古紙（集団回収）,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a6796a928dc9,Butter box (paper),Paper and cardboard (community collection),"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+バターの容器（プラスチック製）,ばたーのようき（ぷらすちっくせい）,燃やすごみ,汚れが落としづらいため。水ですすいできれいになる場合は資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fa47aed3042c,Butter container (plastic),Burnable waste,"Residue can be hard to remove. If rinsing gets it clean, put it out as recyclable plastics."
+バッグ（布製・革製）,ばっぐ（ぬのせい・かわせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_99574d2ac6ce,Bag (fabric/leather),Burnable waste,
+バッテリー（自動車等）,ばってりー（じどうしゃとう）,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f38a8f51f944,"Battery (automobile, etc.)",Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+バット（木製・プラスチック製・金属製）,ばっと（もくせい・ぷらすちっくせい・きんぞくせい）,粗大ごみ,5本1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b243b0902e4e,Bat (wooden/plastic/metal),Bulky waste,Collected in sets of five.
+ばんそうこう,ばんそうこう,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_27658869ff46,Bandai,Burnable waste,
+"バーベキューコンロ・グリル
+※キャンプ用品","ばーべきゅーこんろ・ぐりる
+※きゃんぷようひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3e815e316dba,Barbecue stove/grill *Camping equipment,Bulky waste,
+パイプ椅子,ぱいぷいす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_de8178bfc506,Pipe chair,Bulky waste,
+パイプハンガー,ぱいぷはんがー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_53b21759da90,Pipe hanger,Bulky waste,
+パイプべッド,ぱいぷべっど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3ca0af88e08a,Pipe bed,Bulky waste,
+パイプ類,ぱいぷるい,粗大ごみ,200㎝未満のものに限ります。縛って片手で持てる一束にまとめてください。200㎝を超える場合は販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f39c305c22f,Pipes,Bulky waste,"Only items under 200 cm are accepted. Tie the pieces into one bundle that can be carried in one hand. If it exceeds 200 cm, contact the retailer, manufacturer, or a specialist disposal company."
+パソコン,ぱそこん,パソコン,"区では収集できません。不用となったパソコンは、下記のいずれかの方法で処理してください。
+(1)宅配便による回収
+中野区の連携・協力事業者である「リネットジャパンリサイクル株式会社」が、宅配便による回収を行っています。回収品目にパソコン本体が含まれている場合、1箱分の回収料金が無料となります。インターネットまたはファクスで「リネットジャパンリサイクル株式会社」に申し込んでください。
+宅配便による回収についての詳細は、下記ホームページをご確認ください。
+http://www.city.tokyo-nakano.lg.jp/dept/473000/d001347.html
+(2)メーカーによる回収
+資源有効利用促進法に基づき、メーカー等が回収・再資源化を行います。メーカーによる回収を希望する場合は、各メーカーに申し込んでください。
+各メーカーの連絡先、回収方法、回収・再資源化料金等の詳細は、「パソコン３Ｒ推進協会(03-5282-7685)」にお問い合わせください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5f52ef058b01,Computer,Computers (separate recycling),"The ward does not collect household computers. You can request courier collection from ReNet Japan Recycle, a Nakano Ward partner, online or by fax. Collection is free for one box if it includes a computer. For details, see http://www.city.tokyo-nakano.lg.jp/dept/473000/d001347.html. Alternatively, contact the manufacturer for collection and recycling under Japan’s Act on the Promotion of Effective Utilization of Resources. For manufacturer contacts, collection methods, and fees, contact the PC3R Promotion Association at 03-5282-7685."
+パソコン用プリンター,ぱそこんようぷりんたー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bab90ca78891,PC printer,Bulky waste,
+パソコン用ラック,ぱそこんようらっく,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6cf540e56665,PC rack,Bulky waste,
+パチンコ台、パチスロ台,ぱちんこだい、ぱちすろだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d1205f2583b9,"Pachinko machine, Pachislot machine",Bulky waste,
+パック（卵・豆腐・果物等）,ぱっく（たまご・とうふ・くだものるい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_dfad57e64d36,"Pack (eggs, tofu, fruits, etc.)",Recyclable plastics,
+"パネルヒーター
+※暖房器具","ぱねるひーたー
+※だんぼうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6a80908466cc,Panel heater *Heating equipment,Bulky waste,
+パラソル,ぱらそる,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_053ec0507f4f,Parasol,Bulky waste,
+パンフレット類,ぱんふれっとるい,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2baaec7104f2,Pamphlets,Paper and cardboard (community collection),
+パン焼き機,ぱんやきき,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_edb31aa36099,Bread machine,Bulky waste,
+髭剃り,ひげそり,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0487b5db6576,Shaving,"Ceramics, glass, and metal waste",
+火鉢,ひばち,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_29ea7a0ce210,Hibachi,Bulky waste,
+百科事典,ひゃっかじてん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_53460d7ebeac,Encyclopedia,Paper and cardboard (community collection),
+漂白剤の容器（紙製）,ひょうはくざいのようき（かみせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f5ecedcd0802,Bleach container (paper),Burnable waste,
+漂白剤の容器（プラスチック製）,ひょうはくざいのようき（ぷらすちっくせい）,資源プラスチック,中身を空にして、水で軽くすすいでからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_678b8d96d8f6,Bleach container (plastic),Recyclable plastics,Empty the contents and rinse lightly with water before setting it out.
+肥料,ひりょう,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_304624dca588,Fertilizer,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ビデオカメラ,びでおかめら,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d13897b0b1de,Video camera,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ビデオカメラ（ポータブル）,びでおかめら（ぽーたぶる）,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4ac84806e4a5,Video camera (portable),Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+ビデオテープ,びでおてーぷ,燃やすごみ,ケースは資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_95c3a10e8e67,Videotape,Burnable waste,Put the case out as recyclable plastics.
+ビデオデッキ,びでおでっき,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e7e0b4c3ac2a,VCR,Bulky waste,
+ビニール傘,びにーるがさ,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_695a837a2855,Vinyl umbrella,"Ceramics, glass, and metal waste",
+ビニールコーティング紙,びにーるこーてぃんぐし,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e731aa315ed2,Vinyl coated paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+ビニールひも,びにーるひも,燃やすごみ,リサイクルの過程で機械に絡まる恐れがあるため、資源プラスチックには出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8619e1785b4a,Vinyl string,Burnable waste,Keep it out of recyclable plastics because it can become tangled in recycling machinery.
+便箋,びんせん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_393369a44371,Letter paper,Paper and cardboard (community collection),
+びんのふた（金属製）,びんのふた（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d98060c0110f,Bottle lid (metal),"Ceramics, glass, and metal waste",
+びんのふた（プラスチック製）,びんのふた（ぷらすちっくせい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b35c1f98070c,Bottle lid (plastic),Recyclable plastics,
+びん（医薬品・化粧品等、飲食用以外のもの,びん（いやくひん・けしょうひんとう、いんしょくよういがいのもの）,陶器・ガラス・金属ごみ,栄養ドリンクのびんはびん・缶・ペットボトルに出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8634e2a59481,"Non-food bottles (medicine, cosmetics, etc.)","Ceramics, glass, and metal waste","Put nutritional drink bottles out with bottles, cans, and PET bottles."
+びん（飲食用）,びん（いんしょくよう）,びん・缶・ペットボトル,"水で軽くすすいで汚れを落としてからお出しください。
+※割れたびんは、紙や布に包んで他のごみとは別の袋に入れ、中身が何かを表記して陶器・ガラス・金属ごみへお出しください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1da0467fec27,Bottle (for food and drink),"Bottles, cans, and PET bottles","Rinse lightly with water to remove residue. Wrap broken bottles in paper or cloth, bag them separately from other waste, label the bag with its contents, and put them out with ceramics, glass, and metal waste."
+ビーズクッション,びーずくっしょん,粗大ごみ,一辺が30cm以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7c782860b9f0,Bead cushion,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ビー玉,びーだま,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0e622665776b,Marbles,"Ceramics, glass, and metal waste",
+ビーチサンダル,びーちさんだる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3380f88fcf1d,Beach sandals,Burnable waste,
+ビーチパラソル,びーちぱらそる,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6b5885ee3e11,Beach umbrella,Bulky waste,
+ビールケース,びーるけーす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4492898d9009,Beer case,Bulky waste,
+ビールの缶,びーるのかん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f329aa8b6ae5,Beer can,"Bottles, cans, and PET bottles",
+ビールびん,びーるびん,びん・缶・ペットボトル,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e3998723eb45,Beer bottle,"Bottles, cans, and PET bottles",
+ピアノ,ぴあの,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7a5afb2c9a3f,Piano,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ピザの箱,ぴざのはこ,燃やすごみ,汚れやにおいのついた紙は集団回収には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_711ad923dde5,Pizza box,Burnable waste,Soiled paper or paper with a noticeable odor cannot go into community collection.
+ピンセット,ぴんせっと,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_29079a4aef7d,Tweezers,"Ceramics, glass, and metal waste",
+ＰＨＳ,ぴーえいちえす,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b64755dcfda9,PHS,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+ファイル（紙製）,ふぁいる（かみせい）,燃やすごみ,留め具を外せるものは古紙（集団回収）へ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_aaaf7288968e,File (paper),Burnable waste,"If the fasteners can be removed, put the paper out for community paper collection."
+ファイル（プラスチック製）,ふぁいる（ぷらすちっくせい）,資源プラスチック,"金属の留め具は外してお出しください。
+プラスチック以外の素材が含まれる物は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6e389aa57df1,File (plastic),Recyclable plastics,Remove metal fasteners first. Put items containing materials other than plastic out as burnable waste.
+ファックス電話機,ふぁっくすでんわき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ff5661e8013d,Fax phone,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ファックス用紙,ふぁっくすようし,古紙（集団回収）,感熱紙は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_55551b2a16f5,Fax paper,Paper and cardboard (community collection),Put thermal paper out as burnable waste.
+ファンヒーター,ふぁんひーたー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_239618cc7938,Fan heater,Bulky waste,
+封筒,ふうとう,古紙（集団回収）,セロハンの部分は取り外して燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9ec068ebd526,Envelope,Paper and cardboard (community collection),Remove the cellophane and put it out as burnable waste.
+フォーク（金属製）,ふぉーく（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ce3deee558cf,Fork (metal),"Ceramics, glass, and metal waste",
+フォーク（プラスチック製）,ふぉーく（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_10d135535722,Fork (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+服,ふく,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4cf80999c7ff,Clothes,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+複写伝票,ふくしゃでんぴょう,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9b82e1bda4ec,Copy slip,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+"ふすま
+※建具","ふすま
+※たてぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bea539182a29,Fusuma *Joinings,Bulky waste,
+布団,ふとん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1cf8a4519bcb,Futon,Bulky waste,
+布団カバー,ふとんかばー,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は粗大ごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1ea2346bbfe4,Futon cover,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as bulky waste. The Recycling Exhibition Room also accepts these items."
+"布団乾燥機
+※乾燥機","ふとんかんそうき
+※かんそうき",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f07ffd3cbb8e,Futon dryer *Dryer,Bulky waste,
+布団干しハンガー,ふとんほしはんがー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_33e281155757,Futon drying hanger,Bulky waste,
+腐葉土,ふようど,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a345aa6056d0,Leaf mold compost,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+フライパン,ふらいぱん,陶器・ガラス・金属ごみ,柄を除いた部分が30cmを超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7690e434fa47,Frying pan,"Ceramics, glass, and metal waste","If the part excluding the handle exceeds 30 cm, it is bulky waste."
+古本,ふるほん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e3a6d979af31,Used book,Paper and cardboard (community collection),
+"フロアマット
+※敷物","ふろあまっと
+※しきもの",粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ae847dc788f3,Floor mat *Rug,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+風呂釜,ふろがま,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e21b8ac358ae,Bathwater heater,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+フロッピーディスク,ふろっぴーでぃすく,燃やすごみ,ケースは資源プラスチックへお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_84cbf3924a13,Floppy disk,Burnable waste,Put the case out as recyclable plastics.
+風呂のふた,ふろのふた,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0236904d7cc1,Bath lid,Bulky waste,
+仏壇,ぶつだん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f228ae7c802e,Buddhist altar,Bulky waste,
+ブラインド,ぶらいんど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5832631a9df9,Blind,Bulky waste,
+"ぶら下がり健康器
+※健康器具","ぶらさがりけんこうき
+※けんこうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_433d3e210d6d,Hanging health container *Health equipment,Bulky waste,
+ブラシ,ぶらし,燃やすごみ,プラスチックのみでできている物は資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_05413b4c6003,Brush,Burnable waste,Put items made entirely of plastic out as recyclable plastics.
+"ブランコ（幼児用）
+※子供用遊具","ぶらんこ（ようじよう）
+※こどもようゆうぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_05240e279dc2,Swing (for toddlers) *Children's play equipment,Bulky waste,
+ブルーシート,ぶるーしーと,粗大ごみ,一辺が30㎝以下の場合は資源プラスチックです。金具は取り除いてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_279007869853,Blue sheet,Bulky waste,"If no side exceeds 30 cm, put it out as recyclable plastics. Remove any metal fittings first."
+ブロック,ぶろっく,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d8523a4a2d00,Building block,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+文鎮,ぶんちん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_aabfe6729737,Paperweight,"Ceramics, glass, and metal waste",
+ブーツ,ぶーつ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7606e5c291a1,Boots,Burnable waste,
+プチプチ（緩衝材）,ぷちぷち（かんしょうざい）,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bd84e652ea31,Bubble wrap (buffer material),Recyclable plastics,
+プラスチック棚,ぷらすちっくだな,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_12704da42c31,Plastic shelf,Bulky waste,
+プラモデル,ぷらもでる,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b4afa6779e8c,Plastic model,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+プランター（陶器製）,ぷらんたー（とうきせい）,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_cd65a5ccdb59,Planter (ceramic),Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+プランター（プラスチック製）,ぷらんたー（ぷらすちっくせい）,粗大ごみ,一辺が30㎝以下の場合は資源プラスチックです。汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_717aedd58d4c,Planter (plastic),Bulky waste,"If no side exceeds 30 cm, put it out as recyclable plastics. Clean it before setting it out."
+プリペイドカード,ぷりぺいどかーど,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a08119a23729,Prepaid card,Recyclable plastics,
+プリンター,ぷりんたー,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b2eb070d48e2,Printer,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+プリンの容器,ぷりんのようき,資源プラスチック,軽くすすいでから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4df5ac4ee972,Pudding container,Recyclable plastics,Rinse lightly before setting it out.
+プルトップ,ぷるとっぷ,陶器・ガラス・金属ごみ,缶についているものはそのままびん・缶・ペットボトルへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e90229115b38,Pull top,"Ceramics, glass, and metal waste","If it is still attached to the can, put it out as-is with bottles, cans, and PET bottles."
+"プロジェクター
+※映写機","ぷろじぇくたー
+※えいしゃき",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_df121efed948,Projector *Movie projector,Bulky waste,
+プロパンガスボンベ,ぷろぱんがすぼんべ,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b55a1d14dd23,Propane gas cylinder,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ヘアアイロン,へああいろん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9dbdd957fe2d,Hair iron,"Ceramics, glass, and metal waste",
+ヘアブラシ,へあぶらし,燃やすごみ,プラスチックのみでできている物は資源プラスチックにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_80d925b558eb,Hairbrush,Burnable waste,Put items made entirely of plastic out as recyclable plastics.
+ヘアーワックスの缶,へあーわっくすのかん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_437e8c7d0aee,Hair wax can,"Ceramics, glass, and metal waste",
+ヘアーワックスの容器（プラスチック製）,へあーわっくすのようき（ぷらすちっくせい）,燃やすごみ,水ですすいできれいになる場合は資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d18e31548e3b,Hair wax container (plastic),Burnable waste,"If rinsing gets it clean, put it out as recyclable plastics."
+ヘッドホン,へっどほん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0589abce87ad,Headphones,"Ceramics, glass, and metal waste",
+ヘルメット,へるめっと,燃やすごみ,"一辺が30㎝を超える場合は粗大ごみです。
+フルフェイスタイプのものは粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_980035d54176,Helmet,Burnable waste,"If any side exceeds 30 cm, it is bulky waste. Full-face types are also bulky waste."
+ベッド,べっど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_510c20b4dc9d,Bed,Bulky waste,
+ベッドパッド,べっどぱっど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8c79f2e9b017,Bed pad,Bulky waste,
+ベッドマット,べっどまっと,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0a87a504d359,Bed mat,Bulky waste,
+"ベビーカー
+※乳児用具","べびーかー
+※にゅうじようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9b38fecf1c87,Stroller *Infant equipment,Bulky waste,
+"ベビーチェア
+※乳児用具","べびーちぇあ
+※にゅうじようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_97f5628391ea,Baby chair *Infant equipment,Bulky waste,
+"ベビーバス
+※乳児用具","べびーばす
+※にゅうじようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_562ab1cb413d,Baby bath *Infant equipment,Bulky waste,
+"ベビーベッド
+※乳児用具","べびーべっど
+※にゅうじようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7f99dfb95656,Crib *Baby equipment,Bulky waste,
+ベルト,べると,燃やすごみ,金属部分は取り外し可能であれば陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4b17e8fc834a,Belt,Burnable waste,"If the metal parts are removable, remove them and put them out with ceramics, glass, and metal waste."
+便器,べんき,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_519c9e4a3203,Toilet bowl,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+便座,べんざ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_504af63e2af8,Toilet seat,Bulky waste,
+ベンジン,べんじん,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c1dee7f3a370,Benzine,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ベンチ,べんち,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b4292723cbc2,Bench,Bulky waste,
+弁当の容器（紙製）,べんとうのようき（かみせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_057d8ae71220,Lunch box container (paper),Burnable waste,
+弁当の容器（プラスチック製）,べんとうのようき（ぷらすちっくせい）,資源プラスチック,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8e544c04548c,Lunch container (plastic),Recyclable plastics,Rinse lightly with water to remove residue before setting it out.
+ペット小屋,ぺっとごや,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_efa0ca7efed6,Pet house,Bulky waste,
+ペットのトイレシート,ぺっとのといれしーと,燃やすごみ,汚物は取り除いてください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0c956d737568,Pet toilet seat,Burnable waste,Remove any excrement before setting it out.
+ペットボトル,ぺっとぼとる,びん・缶・ペットボトル,ラベルとキャップは外して資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_51d2a0789107,PET beverage bottle,"Bottles, cans, and PET bottles",Remove the label and cap and put them out as recyclable plastics.
+ペットボトルのキャップ,ぺっとぼとるのきゃっぷ,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4588b17711d8,PET bottle cap,Recyclable plastics,
+ペットボトルのラベル,ぺっとぼとるのらべる,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ee1031b8ea48,PET bottle label,Recyclable plastics,
+ペンキ,ぺんき,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_39bc4feb9770,Paint,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+ほうき,ほうき,粗大ごみ,一辺が30cm以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_07c1ffbc8983,Broom,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+包装紙,ほうそうし,古紙（集団回収）,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_65774b194475,Wrapping paper,Paper and cardboard (community collection),"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+包帯,ほうたい,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6e043a90a890,Bandage,Burnable waste,
+包丁,ほうちょう,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_53f8af709887,Knife,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+包丁研ぎ器,ほうちょうとぎき,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0a23599dce10,Knife sharpener,"Ceramics, glass, and metal waste",
+"歩行器（幼児用）
+※乳児用具","ほこうき（ようじよう）
+※にゅうじようぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3b7aa8b7c636,Walker (for infants) *Infant equipment,Bulky waste,
+ホッチキス,ほっちきす,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a355101dfdea,Stapler,"Ceramics, glass, and metal waste",
+ホッチキスの芯,ほっちきすのしん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7660d6da3bf9,Stapler core,"Ceramics, glass, and metal waste",
+ホットカーペット,ほっとかーぺっと,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_26eb48f2635d,Hot Carpet,Bulky waste,
+ホットプレート,ほっとぷれーと,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_29cecb1bf48c,Hot plate,Bulky waste,
+哺乳瓶（ガラス製）,ほにゅうびん（がらすせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_65d0458dad7f,Baby bottle (glass),"Ceramics, glass, and metal waste",
+哺乳瓶（プラスチック製）,ほにゅうびん（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f5054a5875d2,Baby bottle (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+保冷剤,ほれいざい,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1013c3a895e7,Ice pack,Burnable waste,
+本,ほん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_83831c3f910c,book,Paper and cardboard (community collection),
+本棚,ほんだな,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_decb0ca5a5ff,Bookshelf,Bulky waste,
+ホース,ほーす,燃やすごみ,30cm以下に切って出してください。ホース付きホースリールは粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e6db36078c67,Hose,Burnable waste,Cut the hose into lengths of 30 cm or less. A hose reel with the hose attached is bulky waste.
+ホースリール,ほーすりーる,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f665b45281a1,Hose reel,Bulky waste,
+防具（剣道・アメフト等）,ぼうぐ（けんどう・あめふととう）,粗大ごみ,道具1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c09944994c43,"Armor (Kendo, American football, etc.)",Bulky waste,Collected as one set of tools.
+帽子,ぼうし,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f045b9ca8f63,Hat,Burnable waste,
+防水加工紙,ぼうすいかこうし,燃やすごみ,古紙再生の妨げとなるため古紙（集団回収）には出せません。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_27c31f0e3ba2,Waterproof paper,Burnable waste,"Keep it out of community paper collection, as it interferes with paper recycling."
+防虫剤,ぼうちゅうざい,燃やすごみ,液体のものは区では収集できません。販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3ffb16296fcc,Insect repellent,Burnable waste,"The ward does not collect liquids. Contact the retailer, manufacturer, or a specialist disposal company."
+ボウリングの球,ぼうりんぐのたま,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_44a9b462c361,Bowling ball,Bulky waste,
+ボウル（金属製）,ぼうる（きんぞくせい）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6ac5c57e79ee,Bowl (metal),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ボウル（プラスチック製）,ぼうる（ぷらすちっくせい）,資源プラスチック,"プラスチック以外の素材が含まれる物は燃やすごみへ。
+一辺が30㎝を超える場合は粗大ごみです。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e97b1d8102f6,Bowl (plastic),Recyclable plastics,"Put items containing materials other than plastic out as burnable waste. If any side exceeds 30 cm, it is bulky waste."
+ボウル（木製）,ぼうる（もくせい）,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_18335d1f49e4,Bowl (wooden),Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+ボタン（金属製）,ぼたん（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e24df6753771,Button (metal),"Ceramics, glass, and metal waste",
+ボタン（プラスチック製）,ぼたん（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_faa230302483,Button (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+ボタン（木製）,ぼたん（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2c8e8a364d2d,Button (wooden),Burnable waste,
+ボディボード,ぼでぃぼーど,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_59b12557b435,Body board,Bulky waste,
+ボール,ぼーる,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_394a1888a42e,Ball,Burnable waste,
+ボールペン（金属製）,ぼーるぺん（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c2eab024a486,Ballpoint pen (metal),"Ceramics, glass, and metal waste",
+ボールペン（プラスチック製）,ぼーるぺん（ぷらすちっくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e9bbd1388679,Ballpoint pen (plastic),Burnable waste,
+ポスター,ぽすたー,古紙（集団回収）,ビニールコーティングしてあるものは燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_056c1e5b57b3,Poster,Paper and cardboard (community collection),Put vinyl-coated items out as burnable waste.
+ポット（電気ポット・魔法瓶）,ぽっと（でんきぽっと・まほうびん）,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d93eeab0f244,Pot (electric pot/thermos flask),"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ポリタンク,ぽりたんく,粗大ごみ,一辺が30㎝以下の場合は資源プラスチックです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_966e6ca1bde8,Plastic jerry can,Bulky waste,"If no side exceeds 30 cm, put it out as recyclable plastics."
+"ポリバケツ
+※バケツ","ぽりばけつ
+※ばけつ",粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6e58c3e9e1f5,Plastic bucket,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+ポリ袋,ぽりぶくろ,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b4708733273f,Plastic bag,Recyclable plastics,
+マイク,まいく,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_759cb5f4dcb8,Microphone,"Ceramics, glass, and metal waste",
+マウス（パソコン用）,まうす（ぱそこんよう）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_82e6f2ac280f,Mouse (for PC),"Ceramics, glass, and metal waste",
+マガジンラック,まがじんらっく,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_aa62cceb7a8a,Magazine rack,Bulky waste,
+まくら,まくら,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f76178647794,Pillow,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+マッサージ機,まっさーじき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6fa5473b0e1a,Massage machine,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+マッチ,まっち,燃やすごみ,使用済みのものに限ります。水で濡らしてから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_388ff2bc86a3,Match,Burnable waste,Only used items are accepted. Wet them with water before setting them out.
+マットレス,まっとれす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_80eb6062d47a,Mattress,Bulky waste,
+窓付き封筒,まどつきふうとう,古紙（集団回収）,セロハンの部分は取り外して燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_38c1b4400535,Envelope with window,Paper and cardboard (community collection),Remove the cellophane and put it out as burnable waste.
+まな板（木製・プラスチック製）,まないた（もくせい・ぷらすちっくせい）,燃やすごみ,手で曲げられる薄いプラスチック製の物は資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d3825141515d,Cutting board (wooden/plastic),Burnable waste,Put thin plastic items that can be bent by hand out as recyclable plastics.
+マニキュアのびん,まにきゅあのびん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_755fb4296ca2,Nail polish bottle,"Ceramics, glass, and metal waste",
+マネキン,まねきん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_51debac22082,Mannequin,Bulky waste,
+マフラー（衣類）,まふらー（いるい）,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_50c3e33cb85f,Muffler (clothing),Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+"マフラー（自動車用）
+※自動車部品","まふらー（じどうしゃよう）
+※じどうしゃぶひん",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_43f4ca18b1c9,Muffler (for automobiles) *Automotive parts,Bulky waste,
+豆炭,まめたん,燃やすごみ,水で湿らせてから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0b7eb3cf6a72,Charcoal,Burnable waste,Dampen it with water before setting it out.
+豆電球,まめでんきゅう,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0257e5ed88d0,Small light bulb,"Ceramics, glass, and metal waste",
+マヨネーズの容器,まよねーずのようき,燃やすごみ,汚れが落ちづらいため、水ですすいできれいになる場合は資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0853e84c0ecc,Mayonnaise container,Burnable waste,"Residue can be hard to remove. If rinsing gets it clean, put it out as recyclable plastics."
+マンガ本,まんがほん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0afa3858ab43,Manga book,Paper and cardboard (community collection),
+マーガリンの容器（紙製）,まーがりんのようき（かみせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b34fb9267071,Margarine container (paper),Burnable waste,
+マーガリンの容器（プラスチック製）,まーがりんのようき（ぷらすちっくせい）,燃やすごみ,汚れが落ちづらいため、水ですすいできれいになる場合は資源プラスチックへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4f3f77f6d9ec,Margarine container (plastic),Burnable waste,"Residue can be hard to remove. If rinsing gets it clean, put it out as recyclable plastics."
+麻雀卓,まーじゃんたく,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_93a6ef5d9af1,Mahjong table,Bulky waste,
+麻雀パイ,まーじゃんぱい,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d0d90804562a,Mahjong Pie,Burnable waste,
+ミキサー,みきさー,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_39e09fff7beb,mixer,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ミシン,みしん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ed36c334dd79,Sewing machine,Bulky waste,
+水枕,みずまくら,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_26f48f55ae72,Water pillow,Burnable waste,
+味噌の容器,みそのようき,資源プラスチック,"水で軽くすすいで汚れを落としてからお出しください。
+汚れが落ちない場合は燃やすごみへ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3d7ebf2a9a96,Miso container,Recyclable plastics,"Rinse lightly with water to remove residue. If the residue cannot be removed, put it out as burnable waste."
+耳かき（金属製）,みみかき（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2a5ba35937b5,Earpick (metal),"Ceramics, glass, and metal waste",
+耳かき（プラスチック製）,みみかき（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_977d4a3f75cf,Earpick (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+耳かき（木製）,みみかき（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3e414d70bfea,Earpick (wooden),Burnable waste,
+未利用食品,みりようしょくひん,燃やすごみ,"可能ならフードドライブへ
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d028587.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1505d42d9591,Unused food,Burnable waste,Donate it through a food drive if possible. https://www.city.tokyo-nakano.lg.jp/dept/473000/d028587.html
+ミルク缶,みるくかん,びん・缶・ペットボトル,軽くすすいでから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_545092f1648d,Milk can,"Bottles, cans, and PET bottles",Rinse lightly before setting it out.
+麦わら帽子,むぎわらぼうし,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a9d3afa58740,Straw hat,Burnable waste,
+虫かご,むしかご,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b4cd0058ba2c,Insect cage,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+虫眼鏡,むしめがね,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ee1cc3037010,Magnifying glass,"Ceramics, glass, and metal waste",
+名刺,めいし,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_bfd6be056a76,Business card,Paper and cardboard (community collection),
+めがね（金属製フレーム）,めがね（きんぞくふれーむ）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8c86be4f19ce,Glasses (metal frame),"Ceramics, glass, and metal waste",
+めがね（プラスチック製フレーム）,めがね（ぷらすちっくせいふれーむ）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b18cf8be0538,Glasses (plastic frame),Burnable waste,
+目薬の容器,めぐすりのようき,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_78faf436e740,Eye drop container,Recyclable plastics,
+メジャー（金属製）,めじゃー（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_971aa7eadcf0,Measure (metal),"Ceramics, glass, and metal waste",
+メジャー（プラスチック製）,めじゃー（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3de10df788bd,Measure (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+メモ用紙,めもようし,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8393d3999008,Memo paper,Paper and cardboard (community collection),
+毛布,もうふ,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は粗大ごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_76e3bdc5c246,Blanket,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as bulky waste. The Recycling Exhibition Room also accepts these items."
+木炭,もくたん,燃やすごみ,水で湿らせてから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_58b39887d053,Charcoal,Burnable waste,Dampen it with water before setting it out.
+餅つき機,もちつきき,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8cb6f088d96e,Mochi pounding machine,Bulky waste,
+モップ,もっぷ,粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6f1d5d2eb0d8,Mop,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+物置,ものおき,粗大ごみ,解体してあるものに限ります。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_6507ee28dfdb,Storeroom,Bulky waste,Only dismantled items are accepted.
+ものさし（プラスチック製）,ものさし（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_244b0b0c8ca9,Measure (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+ものさし（木製）,ものさし（もくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e85f35af4a75,Measure (wooden),Burnable waste,
+物干し竿,ものほしざお,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d26b87c7cd26,Clothesline pole,Bulky waste,
+物干し台,ものほしだい,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_99707537453c,Clothesline stand,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+モバイルバッテリー,もばいるばってりー,陶器・ガラス・金属ごみ,"陶器・ガラス・金属ごみの日に出す際の注意
+・できるだけ電力を使い切り、端子部分やケーブルの差し込み口にテープを貼って絶縁する。
+・他のごみとは別の袋に入れ、中身が何か分かるように「充電式電池」などと表記する。
+小型充電式電池は以下でも回収しています
+・中野区役所１階、リサイクル展示室の回収ボックスでは、リサイクルマークがないものでも回収可。
+・リサイクルマークがあるものは、家電量販店などJBRC協力店のリサイクルボックスへ。
+https://www.jbrc.com/
+※ただし、膨張または変形しているものはごみ集積所や回収ボックスには出せません。清掃事務所にお持ちください。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_aaab08a175a1,Power bank (portable charger),"Ceramics, glass, and metal waste","For ceramics, glass, and metal collection day: Use up as much of the charge as possible and insulate the terminals and cable ports with tape. Bag it separately and label it “rechargeable battery” (充電式電池) or otherwise identify the contents. The collection boxes on the first floor of Nakano Ward Office and at the Recycling Exhibition Room also accept small rechargeable batteries, including those without a recycling mark. Batteries with a recycling mark can go in collection boxes at participating JBRC retailers. See https://www.jbrc.com/. Take swollen or deformed batteries to the sanitation office and keep them out of collection points and boxes."
+やかん,やかん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_b640b4b18beb,Kettle,"Ceramics, glass, and metal waste",
+焼き物（陶磁器）,やきもの（とうじき）,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9d8cc87567f8,Pottery (ceramics),"Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+野球のバット,やきゅうのばっと,粗大ごみ,5本1セットで回収します。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ad9e6298e429,Baseball bat,Bulky waste,Collected in sets of five.
+薬品,やくひん,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2550bf055be8,Chemicals,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+野菜くず,やさいくず,燃やすごみ,水分をよく切ってください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_23eebf938d89,Vegetable scraps,Burnable waste,Drain it thoroughly before setting it out.
+"柳ごうり
+※衣装箱","やなぎごうり
+※いしょうばこ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_830f69e0d2fe,Yanagi Gori *Costume box,Bulky waste,
+浴衣,ゆかた,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e08418a6b3f8,Yukata,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+湯たんぽ（金属製）,ゆたんぽ（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f66d0aedef6f,Hot water bottle (metal),"Ceramics, glass, and metal waste",
+湯たんぽ（プラスチック製）,ゆたんぽ（ぷらすちっくせい）,資源プラスチック,プラスチック以外の素材が含まれる物は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_32d66f436607,Hot water bottle (plastic),Recyclable plastics,Put items containing materials other than plastic out as burnable waste.
+湯のみ茶碗,ゆのみちゃわん,陶器・ガラス・金属ごみ,割れたものは、危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_7ac0baee4193,Tea bowl,"Ceramics, glass, and metal waste","Wrap broken items safely in paper or similar material, bag them separately from other waste, and label the bag with its contents."
+ゆりかご,ゆりかご,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f0113e597c63,Cradle,Bulky waste,
+湯沸し器,ゆわかしき,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1bd54b9a28be,Water heater,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+洋服,ようふく,古着・古布（集団回収）,"多くの地域で集団回収をしています。集団回収に出せない場合や汚れている場合は燃やすごみへ。
+※「リサイクル展示室」でも回収しています。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a98c65934226,Clothes,Used clothing and textiles (community collection),"Many neighborhoods collect these through community collection. If you cannot use community collection or the item is soiled, put it out as burnable waste. The Recycling Exhibition Room also accepts these items."
+洋服ダンス,ようふくだんす,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_285f2f1ec04b,Wardrobe,Bulky waste,
+浴槽,よくそう,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d5e4d725af7b,Bathtub,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+汚れた紙類,よごれたかみるい,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_52476987a247,Dirty paper,Burnable waste,
+汚れた缶,よごれたかん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_42288b6e557e,Dirty can,"Ceramics, glass, and metal waste",
+汚れたビン,よごれたびん,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f4d67323136d,Dirty bottle,"Ceramics, glass, and metal waste",
+ヨーグルトの容器（紙製）,よーぐるとのようき（かみせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5a1dea6e63a5,Yogurt container (paper),Burnable waste,
+ヨーグルトの容器（プラスチック製）,よーぐるとのようき（ぷらすちっくせい）,資源プラスチック,水で軽くすすいで汚れを落としてからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e87c4f835156,Yogurt container (plastic),Recyclable plastics,Rinse lightly with water to remove residue before setting it out.
+ライター,らいたー,陶器・ガラス・金属ごみ,できるだけ中身を使い切り、他のごみとは別の袋に入れ、中身が何か分かるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e52da7bcd9e7,Writer,"Ceramics, glass, and metal waste","Use up as much of the contents as possible, bag it separately from other waste, and label the bag with its contents."
+ラジオ,らじお,粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_56f4349ecf99,Radio,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+"ラジカセ（ＣＤ、ＭＤ等）
+※オーディオ機器","らじかせ（しーでぃー、えむでぃーとう）
+※おーでぃおきき",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_54fc42c83411,"Radio cassette player (CD, MD, etc.) *Audio equipment",Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+ラジコン,らじこん,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5ba5ae4f1753,Radio control,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+ラップ,らっぷ,資源プラスチック,"汚れを落としてからお出しください。
+芯は古紙（集団回収）へ。",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_802ea0c9ae2f,Wrap,Recyclable plastics,Clean it before setting it out. Put the core out for community paper collection.
+ラップの芯,らっぷのしん,古紙（集団回収）,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a3cfe37f5051,Wrap core,Paper and cardboard (community collection),
+ラップの箱,らっぷのはこ,古紙（集団回収）,刃の部分は取り外して陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fa34b5bbeb4b,Wrap box,Paper and cardboard (community collection),"Remove the blade and put it out with ceramics, glass, and metal waste."
+ラバーカップ,らばーかっぷ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_9b0f7cf50e67,Rubber cup,Burnable waste,
+LANケーブル,らんけーぶる,使用済小型家電（拠点回収）,区立施設に設置してある「小型家電回収ボックス」へ入れてください。回収ボックスを利用できない場合は、陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4f34f66aef67,LAN cable,Small electronics (drop-off),"Use the small-electronics collection boxes at ward facilities. If you cannot use a collection box, put the item out with ceramics, glass, and metal waste."
+ランドセル,らんどせる,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_c7eee1dc054f,School bag,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+"ランニングマシーン
+※健康器具","らんにんぐましーん
+※けんこうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d0d444ffbc3f,Running machine *Health equipment,Bulky waste,
+ランプ,らんぷ,陶器・ガラス・金属ごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fcd81183c9a3,lamp,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+リコーダー,りこーだー,資源プラスチック,木製の物は燃やすごみにお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_8efb357d5690,Recorder,Recyclable plastics,Put wooden versions out as burnable waste.
+リモコン（ＴＶ等）,りもこん（てれびとう）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_fe05b254fdda,"Remote control (TV, etc.)","Ceramics, glass, and metal waste",
+領収書,りょうしゅうしょ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ab6bf86253ec,Receipt,Burnable waste,
+料理くず,りょうりくず,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_08501b28e282,Cooking scraps,Burnable waste,
+"旅行かばん（革製）
+※バック","りょこうかばん（かわせい）
+※ばっく",粗大ごみ,一辺が30㎝以下の場合は燃やすごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_06b6198988f4,Travel bag (leather) *Back,Bulky waste,"If no side exceeds 30 cm, put it out as burnable waste."
+旅行かばん（プラスチック製）,"りょこうかばん（かわせい）
+※ばっく",粗大ごみ,一辺が30㎝以下の場合は資源プラスチックです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f7a4da1f4ef0,Travel bag (plastic),Bulky waste,"If no side exceeds 30 cm, put it out as recyclable plastics."
+"旅行かばん（金属製）
+※バック","りょこうかばん（きんぞくせい）
+※ばっく",粗大ごみ,一辺が30㎝以下の場合は陶器・ガラス・金属ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1d25c148df12,Travel bag (metal) *Back,Bulky waste,"If no side exceeds 30 cm, put it out with ceramics, glass, and metal waste."
+リンスの容器,りんすのようき,資源プラスチック,水で軽くすすいでからお出しください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_d7558fe4b193,Rinse container,Recyclable plastics,Rinse lightly with water before setting it out.
+リール（つり用）,りーる（つりよう）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_30d20650f170,Reel (for fishing),"Ceramics, glass, and metal waste",
+ルアー（金属製）,るあー（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_92dff91f09e8,Lure (metal),"Ceramics, glass, and metal waste",
+ルアー（プラスチック製）,るあー（ぷらすちっくせい）,資源プラスチック,針など金属部分は外して陶器・ガラス・金属ごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_974548829910,Lure (plastic),Recyclable plastics,"Remove metal parts, such as needles, and put them out with ceramics, glass, and metal waste."
+ルーター,るーたー,陶器・ガラス・金属ごみ,一辺が30cmを超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_977888f13f95,Router,"Ceramics, glass, and metal waste","If any side exceeds 30 cm, it is bulky waste."
+"ルームランナー
+※健康器具","るーむらんなー
+※けんこうきぐ",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_ac37b456d9ea,Room runner *Health equipment,Bulky waste,
+冷却まくら,れいきゃくまくら,燃やすごみ,一辺が30㎝を超える場合は粗大ごみです。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4aa751c6dd42,Cooling pillow,Burnable waste,"If any side exceeds 30 cm, it is bulky waste."
+冷蔵庫,れいぞうこ,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_f24011c239f1,Refrigerator,Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+冷凍庫,れいとうこ,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0ea176c4f622,Freezer,Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+レコード盤,れこーどばん,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_3ccc2c9fc426,Vinyl record,Recyclable plastics,
+レコードプレーヤー,れこーどぷれーやー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_70bf69c637db,Record player,Bulky waste,
+レシート（感熱紙）,れしーと（かんねつし）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_32ead05088b9,Receipt (thermal paper),Burnable waste,
+レジ袋,れじぶくろ,資源プラスチック,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4df7d5a46c99,Plastic bag,Recyclable plastics,
+レジャーシート,れじゃーしーと,資源プラスチック,30cm以下に切って出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4965442bd638,Leisure sheet,Recyclable plastics,Cut it into lengths of 30 cm or less before setting it out.
+レトルト食品のパック,れとるとしょくひんのぱっく,資源プラスチック,汚れている場合、汚れが落ちない場合は燃やすごみへ。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_67422fff316c,Retort food pack,Recyclable plastics,"If it is soiled and the dirt cannot be removed, put it out as burnable waste."
+レンガ,れんが,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_dee9cb1bbbaf,Brick,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+レンジ台,れんじだい,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_eac61b0798db,Microwave stand,Bulky waste,
+レンズ,れんず,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_5791cde0caa4,Lens,"Ceramics, glass, and metal waste",
+練炭,れんたん,燃やすごみ,水で湿らせてから出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_48a396ec1861,Briquette,Burnable waste,Dampen it with water before setting it out.
+"レーザーディスクプレーヤー
+※オーディオ機器","れーざーでぃすくぷれーやー
+※おーでぃおきき",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_4093e887ae5f,Laser disc player *Audio equipment,Bulky waste,
+老眼鏡（金属製）,ろうがんきょう（きんぞくせい）,陶器・ガラス・金属ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a04dd551be53,Reading glasses (metal),"Ceramics, glass, and metal waste",
+老眼鏡（プラスチック製）,ろうがんきょう（ぷらすちっくせい）,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_40137455f412,Reading glasses (plastic),Burnable waste,
+ロッカー,ろっかー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_816467714aa7,Locker,Bulky waste,
+ロッキングチェアー,ろっきんぐちぇあー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a54ba345d0e6,Rocking chair,Bulky waste,
+ロースター,ろーすたー,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_efc79950f47c,Roaster,Bulky waste,
+ローソク,ろーそく,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_75ff59a12dbc,Candle,Burnable waste,
+ロープ,ろーぷ,燃やすごみ,30cm以下に切って出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_70c2c1e2497c,Rope,Burnable waste,Cut it into lengths of 30 cm or less before setting it out.
+ローラースケート,ろーらーすけーと,燃やすごみ,金属部分が外せる場合、その部分は外して陶器・ガラス・金属ごみへ出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_a2b6632282b4,Roller skates,Burnable waste,"If the metal parts are removable, remove them and put them out with ceramics, glass, and metal waste."
+"ロールカーテン
+※ブラインド","ろーるかーてん
+※ぶらいんど",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_94ab97de8619,Roll curtain *Blind,Bulky waste,
+"ロールスクリーン
+※ブラインド","ろーるすくりーん
+※ぶらいんど",粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_e1a8bad809bf,Roll screen *Blind,Bulky waste,
+ワインセラー,わいんせらー,家電リサイクル法対象品目,"区では収集できません。家電リサイクル受付センターに回収を依頼してください。連絡先等詳しくは、区ホームページでご確認ください。
+https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html",中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_0e57121afe42,Wine refrigerator,Appliances covered by Japan’s recycling law,The ward does not collect this item. Request collection through the Home Appliance Recycling Reception Center. See the ward website for contact details and further information. https://www.city.tokyo-nakano.lg.jp/dept/473000/d006207.html
+輪ゴム,わごむ,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_1804ab01620b,Rubber band,Burnable waste,
+ワゴン,わごん,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_2f321bf47780,Wagon,Bulky waste,
+ワックス,わっくす,区では収集しないもの,販売店やメーカー、専門業者に相談してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_020f95ea5b8a,Wax,Items the ward does not collect,"Contact the retailer, manufacturer, or a specialist disposal company."
+割り箸,わりばし,燃やすごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_13bc292c917e,Disposable chopsticks,Burnable waste,
+割れた陶器・ガラス類,われたとうき・がらするい,陶器・ガラス・金属ごみ,危険のないよう紙などで包み、他のごみとは別の袋に入れ、中身が何かわかるように表記して出してください。,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_542a8ea3f402,Broken pottery/glass,"Ceramics, glass, and metal waste","Wrap it safely in paper or similar material, bag it separately from other waste, and label the bag with its contents."
+ワープロ,わーぷろ,粗大ごみ,,中野区中野4-11-19,139.662926236846,35.7088740640065,ごみ分別一覧,nk_397cfac0a9e5,Word processor,Bulky waste,
