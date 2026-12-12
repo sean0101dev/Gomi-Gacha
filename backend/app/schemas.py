@@ -6,7 +6,25 @@ class HealthResponse(BaseModel):
     status: str = "ok"
     mock_mode: bool
     llm_provider: str
+    data_source: str
+    region_id: str
     catalog_version: str
+    categories_count: int
+    items_count: int
+    reviewed_rules_count: int
+
+
+class RegionInfo(BaseModel):
+    region_id: str
+    country_code: str
+    municipality_code: str
+    name_local: str
+    name_en: str
+    time_zone: str
+
+
+class RegionsResponse(BaseModel):
+    regions: list[RegionInfo]
 
 
 # --- AI (LLM) 入力・出力スキーマ（phase-one-contract.json 準拠） ---

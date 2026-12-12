@@ -13,6 +13,11 @@ from app.services.llm_client import (
     MockLLMClient,
     OpenAICompatibleLLMClient,
 )
+from app.services.repository import (
+    CatalogRepository,
+    FileCatalogRepository,
+    PostgresCatalogRepository,
+)
 
 
 def _build_llm_client(app_settings: Settings) -> BaseLLMClient:
@@ -46,15 +51,29 @@ def _build_llm_client(app_settings: Settings) -> BaseLLMClient:
     raise ValueError(f"未対応の LLM_PROVIDER です: {app_settings.llm_provider}")
 
 
+def _build_repository(app_settings: Settings) -> CatalogRepository:
+    if app_settings.database_url.strip():
+        return PostgresCatalogRepository(
+            database_url=app_settings.database_url.strip(),
+            reference_dir=app_settings.reference_dir,
+        )
+    return FileCatalogRepository(reference_dir=app_settings.reference_dir)
+
+
 def create_app(
     app_settings: Settings | None = None,
     llm_client_override: BaseLLMClient | None = None,
+    repository_override: CatalogRepository | None = None,
 ) -> FastAPI:
     cfg = app_settings or settings
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
-        catalog_service = NakanoCatalogService(cfg.reference_dir)
+        repo = repository_override or _build_repository(cfg)
+        catalog_service = NakanoCatalogService(
+            repository=repo,
+            default_region_id=cfg.default_region_id,
+        )
         llm_client = llm_client_override or _build_llm_client(cfg)
         app.state.settings = cfg
         app.state.catalog = catalog_service
@@ -67,7 +86,7 @@ def create_app(
 
     app = FastAPI(
         title="Gomi Gacha Backend API (Phase 1)",
-        description="写真からゴミを認識し、中野区公式カタログ（942品目）とレビュー済みルールに沿って捨て方を返すAPI",
+        description="写真からゴミを認識し、中野区公式カタログ（942品目・PostgreSQL gomi_gacha スキーマ対応）とレビュー済みルールに沿って捨て方を返すAPI",
         version="1.0.0",
         lifespan=lifespan,
     )

@@ -1,8 +1,6 @@
-import json
 import re
 import unicodedata
 from difflib import SequenceMatcher
-from pathlib import Path
 
 from app.schemas import (
     AICategoryDefinition,
@@ -11,7 +9,9 @@ from app.schemas import (
     CatalogItemSummary,
     DisposalOutcome,
     DisposalRule,
+    RegionInfo,
 )
+from app.services.repository import CatalogReleaseSnapshot, CatalogRepository
 
 DEFAULT_NAKANO_GUIDE_URL = "https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/leaflet.html"
 
@@ -95,69 +95,53 @@ def _tokens(text: str | None) -> set[str]:
 
 class NakanoCatalogService:
     """
-    docs/reference/nakano/ の nakano-catalog.json および phase-one-contract.json を読み込み、
-    AI観測結果 -> カタログ照合 -> レビュー済みルール適用 -> フロント向けカード生成を行う。
+    CatalogRepository（PostgreSQL gomi_gacha スキーマ または File フォールバック）から
+    アクティブリリースを読み込み、AI観測結果 -> カタログ照合 -> ルール適用を行う。
     """
 
-    def __init__(self, reference_dir: Path) -> None:
-        self._reference_dir = reference_dir
-        self.catalog_version: str = ""
-        self.municipality: str = "Nakano City, Tokyo"
-        self.ai_instruction: str = ""
-        self.categories: list[AICategoryDefinition] = []
-        self._category_by_id: dict[str, AICategoryDefinition] = {}
-        self.items: list[CatalogItemSummary] = []
-        self._item_by_id: dict[str, CatalogItemSummary] = {}
-        self._reviewed_rules_by_item: dict[str, list[DisposalRule]] = {}
-        self._load()
+    def __init__(self, repository: CatalogRepository, default_region_id: str = "JP-131148") -> None:
+        self._repository = repository
+        self.default_region_id = default_region_id
+        self._snapshots: dict[str, CatalogReleaseSnapshot] = {}
+        self._category_by_id: dict[str, dict[str, AICategoryDefinition]] = {}
+        self._item_by_id: dict[str, dict[str, CatalogItemSummary]] = {}
+        self._reviewed_rules_by_item: dict[str, dict[str, list[DisposalRule]]] = {}
+        # 起動時にデフォルト地域（JP-131148）をロード＆キャッシュ
+        self.get_snapshot(default_region_id)
 
-    def _load(self) -> None:
-        catalog_path = self._reference_dir / "nakano-catalog.json"
-        contract_path = self._reference_dir / "phase-one-contract.json"
+    def list_regions(self) -> list[RegionInfo]:
+        return self._repository.list_regions()
 
-        catalog_raw = json.loads(catalog_path.read_text(encoding="utf-8"))
-        contract_raw = json.loads(contract_path.read_text(encoding="utf-8"))
+    def get_snapshot(self, region_id: str | None = None) -> CatalogReleaseSnapshot:
+        rid = region_id or self.default_region_id
+        if rid not in self._snapshots:
+            snap = self._repository.load_active_release(rid)
+            self._snapshots[rid] = snap
+            self._category_by_id[rid] = {c.id: c for c in snap.categories}
+            self._item_by_id[rid] = {it.id: it for it in snap.items}
+            rules_map: dict[str, list[DisposalRule]] = {}
+            for r in snap.reviewed_rules:
+                rules_map.setdefault(r.catalog_item_id, []).append(r)
+            self._reviewed_rules_by_item[rid] = rules_map
+        return self._snapshots[rid]
 
-        self.catalog_version = catalog_raw["catalogVersion"]
-        self.ai_instruction = contract_raw["example_ai_request"]["instruction"]
+    @property
+    def default_snapshot(self) -> CatalogReleaseSnapshot:
+        return self.get_snapshot(self.default_region_id)
 
-        self.categories = [
-            AICategoryDefinition(
-                id=c["id"],
-                label_ja=c["labelJa"],
-                label_en=c["labelEn"],
-                description=c["description"],
-            )
-            for c in catalog_raw["categories"]
-        ]
-        self._category_by_id = {c.id: c for c in self.categories}
-
-        self.items = [
-            CatalogItemSummary(
-                id=it["id"],
-                name_ja=it["name"]["ja"],
-                name_en=it["name"]["en"],
-                reading_ja=it.get("readingJa", ""),
-                default_category_id=it["defaultCategoryId"],
-                instructions_ja=it["instructions"].get("ja", ""),
-                instructions_en=it["instructions"].get("en", ""),
-            )
-            for it in catalog_raw["items"]
-        ]
-        self._item_by_id = {it.id: it for it in self.items}
-
-        self._reviewed_rules_by_item.clear()
-        for rule_dict in contract_raw.get("reviewed_rule_seed", []):
-            rule = DisposalRule(**rule_dict)
-            self._reviewed_rules_by_item.setdefault(rule.catalog_item_id, []).append(rule)
-
-    def search_items(self, query: str, limit: int = 30) -> list[CatalogItemSummary]:
+    def search_items(
+        self,
+        query: str,
+        region_id: str | None = None,
+        limit: int = 30,
+    ) -> list[CatalogItemSummary]:
+        snap = self.get_snapshot(region_id)
         q = _normalize(query)
         if not q:
-            return self.items[:limit]
+            return snap.items[:limit]
 
         results: list[CatalogItemSummary] = []
-        for item in self.items:
+        for item in snap.items:
             if (
                 q in _normalize(item.name_ja)
                 or q in _normalize(item.name_en)
@@ -168,7 +152,15 @@ class NakanoCatalogService:
                     break
         return results
 
-    def match_catalog_item(self, obs: AIObservationItem) -> CatalogItemSummary | None:
+    def match_catalog_item(
+        self,
+        obs: AIObservationItem,
+        region_id: str | None = None,
+    ) -> CatalogItemSummary | None:
+        rid = region_id or self.default_region_id
+        snap = self.get_snapshot(rid)
+        item_by_id = self._item_by_id[rid]
+
         ja_norm = _normalize(obs.label_ja)
         en_norm = _normalize(obs.label_en)
         if not ja_norm and not en_norm:
@@ -178,22 +170,21 @@ class NakanoCatalogService:
         for item_id, aliases in DEMO_ITEM_ALIASES.items():
             norm_aliases = {_normalize(a) for a in aliases}
             if (ja_norm and ja_norm in norm_aliases) or (en_norm and en_norm in norm_aliases):
-                if item_id in self._item_by_id:
-                    return self._item_by_id[item_id]
+                if item_id in item_by_id:
+                    return item_by_id[item_id]
 
-        # 2. 全942件スコアリング検索
+        # 2. 全品目スコアリング検索
         obs_en_tokens = _tokens(obs.label_en)
         best_item: CatalogItemSummary | None = None
         best_score = 0.0
 
-        for item in self.items:
+        for item in snap.items:
             item_ja = _normalize(item.name_ja)
             item_en = _normalize(item.name_en)
             item_reading = _normalize(item.reading_ja)
 
             score = 0.0
 
-            # 日本語一致
             if ja_norm:
                 if ja_norm == item_ja or ja_norm == item_reading:
                     score = max(score, 1.0)
@@ -202,7 +193,6 @@ class NakanoCatalogService:
                 else:
                     score = max(score, SequenceMatcher(None, ja_norm, item_ja).ratio() * 0.8)
 
-            # 英語一致
             if en_norm:
                 if en_norm == item_en:
                     score = max(score, 1.0)
@@ -211,11 +201,12 @@ class NakanoCatalogService:
                 else:
                     item_en_tokens = _tokens(item.name_en)
                     if obs_en_tokens and item_en_tokens:
-                        overlap = len(obs_en_tokens & item_en_tokens) / max(len(obs_en_tokens), len(item_en_tokens))
+                        overlap = len(obs_en_tokens & item_en_tokens) / max(
+                            len(obs_en_tokens), len(item_en_tokens)
+                        )
                         score = max(score, overlap * 0.85)
                     score = max(score, SequenceMatcher(None, en_norm, item_en).ratio() * 0.78)
 
-            # category_hint が一致していればブースト
             if obs.category_hint and item.default_category_id == obs.category_hint:
                 score += 0.12
 
@@ -223,12 +214,21 @@ class NakanoCatalogService:
                 best_score = score
                 best_item = item
 
-        # 閾値未満なら未マッチ扱い
         if best_score < 0.58:
             return None
         return best_item
 
-    def build_ui_item(self, index: int, obs: AIObservationItem) -> AnalyzedWasteItem:
+    def build_ui_item(
+        self,
+        index: int,
+        obs: AIObservationItem,
+        region_id: str | None = None,
+    ) -> AnalyzedWasteItem:
+        rid = region_id or self.default_region_id
+        self.get_snapshot(rid)
+        category_by_id = self._category_by_id[rid]
+        reviewed_rules_by_item = self._reviewed_rules_by_item[rid]
+
         item_dom_id = f"item-{index}"
 
         # 識別不能なアイテムは retake_photo を返す
@@ -248,7 +248,7 @@ class NakanoCatalogService:
                 special_rules=[],
             )
 
-        matched = self.match_catalog_item(obs)
+        matched = self.match_catalog_item(obs, region_id=rid)
         display_name = obs.label_en or obs.label_ja or (matched.name_en if matched else None)
         confidence = (
             round(float(obs.identification_confidence), 4)
@@ -256,9 +256,9 @@ class NakanoCatalogService:
             else None
         )
 
-        # Case A: レビュー済みルール（reviewed_rule_seed）がある品目（デモ3品目）
-        if matched and matched.id in self._reviewed_rules_by_item:
-            seeded = self._reviewed_rules_by_item[matched.id]
+        # Case A: レビュー済みルール（disposal_rule / reviewed_rule_seed）がある品目
+        if matched and matched.id in reviewed_rules_by_item:
+            seeded = reviewed_rules_by_item[matched.id]
             standard_rules = [r for r in seeded if r.kind == "standard"]
             special_rules = [r for r in seeded if r.kind == "special"]
 
@@ -267,22 +267,21 @@ class NakanoCatalogService:
                 if sr.condition and sr.category_id:
                     cat_label = OUTCOME_CATEGORY_DISPLAY.get(
                         sr.category_id,
-                        self._category_by_id[sr.category_id].label_en
-                        if sr.category_id in self._category_by_id
+                        category_by_id[sr.category_id].label_en
+                        if sr.category_id in category_by_id
                         else sr.category_id,
                     )
                     outcomes.append(
                         DisposalOutcome(condition=sr.condition, sorting_category=cat_label)
                     )
 
-            # preparation: 標準ルール + 条件なしの特別ルール（例: PETキャップ・ラベル）
             preparation = [r.instruction_en for r in standard_rules] + [
                 r.instruction_en for r in special_rules if r.condition is None
             ]
 
             sorting_category = DEMO_SORTING_CATEGORY_OVERRIDE.get(
                 matched.id,
-                self._category_by_id[matched.default_category_id].label_en,
+                category_by_id[matched.default_category_id].label_en,
             )
             source_url = seeded[0].source_url if seeded else DEFAULT_NAKANO_GUIDE_URL
 
@@ -303,7 +302,7 @@ class NakanoCatalogService:
 
         # Case B: カタログ942件にマッチした通常品目
         if matched:
-            cat = self._category_by_id.get(matched.default_category_id)
+            cat = category_by_id.get(matched.default_category_id)
             sorting_category = cat.label_en if cat else matched.default_category_id
             inst = matched.instructions_en or matched.instructions_ja
             preparation = [inst] if inst else []
@@ -338,7 +337,7 @@ class NakanoCatalogService:
             )
 
         # Case C: カタログ未一致だが AI がラベル＋カテゴリヒントを返した場合（フォールバック）
-        cat = self._category_by_id.get(obs.category_hint) if obs.category_hint else None
+        cat = category_by_id.get(obs.category_hint) if obs.category_hint else None
         return AnalyzedWasteItem(
             id=item_dom_id,
             catalog_item_id=None,

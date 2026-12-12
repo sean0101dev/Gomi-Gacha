@@ -15,6 +15,10 @@ class Settings(BaseSettings):
     mock_mode: bool = False
     llm_provider: str = "nebius"
 
+    # PostgreSQL 接続先（空の場合は docs/reference/nakano/ から直接読み込み）
+    database_url: str = ""
+    default_region_id: str = "JP-131148"
+
     # Nebius Token Factory（ハッカソン推奨・OpenAI互換）
     nebius_api_key: str = ""
     nebius_model: str = "zai-org/GLM-5.3-Flash"

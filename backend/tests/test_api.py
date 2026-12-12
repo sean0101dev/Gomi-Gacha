@@ -51,25 +51,35 @@ class GeneralItemLLMClient(BaseLLMClient):
 
 
 def test_health() -> None:
-    app = create_app(app_settings=Settings(mock_mode=True))
+    app = create_app(app_settings=Settings(mock_mode=True, database_url=""))
     with TestClient(app) as client:
         res = client.get("/health")
     assert res.status_code == 200
     body = res.json()
     assert body["status"] == "ok"
     assert body["mock_mode"] is True
+    assert body["data_source"] == "file"
+    assert body["region_id"] == "JP-131148"
     assert body["catalog_version"] == "nakano-2026-12-12.1"
+    assert body["categories_count"] == 15
+    assert body["items_count"] == 942
+    assert body["reviewed_rules_count"] == 6
 
 
-def test_catalog_endpoints() -> None:
-    app = create_app(app_settings=Settings(mock_mode=True))
+def test_regions_and_catalog_endpoints() -> None:
+    app = create_app(app_settings=Settings(mock_mode=True, database_url=""))
     with TestClient(app) as client:
+        regions = client.get("/api/v1/regions")
         cats = client.get("/api/v1/catalog/categories")
         items = client.get("/api/v1/catalog/items", params={"q": "ペットボトル"})
+        bad_region = client.get("/api/v1/catalog/categories", params={"region_id": "JP-999999"})
+    assert regions.status_code == 200
+    assert regions.json()["regions"][0]["region_id"] == "JP-131148"
     assert cats.status_code == 200
     assert len(cats.json()["categories"]) == 15
     assert items.status_code == 200
     assert any(it["id"] == "nk_51d2a0789107" for it in items.json()["items"])
+    assert bad_region.status_code == 400
 
 
 def test_analyze_matches_phase_one_contract_fixture() -> None:
@@ -83,7 +93,7 @@ def test_analyze_matches_phase_one_contract_fixture() -> None:
     )
     expected = json.loads(contract_path.read_text(encoding="utf-8"))["example_ui_response"]
 
-    app = create_app(app_settings=Settings(mock_mode=True))
+    app = create_app(app_settings=Settings(mock_mode=True, database_url=""))
     img_bytes = _make_sample_jpeg_bytes((1600, 1200))
     with TestClient(app) as client:
         res = client.post(
@@ -101,7 +111,7 @@ def test_analyze_matches_phase_one_contract_fixture() -> None:
 
 def test_analyze_general_catalog_item() -> None:
     app = create_app(
-        app_settings=Settings(mock_mode=True),
+        app_settings=Settings(mock_mode=True, database_url=""),
         llm_client_override=GeneralItemLLMClient(),
     )
     img_bytes = _make_sample_jpeg_bytes()
@@ -122,7 +132,7 @@ def test_analyze_general_catalog_item() -> None:
 
 def test_analyze_no_waste() -> None:
     app = create_app(
-        app_settings=Settings(mock_mode=True),
+        app_settings=Settings(mock_mode=True, database_url=""),
         llm_client_override=EmptyLLMClient(),
     )
     img_bytes = _make_sample_jpeg_bytes()
@@ -138,7 +148,7 @@ def test_analyze_no_waste() -> None:
 
 
 def test_analyze_invalid_image() -> None:
-    app = create_app(app_settings=Settings(mock_mode=True))
+    app = create_app(app_settings=Settings(mock_mode=True, database_url=""))
     with TestClient(app) as client:
         res = client.post(
             "/api/v1/analyze",
