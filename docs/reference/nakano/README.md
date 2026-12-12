@@ -14,6 +14,7 @@ The mobile web app uploads one photo to Python. Python sends the photo and all *
 | [Catalog JSON](nakano-catalog.json) | Versioned import data with 942 item objects and the complete category registry. |
 | [Phase 1 contract](phase-one-contract.json) | Full Nebius input content, AI response schema, sample response, reviewed demo-rule seed, and frontend response fixture. |
 | [Data flow image](data-flow.png) | Shareable diagram of import and scan processing. |
+| [Rio’s Phase 1 checklist](rio-phase-one-checklist.md) | Steps and acceptance checks for connecting PostgreSQL, Nebius, and the mobile results screen. |
 | [PostgreSQL schema](schema.sql) | Initial migration for multiple regions with one active catalog release per region. |
 | [Nakano seed](seed_nakano.py) | Loads `JP-131148`, its 15 categories, 942 items, and six reviewed rule rows for the three Phase 1 demo items. |
 
