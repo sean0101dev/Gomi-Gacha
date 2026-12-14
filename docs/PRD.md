@@ -1,187 +1,40 @@
-# Gomi Gacha Hackathon PRD
+# Gomi Gacha · 包装收藏卡
 
-Gomi Gacha helps residents of Nakano City, Tokyo, sort household waste from a phone photo. In Phase 1, a person can photograph one or more items and see what each item is, how to dispose of it under Nakano City rules, and any special instructions that apply.
+把舍不得扔的限定饮料瓶、糖纸和食品盒做成一张可以随时拿出来看的卡。首版在手机浏览器里完成一次拍摄、出卡与收藏。
 
-# Applied AI Hackathon Tokyo
+## 项目归属
 
-+81Builders is hosting a one-day build in Shinjuku on December 12, 2026. The event asks teams to make an AI tool that helps a real person do a real task. The published team size is two to four, so the four-person Gomi Gacha team fits. [Organizer’s event page](https://luma.com/zw9ciuhc)
+Gomi Gacha 是个人独立开发项目。由我一人负责产品决策、设计、开发、测试、部署和运营。技术选型优先考虑单人可维护性、持续费用和用户照片隐私。
 
-- **10:30 JST** · Building begins.
+## 首次体验
 
-- **16:00 JST** · Submissions close and judges visit team tables.
+1. 拍照或选图。相机按下快门后即用方形取景内的照片出卡，导入保留原比例。
+2. 浏览器优先自动分离一个前景包装并直接显示卡面，保留真实轮廓和印字。猜错时打开「调整轮廓」。点一下目标可预览新选区，也可用多边形描边或选择整图。无法自动分离时直接进入同一个纠正页。
+3. 横划卡面，卡片朝触点倾斜，底板和包装反向微移，彩色箔光随手指从包装后方扫过。轻点时保持静态。松开回到平面，竖划仍可滚动页面。
+4. 可为卡片命名并加入本地卡册。刷新后可以打开已收藏的卡，继续滑动、看箔光，或导出 960 × 1200 PNG。
 
-- **16:30 JST** · The top five teams give live demos.
+照片与卡片在设备上处理。卡册按浏览器及网址来源隔离。清理站点数据后需要重新收藏。
 
-Every team must use at least one sponsored tool and explain its use in the submission. The public listing gives the judging format and leaves the scoring weights and demo length open. Confirm the submission fields and rules for using prior work in the event briefing or participant materials. [Organizer’s event page](https://luma.com/zw9ciuhc)
+## 首版范围
 
-**Demo scope.** The hackathon demo must handle a clear PET drink bottle, a drink can, and an eligible plastic food tray in one photo. Show separate results for the three items, including the cap and label instructions for the bottle and both disposal outcomes for the tray.
+一款原创卡面、一个本地卡册、PNG 导出，支持英语和日语。方案保留真实包装和原字样。拆包、朋友互赠、攒卡、随机卡池、账号、云端卡册和付费留待后续。
 
-# Demo checks
+## 验收口径
 
-- On the demo phone, take one photo containing a clear PET drink bottle, a drink can, and an eligible plastic food tray. The results show three named items that match the photo.
+- 固定 12 张逐张标记目标的真实照片，覆盖杂物、阴影、反光和相近底色。从按快门或确认选图开始，至少 11 张在 3 秒内自动正确分离并呈现可互动卡面，其中包含一次冷启动。需要纠正、超过 3 秒或丢失主要轮廓和可辨认印字均不计入。
+- 手机视口录下首次横划、松手及页面竖向滚动，检查倾斜、层间位移与箔光。刷新后打开两张收藏，再次划动，并验证实际 PNG 下载。
+- 生产构建、单元测试与核心浏览器测试通过。真机权限、系统相册和不同手机的性能留到次日试用。
 
-- The PET bottle result explains how to dispose of the bottle and where to put its cap and label. The can result gives its own sorting and preparation instructions.
+## 后续验证方向
 
-- The tray result shows both outcomes together. Use recyclable plastics if it rinses clean. Use combustible waste if the dirt cannot be removed.
+### 按收藏物推荐卡面
 
-- Take a second photo with one item removed. The results reflect the changed photo.
+首次出卡时自动推荐一款模板，用户可以直接收藏，也可以切换模板、调整位置和缩放。切换时复用已确认的抠图，保留原图比例、印字和用户修正。卡册重开与 PNG 导出应呈现用户选定的版式。
 
-- When an item is marked unidentified, the results show **Retake photo** beside that item and still show the results for the items that were identified.
+- 票根与明信片采用票册式版面，优先保留四角、日期和场馆文字，允许旋转和透视矫正。
+- 饮料瓶与罐采用纵向展台版面，给瓶盖和瓶底留出空间，避开标签放置箔光。
+- 糖纸与零食袋采用贴纸式版面，按横竖比例调整展示区域，保留封口和不规则折边。
 
-# In scope
+### 付费意愿假设
 
-- **Capture a photo.** Use the phone camera from a web app designed for mobile screens. A photo may contain multiple items.
-
-- **Identify the items.** Send the photo to the Python backend, which uses Nebius Token Factory to identify items and returns separate results for the photo.
-
-- **Show Nakano City disposal guidance for each item.** Display its identification, household sorting category, and any applicable preparation steps or exceptions.
-
-- **Display both outcomes when a sorting rule depends on an unknown detail.** Show both conditions and their matching Nakano disposal instructions on the same item result. The user can read the guidance without answering a follow-up.
-
-- **Offer a retake for an unidentified item.** Show **Couldn’t identify** and **Retake photo** alongside the results for identified items. A retake makes a new scan from the newly captured photo.
-
-- **Plan the hackathon demo.** Use the event rules and judging criteria to set the demo goals and divide the work among four teammates.
-
-# Proposed results flow
-
-In the demo, a Nakano resident takes one photo of three items after a meal. The web app sends one photo to Python. Nebius returns one observation per item it sees. Python matches those observations to reviewed Nakano rules and gives the web app the result for each item.
-
-| Item | What the user sees |
-| --- | --- |
-| Clear PET drink bottle | Use PET bottle collection. Empty and rinse the bottle. Remove its cap and label and put them with recyclable plastics. |
-| Drink can | Use can collection. Empty and rinse the can. |
-| Plastic food tray | If it rinses clean, put it with recyclable plastics. If the dirt won’t come off, put it in combustible waste. |
-
-[Official Nakano bottle and can rules](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/bin-kan.html) · [Official Nakano plastics rules](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/plastic.html)
-
-Use the sample below as the first handoff among data research, backend, UI/UX, and web app development.
-
-## Sample backend response
-
-This proposed JSON response shows what Python returns to the web app for a photo with the three demo items and a fourth item that couldn’t be identified.
-
-```json
-{
-  "municipality": "Nakano City, Tokyo",
-  "items": [
-    {
-      "id": "item-1",
-      "status": "identified",
-      "name": "Clear PET drink bottle",
-      "sorting_category": "PET bottle collection",
-      "preparation": [
-        "Empty and rinse the bottle.",
-        "Remove the cap and label and put them with recyclable plastics."
-      ],
-      "outcomes": [],
-      "source_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/bin-kan.html",
-      "next_action": null
-    },
-    {
-      "id": "item-2",
-      "status": "identified",
-      "name": "Drink can",
-      "sorting_category": "Can collection",
-      "preparation": [
-        "Empty and rinse the can."
-      ],
-      "outcomes": [],
-      "source_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/bin-kan.html",
-      "next_action": null
-    },
-    {
-      "id": "item-3",
-      "status": "conditional",
-      "name": "Plastic food tray",
-      "sorting_category": null,
-      "preparation": [
-        "Empty the tray and rinse it to see if the dirt comes off."
-      ],
-      "outcomes": [
-        {
-          "condition": "If it rinses clean",
-          "sorting_category": "Recyclable plastics"
-        },
-        {
-          "condition": "If the dirt won’t come off",
-          "sorting_category": "Combustible waste"
-        }
-      ],
-      "source_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/plastic.html",
-      "next_action": null
-    },
-    {
-      "id": "item-4",
-      "status": "unidentified",
-      "name": null,
-      "sorting_category": null,
-      "preparation": [],
-      "outcomes": [],
-      "source_url": null,
-      "next_action": "retake_photo"
-    }
-  ]
-}
-```
-
-For `identified`, show the item’s sorting category and preparation. For `conditional`, show both outcomes together on the same card. For `unidentified`, show **Couldn’t identify** and use `retake_photo` to offer **Retake photo**. The other item cards stay visible.
-
-# Team of four
-
-The team chose one owner for each area. The responsibilities below are a proposed starting point.
-
-- **Sean (Data/Lead).** Use Nakano City’s official household guidance to structure the supported items, sorting categories, preparation steps, exceptions, and sources. Provide expected results for the demo items.
-
-- **Rio (BE).** Build the Python photo endpoint, connect item identification to the local rules, and return a result per item.
-
-- **Lauren (UI/UX).** Design the mobile camera and results flow. Define how the app shows each item, its sorting instructions, and cases that need more information.
-
-- **Chambers (Web App).** Build the mobile screens, connect camera capture and the backend, and verify the flow on the demo phone.
-
-Start by agreeing on one example response with multiple item results. That gives data research a format to fill in, backend a response to return, and UI/UX and web app a shared example to design and build against.
-
-# Hackathon build schedule
-
-The targets below assume the team is lining up the build around noon JST. If a checkpoint is already complete, start at the next one. Aim to submit by **15:45 JST**. The organizer’s deadline is **16:00 JST**, followed by table judging. [Organizer’s schedule](https://luma.com/zw9ciuhc)
-
-| Time, JST | Owners and work | Checkpoint |
-| --- | --- | --- |
-| Now–12:30 | All four agree on the sample photo, expected item results, and demo phone. Backend checks that the team’s Nebius access can process a photo. Web app checks the phone camera and how the phone will reach the app. | Everyone can work from the same example. The team knows whether the sponsor endpoint and phone camera are usable. |
-| 12:30–12:50 | Lunch. Note any blockers and use only the remaining setup time needed. | Each owner knows their next deliverable. |
-| 12:50–13:40 | Data research verifies and structures the three Nakano rules. Backend connects Nebius recognition to the rules and returns results per item. UI/UX defines capture, results, both tray outcomes, and retake. Web app builds the screens against the shared example. | Rules and results agree on an item format. The front end can render the sample while backend checks live recognition. |
-| 13:40–14:20 | Backend and web app connect the real phone upload to Python and Nebius. Data checks the returned categories. UI/UX checks the cards on the phone. | A new photo of all three items produces separate results with the cap and label guidance and both tray outcomes. |
-| 14:20–15:05 | Web app and backend run the demo checks on the phone, including the changed photo and retake state. Data verifies the displayed rules. UI/UX drafts the walkthrough. | The phone demo runs, known issues are recorded, and the walkthrough is ready to rehearse. |
-| 15:05–15:45 | Rehearse one live scan. Prepare the submission using the organizer’s actual fields. Describe Nebius’s role in identifying the items and include any required links. Pick one teammate to submit and verify receipt. | Submission confirmed by 15:45. |
-| 15:45–16:00 | Keep the working demo ready for table judging and use this buffer for submission issues. | A teammate can run the phone demo when the judges arrive. |
-
-**If a dependency slips.** If the first Nebius model is unavailable, try the documented fallback before expanding the UI. If camera capture fails on the judging device, use a saved photo of the same three items through the photo picker and keep inference live. If live inference is unstable, save a successful run for rehearsal or backup and identify it as recorded if it is shown. Keep the three-item rules and readable results as the priority.
-
-**Demo order.** Show the one-photo problem, run the scan, point out the bottle’s cap and label instructions, and show both outcomes on the tray card. Explain where Nebius is used. Reuse the same sequence if the team advances to the 16:30 live demos.
-
-# Nebius photo identification
-
-**Sponsor decision.** Use Nebius Token Factory to identify items in the photo. The submission will describe this step. The Python backend can then match each item to reviewed local guidance.
-
-**First model to try.** Nebius lists GLM-5.3-Flash as a public endpoint that accepts images and supports structured responses. Verify access through the event account during the build. If that model is unavailable, Kimi K3.1 Pro is a candidate with a documented phone-photo input example. [GLM-5.3-Flash model card](https://nebius.com/models/zai-org/GLM-5.3-Flash) · [Nebius Kimi vision example](https://dev.nebius.com/cookbook/kimi-k3-1-pro-token-factory)
-
-**Proposed first test.** Take two photos of a small set of items, adding one object to the second photo. Check that the model returns a separate observation for each visible item and that its results reflect the added object. Record unclear details as unknown so that a guess does not decide the sorting rule.
-
-# Open questions
-
-- Which image model can the team access through Nebius, and does it return separate items from a real mixed photo?
-
-- What submission fields, judging criteria, demo length, and prior-work rules will the organizers confirm at the briefing?
-
-- For an identified item without a reviewed rule, the proposed fallback is to display the item and link to Nakano’s household guide. Confirm this wording with the UI/UX owner.
-
-- Which phone browsers must work on demo day, and what is the expected path if the camera cannot open?
-
-# Starting point
-
-The existing Gomi Gacha mockup illustrates how to show one photo with separate item results. Nakano City already offers an app with an item dictionary and collection reminders, plus an AI chatbot documented for text questions. The proposed demo shows the value of identifying and sorting several items from one photo. [Nakano sorting app](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/bunbetsu-app.html) · [Nakano chatbot](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/chatbot.html)
-
-# Research for Phase 1
-
-**Rule sources.** Nakano City publishes Japanese and English household guides, and the Tokyo open data catalog lists a Nakano sorting CSV under CC BY. Start with a small set of CSV entries, credit the data source, and check each demo item and exception against the current city guidance. [Nakano household sorting guides](https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/dashikata/leaflet.html) · [Nakano sorting dataset](https://spec.api.metro.tokyo.lg.jp/spec/t131148d0000000139-318e70c466477a12f8e58d715c3eca27-0?lang=ja)
-
-**Phone camera.** A web page can request the phone’s camera through a file input. Browser behavior varies. A proposed fallback is a separate photo picker. Verify both paths on the actual demo phone before committing to broader support. [MDN camera capture reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/capture)
+先用同一张收藏物对比基础版和可预览的主题模板包。保留基础制卡、修边、收藏和 PNG 导出，测试用户是否愿意为系列版式、专属箔光或可编辑纪念信息单次付费。分别记录预览、选用、看到价格后表达购买意愿和实际购买。定价与收费方式待验证。

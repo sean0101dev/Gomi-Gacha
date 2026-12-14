@@ -40,9 +40,8 @@ for (const [width, height, output] of [[1200, 800, 640], [800, 1200, 640], [2400
       expect(box.y + box.height / 2).toBeCloseTo(video.y + video.height / 2, 0);
     }
     await assertGuide();
-    if (width === 1200) await page.screenshot({ path: '/private/tmp/binsense-square-live.png', fullPage: true });
     await page.getByRole('button', { name: 'Take photo', exact: true }).click();
-    const photo = page.getByAltText('Captured items for this scan');
+    const photo = page.getByAltText('Captured photo');
     await expect(photo).toBeVisible();
     const inspectPhoto = () => photo.evaluate(async img => {
       await img.decode();

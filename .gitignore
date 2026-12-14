@@ -3,7 +3,14 @@ dist/
 .certs/
 .env
 .env.*
-!.env.example
 .DS_Store
 test-results/
 playwright-report/
+
+.vercel/
+qa/
+tests/fixtures/box_in_scene.png
+*.pem
+*.key
+*.p12
+*.crt

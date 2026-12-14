@@ -14,9 +14,6 @@
 .camera-capture__split .camera-capture__retake { background: #e5e7e1; color: #20251f; }
 .camera-capture__actions button:disabled { opacity: .65; cursor: wait; }
 .camera-capture button:focus-visible { outline: 3px solid #9a6200; outline-offset: 4px; }
-.camera-capture__results { margin-top: 28px; border-top: 1px solid #ccd1c8; padding-top: 20px; }
-.camera-capture__results h2 { font-size: 18px; margin: 0 0 8px; }
-.camera-capture__results p { font-size: 14px; line-height: 1.5; color: #545c53; margin: 0; }
 
 .camera-capture__stage { position: absolute; inset: 0; }
 .camera-capture__stage video { object-fit: contain; object-position: 50% 50%; transform: none; }

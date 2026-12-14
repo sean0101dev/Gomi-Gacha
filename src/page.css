@@ -1,6 +1,3 @@
-/* Base, layout and page styles. Values come from styles/tokens.css only.
-   Component styles: components/components.css. Camera internals: camera/camera.css
-   (App teammate) — restyled here from the outside, scoped to .capture-page. */
 :root {
   font-family: var(--font-body);
   font-size: var(--text-body);
@@ -23,30 +20,13 @@ button { font: inherit; color: inherit; }
   padding: 0 var(--screen-padding) max(var(--space-8), env(safe-area-inset-bottom));
 }
 
-/* Headings & text */
-.page-header { margin: var(--space-3) 0 var(--space-6); }
-.page-header--compact { margin-bottom: var(--space-4); }
-.eyebrow {
-  display: flex; align-items: center; gap: var(--space-2); margin: 0;
-  font-size: var(--text-eyebrow); font-weight: var(--weight-medium);
-  letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--color-text-muted);
-}
-.eyebrow--leaf::before {
-  content: ""; width: 14px; height: 14px; flex: none; background: var(--color-primary);
-  -webkit-mask: var(--icon-leaf) center / contain no-repeat; mask: var(--icon-leaf) center / contain no-repeat;
-}
+.page-header { margin: var(--space-5) 0 var(--space-6); }
 h1 {
   margin: var(--space-3) 0 var(--space-3);
   font-family: var(--font-display); font-size: var(--text-hero); font-weight: var(--weight-semibold);
   line-height: var(--leading-tight); color: var(--color-text-primary);
 }
-.page-header--compact h1 { margin-bottom: 0; }
 .lead { margin: 0; font-size: var(--text-body); line-height: var(--leading-body); color: var(--color-text-secondary); }
-.section-title, .results-status .results-status__title, .empty-state .empty-state__title {
-  font-family: var(--font-display); font-size: var(--text-section); font-weight: var(--weight-semibold);
-  line-height: var(--leading-tight); color: var(--color-text-primary);
-}
-
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
@@ -61,17 +41,6 @@ h1 {
   transition: background-color var(--duration) var(--ease);
 }
 .button:active { background: var(--color-primary-dark); }
-.button--soft {
-  justify-content: space-between; margin-top: var(--section-gap);
-  background: var(--color-primary-soft); color: var(--color-text-primary);
-}
-.button--soft:active { background: var(--color-surface); }
-.link-button {
-  display: block; margin: var(--space-5) auto 0; padding: var(--space-2) var(--space-3); min-height: var(--tap-min);
-  background: none; border: 0; color: var(--color-text-secondary);
-  font-size: var(--text-link); font-weight: var(--weight-medium); cursor: pointer;
-}
-
 /* Capture page — restyle the camera component from outside */
 .capture-page { --camera-view-ratio: 1; }
 .capture-page .camera-capture__view {
@@ -91,7 +60,7 @@ h1 {
 }
 .capture-page .camera-capture__status {
   min-height: 0; margin: var(--space-3) var(--space-1);
-  font-size: var(--text-small); color: var(--color-text-muted);
+  font-size: var(--text-small); color: var(--color-text-secondary);
 }
 .capture-page .camera-capture__actions button {
   min-height: var(--button-height); border-radius: var(--radius-button);
@@ -99,7 +68,6 @@ h1 {
   font-size: var(--text-button); font-weight: var(--weight-medium);
 }
 .capture-page .camera-capture__actions button:active { background: var(--color-primary-dark); }
-/* Review step: split button — Retake (soft, left) | Scan (primary, right) */
 .capture-page .camera-capture__split { gap: var(--space-2); }
 .capture-page .camera-capture__split .camera-capture__retake { background: var(--color-primary-soft); color: var(--color-text-primary); }
 .capture-page .camera-capture__split .camera-capture__retake:active { background: var(--color-surface); }
@@ -108,16 +76,17 @@ h1 {
 
 .divider {
   display: flex; align-items: center; gap: var(--space-3); margin: var(--space-6) 0;
-  color: var(--color-text-muted); font-size: var(--text-small);
+  color: var(--color-text-secondary); font-size: var(--text-small);
 }
 .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--color-border); }
 
 .upload-button {
   display: flex; align-items: center; gap: var(--space-4); min-height: 72px; padding: var(--space-3) var(--space-4);
-  background: var(--color-surface); border-radius: var(--radius-card); cursor: pointer; color: var(--color-text-primary);
+  background: var(--color-surface); border-radius: var(--radius-container); cursor: pointer; color: var(--color-text-primary);
 }
 .upload-button:focus-within { outline: 2px solid var(--color-focus); outline-offset: 3px; }
-.upload-button.is-busy { opacity: .7; cursor: progress; }
+.upload-button:has(input:disabled) { opacity: .7; cursor: progress; }
+.upload-button > .icon { margin-inline-start: auto; }
 .upload-button__icon {
   flex: none; width: var(--icon-button); height: var(--icon-button); border-radius: var(--radius-icon);
   background: var(--color-surface-alt); position: relative;
@@ -126,50 +95,73 @@ h1 {
   content: ""; position: absolute; inset: 9px; background: var(--color-primary);
   -webkit-mask: var(--icon-image) center / contain no-repeat; mask: var(--icon-image) center / contain no-repeat;
 }
-.upload-button__text { display: flex; flex-direction: column; gap: 2px; flex: 1; }
-.upload-button__text strong { font-size: var(--text-button); font-weight: var(--weight-medium); }
-.upload-button__text span { font-size: var(--text-small); color: var(--color-text-muted); }
 .form-error { margin: var(--space-3) var(--space-1) 0; color: var(--color-danger); font-size: var(--text-small); }
-
-/* Results page */
-.results-status { margin: var(--section-gap) 0 var(--space-4); min-height: 48px; }
-.results-status p { margin: 0; font-size: var(--text-body); line-height: var(--leading-body); color: var(--color-text-secondary); }
-.results-status .results-status__title { margin-bottom: var(--space-1); }
-.results-status__content { animation: state-in 180ms var(--ease); }
-.notice {
-  display: flex; gap: var(--space-2); margin: 0 0 var(--space-4); padding: var(--space-3) var(--space-4);
-  border-radius: var(--radius-button); background: var(--color-surface-alt); border: 1px solid var(--color-border);
-  font-size: var(--text-small); line-height: var(--leading-body); color: var(--color-text-secondary);
-}
-.footnote { margin: var(--space-4) var(--space-1) 0; font-size: var(--text-small); line-height: var(--leading-body); color: var(--color-text-muted); }
-.empty-state {
-  padding: var(--space-6) var(--space-5); text-align: center;
-  background: var(--color-surface); border-radius: var(--radius-container);
-}
-.empty-state p { margin: 0 0 var(--space-2); color: var(--color-text-secondary); line-height: var(--leading-body); }
-.empty-state .button { margin-top: var(--space-4); }
-.empty-state--error .empty-state__title { color: var(--color-danger); }
 
 /* Line icons (masks, tinted with currentColor or a token) */
 :root {
-  --icon-leaf: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19c0-8 5-13 14-14 0 9-5 14-13 14z'/%3E%3Cpath d='M5 19l8-8'/%3E%3C/svg%3E");
   --icon-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='3'/%3E%3Ccircle cx='9' cy='10' r='2'/%3E%3Cpath d='m21 16-5-5-9 9'/%3E%3C/svg%3E");
   --icon-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E");
   --icon-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E");
-  --icon-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 }
 .icon { display: inline-block; flex: none; width: 20px; height: 20px; background: currentColor; }
 .icon--arrow { -webkit-mask: var(--icon-arrow) center / contain no-repeat; mask: var(--icon-arrow) center / contain no-repeat; }
 .icon--back { -webkit-mask: var(--icon-back) center / contain no-repeat; mask: var(--icon-back) center / contain no-repeat; }
 
-.button, .link-button, .upload-button, .icon-button, .lang-toggle button {
-  transition: transform var(--duration) var(--ease), background-color var(--duration) var(--ease);
-  touch-action: manipulation;
-}
-.button:active, .upload-button:active, .link-button:active, .icon-button:active, .lang-toggle button:active { transform: scale(.98); }
-@keyframes state-in { from { opacity: .8; } to { opacity: 1; } }
+
+.card-page .page-header { margin-bottom: var(--space-4); }
+.card-preview { display: grid; place-items: center; aspect-ratio: 4 / 5; background: var(--color-surface); border-radius: var(--radius-container); overflow: hidden; }
+.card-preview img { display: block; width: 100%; height: auto; }
+.card-name { display: grid; gap: var(--space-2); margin: var(--space-5) 0 var(--space-4); font-weight: var(--weight-semibold); }
+.card-name input { min-width: 0; width: 100%; min-height: var(--tap-min); padding: var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-small); background: var(--color-surface-alt); color: inherit; font: inherit; font-size: 16px; }
+.card-actions { display: flex; gap: var(--space-2); }
+.card-actions .button { min-width: 0; text-align: center; text-decoration: none; }
+.button--secondary { background: var(--color-primary-soft); color: var(--color-text-primary); }
+.button--secondary:active { background: var(--color-surface); }
+.button:disabled { opacity: .65; cursor: wait; }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-  .button:active, .upload-button:active, .link-button:active, .icon-button:active, .lang-toggle button:active { transform: none; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* A printed citrus wrapper suspended in its display card. */
+.capture-page .page-header { margin-top: clamp(20px, 5vh, 44px); }
+.capture-page h1 { max-width: 13em; letter-spacing: -.045em; }
+.capture-page .camera-capture__overlay:has(.capture-example) {
+  background: radial-gradient(ellipse at 45% 32%, #e9eedb, #d7ddc9);
+  color: #263e34;
+}
+.capture-example { flex: 0 1 60%; min-height: 52px; width: 100%; display: grid; place-items: center; margin-bottom: 14px; }
+.capture-example__card {
+  height: 95%; max-height: 195px; aspect-ratio: 4 / 5; padding: 5% 4% 7%; position: relative;
+  background: linear-gradient(145deg, #ffd9ba, #fffaf3, #ffebac); border: 1px solid white; border-radius: 5%;
+  transform: rotate(-10deg); box-shadow: 6px 11px 0 -4px #677c662e, 3px 9px 16px #35493233;
+}
+.capture-example__well {
+  height: 100%; display: grid; place-items: center; border: 1px solid #d3b26b;
+  background: radial-gradient(circle, #ffbf78 65%, transparent 66%);
+}
+.capture-example__wrapper {
+  width: 61%; height: 81%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #fcf0cd; background: linear-gradient(99deg, #993e21, #da642c 30%, #dd7136 72%, #ac4325);
+  border-block: 5px double #e9ad74; transform: rotate(18deg); box-shadow: 5px 6px 4px #13282080;
+}
+.capture-example__wrapper i {
+  width: 62%; aspect-ratio: 1; border: 3px double #ffdb93; border-radius: 50%;
+  background: repeating-conic-gradient(from 5deg, #f5ac55 0deg 39deg, #ffe0a2 40deg 45deg);
+}
+.capture-example__wrapper b { margin-top: 5%; font: bold clamp(8px, 2.4vw, 13px) Georgia, serif; letter-spacing: .08em; }
+.capture-page .camera-capture__overlay:has(.capture-example) p { color: #213c32; margin-bottom: 4px; }
+.capture-page .camera-capture__actions { margin-top: 12px; }
+
+.album-link {
+  display: block;
+  margin: 4px 0 0 auto;
+  padding: 8px 0 8px 12px;
+  min-height: var(--tap-min);
+  border: 0;
+  background: none;
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
 }

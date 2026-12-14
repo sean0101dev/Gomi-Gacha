@@ -1,5 +1,5 @@
 {
-  "name": "binsense-camera",
+  "name": "gomi-gacha",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -12,6 +12,7 @@
     "test:browser": "playwright test"
   },
   "dependencies": {
+    "onnxruntime-web": "^1.31.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

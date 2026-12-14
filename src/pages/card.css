@@ -1,0 +1,26 @@
+.card-page .floating-preview {
+  margin-inline: auto;
+  width: min(91%, 342px);
+  overflow: visible;
+  background: transparent;
+}
+.card-tilt-hint {
+  text-align: center;
+  margin: 24px 0 12px;
+  font-size: var(--text-small);
+  color: var(--color-text-secondary);
+}
+.card-collect {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-tilt-hint { display: none; }
+}
+
+.card-check {
+  font-size: var(--text-small);
+  margin: 0;
+  line-height: 1.45;
+}

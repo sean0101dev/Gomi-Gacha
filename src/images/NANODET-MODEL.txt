@@ -1,0 +1,6 @@
+NanoDet-m-plus-1.5x_416 COCO object detector, unmodified ONNX export.
+Original project: https://github.com/RangiLyu/nanodet
+Model export: https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_nanodet
+Download: https://huggingface.co/opencv/object_detection_nanodet/resolve/main/object_detection_nanodet_2022nov.onnx
+License: Apache License 2.0; see NANODET-LICENSE.txt.
+SHA-256: 4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186

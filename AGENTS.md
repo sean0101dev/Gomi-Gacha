@@ -4,7 +4,7 @@ Before development or review, read the shared engineering handbook at `/Users/se
 
 ## Project
 
-Gomi Gacha is a four-person team project. The repository is initialized for collaboration and has no application stack yet.
+Gomi Gacha is a mobile-first web app that turns photographs of favorite packaging into shareable collection cards. See `docs/PRD.md` for product scope and `ARCH.md` for architecture.
 
 ## Commands
 

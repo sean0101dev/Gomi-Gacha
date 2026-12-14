@@ -5,19 +5,30 @@ import './camera.css';
 
 /** Default button/status copy; hosts can override any key via the `labels` prop (e.g. for Japanese). */
 export const DEFAULT_CAMERA_LABELS = Object.freeze({
+  region: 'Camera capture',
+  view: 'Live camera view',
+  guide: 'Square crop guide',
+  preview: 'Captured photo',
+  open: 'Open camera',
+  retry: 'Try camera again',
+  cancel: 'Cancel',
+  idleTitle: 'Frame one piece of packaging',
+  idleHint: 'Leave a little room around its edges.',
+  waiting: 'Waiting for camera…',
+  permission: 'Allow camera access when your browser asks.',
+  unavailable: 'Camera unavailable',
+  fit: 'Fit the packaging inside the square.',
   takePhoto: 'Take photo',
   takingPhoto: 'Taking photo…',
   retake: 'Retake',
-  scan: 'Scan',
-  reviewStatus: 'Check your photo. Retake it if needed, or tap Scan to identify the items.',
+  confirm: 'Make a card',
+  reviewStatus: 'Keep this photo or retake it.',
   liveBadge: 'Live view',
   capturedBadge: 'Captured photo',
 });
 
-/** onCapture receives { blob, width, height, capturedAt } as soon as a photo is taken; no recognition is performed here.
- * onScan (optional) receives the same object only when the user confirms the photo with Scan — send it for recognition there.
- * onReset lets the host clear results and cancel any future recognition request (also called by Retake). */
-export function CameraCapture({ onCapture, onReset, onScan, renderResults, captureOptions, labels, idleHint, hideResults = false }) {
+/** onCapture receives the frozen JPEG. onConfirm receives the same JPEG after the user accepts it. */
+export function CameraCapture({ onCapture, onReset, onConfirm, captureOptions, labels }) {
   const text = { ...DEFAULT_CAMERA_LABELS, ...labels };
   const [phase, setPhase] = useState('idle');
   const [message, setMessage] = useState('');
@@ -46,7 +57,7 @@ export function CameraCapture({ onCapture, onReset, onScan, renderResults, captu
   const generation = useRef(0);
   const busy = useRef(false);
   const mounted = useRef(false);
-  const scanned = useRef(false);
+  const confirmed = useRef(false);
 
   const release = useCallback(() => {
     generation.current += 1;
@@ -138,7 +149,7 @@ export function CameraCapture({ onCapture, onReset, onScan, renderResults, captu
       if (preview.current) URL.revokeObjectURL(preview.current);
       preview.current = url;
       setPhoto({ ...captured, url });
-      scanned.current = false;
+      confirmed.current = false;
       release();
       setPhase('captured');
       // Consumer errors must not turn a valid photo into a camera failure.
@@ -153,11 +164,11 @@ export function CameraCapture({ onCapture, onReset, onScan, renderResults, captu
     }
   }
 
-  function confirmScan() {
-    if (!photo || scanned.current) return;
-    scanned.current = true;
+  function confirmPhoto() {
+    if (!photo || confirmed.current) return;
+    confirmed.current = true;
     const { blob, width, height, capturedAt } = photo;
-    onScan?.({ blob, width, height, capturedAt });
+    onConfirm?.({ blob, width, height, capturedAt });
   }
 
   function reset() {
@@ -171,44 +182,44 @@ export function CameraCapture({ onCapture, onReset, onScan, renderResults, captu
 
   const pending = phase === 'requesting';
   const frozen = phase === 'captured';
-  return <section className="camera-capture" aria-label="Camera capture">
+  return <section className="camera-capture" aria-label={text.region}>
     <div className="camera-capture__view">
       <div className="camera-capture__stage">
       <video ref={video} muted playsInline autoPlay hidden={frozen}
-        aria-label="Live camera view" onLoadedData={() => {
+        aria-label={text.view} onLoadedData={() => {
           if (stream.current && video.current?.readyState >= 2 && video.current.videoWidth > 0) {
             updateGuide();
             setPhase(current => current === 'requesting' ? 'live' : current);
           }
         }} />
       {!frozen && guide && ['live', 'capturing'].includes(phase) && <div ref={guideElement}
-        className="camera-capture__guide" aria-label="Square crop guide" role="img"
+        className="camera-capture__guide" aria-label={text.guide} role="img"
         style={{ left: guide.x, top: guide.y, width: guide.width, height: guide.height }} />}
       </div>
-      {frozen && <img src={photo.url} alt="Captured items for this scan" />}
+      {frozen && <img src={photo.url} alt={text.preview} />}
       {['idle', 'error', 'requesting'].includes(phase) && <div className="camera-capture__overlay">
-        <svg className="camera-capture__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+        {phase === 'idle' ? <div className="capture-example" aria-hidden="true">
+          <div className="capture-example__card">
+            <div className="capture-example__well"><div className="capture-example__wrapper"><i /><b>CITRUS</b></div></div>
+          </div>
+        </div> : <svg className="camera-capture__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
           <path d="M17 13l3-5h8l3 5h7a4 4 0 014 4v20a4 4 0 01-4 4H10a4 4 0 01-4-4V17a4 4 0 014-4z" />
           <circle cx="24" cy="27" r="8" />
           <path d="M34 19h2" />
-        </svg>
-        <p>{pending ? 'Waiting for camera…' : phase === 'error' ? 'Camera unavailable' : 'Ready when you are'}</p>
-        <span>{pending ? 'Allow camera access when your browser asks.' : (idleHint ?? 'Your photo stays on this device in this prototype.')}</span>
+        </svg>}
+        <p>{pending ? text.waiting : phase === 'error' ? text.unavailable : text.idleTitle}</p>
+        <span>{pending ? text.permission : text.idleHint}</span>
       </div>}
       {(phase === 'live' || frozen) && <span className="camera-capture__badge">{frozen ? text.capturedBadge : text.liveBadge}</span>}
     </div>
     <p className="camera-capture__status" role="status" aria-live="polite">
-      {message || (frozen ? (onScan ? text.reviewStatus : 'Photo captured. Recognition is not connected yet.') : phase === 'live' ? 'Fit one or more whole items inside the square, with a little space around them.' : phase === 'capturing' ? 'Capturing photo…' : pending ? 'Waiting for permission or a live camera frame.' : hideResults ? '' : 'Open the camera to begin.')}
+      {message || (frozen ? text.reviewStatus : phase === 'live' ? text.fit : '')}
     </p>
     <div className="camera-capture__actions">
       {frozen ? <div className="camera-capture__split">
           <button type="button" className="camera-capture__retake" onClick={reset}>{text.retake}</button>
-          {onScan && <button type="button" className="camera-capture__scan" onClick={confirmScan}>{text.scan}</button>}
-        </div> : pending ? <button onClick={() => { release(); setPhase('idle'); }}>Cancel</button> : phase === 'live' || phase === 'capturing' ? <button onClick={takePhoto} disabled={phase !== 'live' || !guide}>{phase === 'capturing' ? text.takingPhoto : text.takePhoto}</button> : <button onClick={openCamera}>{phase === 'error' ? 'Try camera again' : 'Open camera'}</button>}
+          {onConfirm && <button type="button" className="camera-capture__confirm" onClick={confirmPhoto}>{text.confirm}</button>}
+        </div> : pending ? <button onClick={() => { release(); setPhase('idle'); }}>{text.cancel}</button> : phase === 'live' || phase === 'capturing' ? <button onClick={takePhoto} disabled={phase !== 'live' || !guide}>{phase === 'capturing' ? text.takingPhoto : text.takePhoto}</button> : <button onClick={openCamera}>{phase === 'error' ? text.retry : text.open}</button>}
     </div>
-    {!hideResults && <section className="camera-capture__results" aria-label="Results">
-      <h2>Results</h2>
-      {frozen && renderResults ? renderResults(photo) : <p>{frozen ? 'This photo is ready for a future identification service. No items have been identified.' : 'Capture a photo to prepare a scan.'}</p>}
-    </section>}
   </section>;
 }

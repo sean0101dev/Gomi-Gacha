@@ -1,0 +1,14 @@
+.subject-modes { display: flex; gap: 4px; padding: 4px; background: var(--color-surface); border-radius: var(--radius-button); }
+.subject-modes button, .subject-edit button { background: transparent; border: 0; cursor: pointer; min-height: 44px; font-size: 14px; font-weight: 600; }
+.subject-modes button { flex: 1; padding: 4px; border-radius: var(--radius-small); }
+.subject-modes button[aria-pressed=true] { background: var(--color-text-primary); color: var(--color-background); }
+.subject-hint { margin: 12px 0; line-height: 1.45; min-height: 2.9em; color: var(--color-text-secondary); }
+.subject-mat { display: grid; min-height: 120px; place-items: center; border-radius: var(--radius-container); overflow: hidden; background: var(--color-photo-bg); }
+.subject-photo { position: relative; display: block; padding: 0; border: 0; background: none; max-width: 100%; touch-action: manipulation; cursor: crosshair; }
+.subject-photo:focus-visible { outline-offset: -4px; }
+.subject-photo img { display: block; max-width: 100%; max-height: 48svh; width: auto; height: auto; user-select: none; }
+.subject-photo canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.subject-edit { display: flex; align-items: center; justify-content: space-between; font-size: 13px; }
+.subject-edit button { text-decoration: underline; }
+.subject-confirm { margin-top: 16px; }
+.subject-confirm:disabled { cursor: default; opacity: .5; }

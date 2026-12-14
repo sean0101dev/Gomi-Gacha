@@ -1,0 +1,12 @@
+qa/
+tests/
+test-results/
+playwright-report/
+.certs/
+.env*
+*.pem
+*.key
+*.p12
+*.crt
+dist/
+node_modules/

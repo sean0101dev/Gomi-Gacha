@@ -9,7 +9,7 @@ mkdirSync(dir, { recursive: true, mode: 0o700 });
 const path = name => new URL(name, dir).pathname;
 const openssl = args => execFileSync('openssl', args, { stdio: 'pipe' });
 if (!existsSync(path('root.key'))) {
-  openssl(['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', path('root.key'), '-out', path('root.crt'), '-days', '7', '-subj', '/CN=BinSense local development', '-addext', 'basicConstraints=critical,CA:TRUE', '-addext', 'keyUsage=critical,keyCertSign,cRLSign']);
+  openssl(['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', path('root.key'), '-out', path('root.crt'), '-days', '7', '-subj', '/CN=Gomi Gacha local development', '-addext', 'basicConstraints=critical,CA:TRUE', '-addext', 'keyUsage=critical,keyCertSign,cRLSign']);
 }
 writeFileSync(path('server.ext'), `subjectAltName=DNS:localhost,IP:127.0.0.1${addresses.map(ip => `,IP:${ip}`).join('')}\nbasicConstraints=critical,CA:FALSE\nkeyUsage=critical,digitalSignature,keyEncipherment\nextendedKeyUsage=serverAuth\n`);
 openssl(['req', '-new', '-newkey', 'rsa:2048', '-nodes', '-keyout', path('server.key'), '-out', path('server.csr'), '-subj', '/CN=localhost']);
@@ -21,4 +21,4 @@ await server.listen();
 server.printUrls();
 console.log(`On iPhone, install and trust ONLY the public certificate: ${path('root.crt')}`);
 console.log('Transfer root.crt using AirDrop from Finder. Never transfer root.key or server.key.');
-console.log('After testing, remove the BinSense certificate profile from your phone. Certificates expire after 7 days.');
+console.log('After testing, remove the Gomi Gacha certificate profile from your phone. Certificates expire after 7 days.');

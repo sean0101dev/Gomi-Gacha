@@ -1,34 +1,31 @@
 import { test, expect } from '@playwright/test';
 
-test('mobile viewport captures an actual synthetic video frame and can retake', async ({ page }) => {
-  const errors = [];
-  page.on('pageerror', error => errors.push(error.message));
+test('one shutter press uses the guide crop, releases the stream and opens a card', async ({ page }) => {
+  await page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = async () => {
+      const canvas = document.createElement('canvas');
+      canvas.width = 640;
+      canvas.height = 480;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#345962';
+      ctx.fillRect(0, 0, 640, 480);
+      ctx.fillStyle = '#f48e30';
+      ctx.fillRect(220, 102, 200, 276);
+      ctx.fillStyle = '#281914';
+      ctx.font = 'bold 60px sans-serif';
+      ctx.fillText('ZOOM', 225, 250);
+      window.cameraTracks = canvas.captureStream(10).getTracks();
+      return new MediaStream(window.cameraTracks);
+    };
+  });
   await page.goto('/');
   await page.getByRole('button', { name: 'Open camera', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Take photo', exact: true })).toBeVisible();
-  await page.waitForTimeout(300);
-  await page.getByRole('button', { name: 'Take photo', exact: true }).click();
-  const photo = page.getByAltText('Captured items for this scan');
-  await expect(photo).toBeVisible();
-  const first = await photo.getAttribute('src');
-  const captured = await photo.evaluate(async img => {
-    await img.decode();
-    const blob = await fetch(img.src).then(r => r.blob());
-    return { width: img.naturalWidth, height: img.naturalHeight, size: blob.size, type: blob.type };
-  });
-  expect(captured).toMatchObject({ height: captured.width, type: 'image/jpeg' });
-  expect(captured.width).toBeGreaterThanOrEqual(383);
-  expect(captured.width).toBeLessThanOrEqual(384);
-  expect(captured.size).toBeGreaterThan(0);
-  await page.waitForTimeout(300);
-  expect(await photo.getAttribute('src')).toBe(first);
-  expect(await page.locator('video').last().evaluate(video => video.srcObject)).toBeNull();
-  await expect(page.getByText('Check your photo. Retake it if needed, or tap Scan to identify the items.')).toBeVisible();
-  await page.screenshot({ path: '/private/tmp/binsense-camera-captured.png', fullPage: true });
-  await page.getByRole('button', { name: 'Retake' }).click();
-  await page.getByRole('button', { name: 'Take photo', exact: true }).click();
-  await expect(photo).toBeVisible();
-  expect(await photo.getAttribute('src')).not.toBe(first);
+  const shutter = page.getByRole('button', { name: 'Take photo', exact: true });
+  await expect(shutter).toBeEnabled();
+  await shutter.click();
+  await expect(page.locator('.floating-stage[data-ready="true"]')).toBeVisible();
+  await expect(page.locator('main')).toHaveAttribute('data-method', 'auto');
+  await expect(page.getByRole('link', { name: 'Save PNG' })).toBeVisible();
+  expect(await page.evaluate(() => window.cameraTracks.map(track => track.readyState))).toEqual(['ended']);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-  expect(errors).toEqual([]);
 });

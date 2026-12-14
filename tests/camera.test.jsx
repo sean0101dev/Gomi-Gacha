@@ -42,13 +42,13 @@ describe('capture flow', () => {
     expect(screen.queryByText('Take photo')).toBeNull();
     ready();
     fireEvent.click(screen.getByText('Take photo'));
-    await screen.findByAltText('Captured items for this scan');
+    await screen.findByAltText('Captured photo');
     expect(draw).toHaveBeenCalledWith(screen.getByLabelText('Live camera view'), 528, 108, 864, 864, 0, 0, 864, 864);
     expect(onCapture).toHaveBeenCalledTimes(1);
     expect(onCapture.mock.calls[0][0]).toMatchObject({ width: 864, height: 864 });
     expect(onCapture.mock.calls[0][0].blob.size).toBeGreaterThan(0);
     expect(stop).toHaveBeenCalled();
-    expect(screen.getByText(/Recognition is not connected yet/)).toBeTruthy();
+    expect(screen.getByText(/Keep this photo or retake it/)).toBeTruthy();
     expect(screen.queryByLabelText('Square crop guide')).toBeNull();
     expect(URL.createObjectURL).toHaveBeenCalledWith(onCapture.mock.calls[0][0].blob);
     fireEvent.click(screen.getByText('Retake'));
@@ -58,25 +58,25 @@ describe('capture flow', () => {
     expect(screen.getByText('Take photo')).toBeTruthy();
     expect(screen.getByLabelText('Square crop guide')).toBeTruthy();
   });
-  it('hands off for recognition only when Scan is tapped, never on Take photo or Retake', async () => {
-    const onScan = vi.fn(), onCapture = vi.fn();
-    render(<CameraCapture onScan={onScan} onCapture={onCapture} labels={{ scan: 'スキャン' }} />);
+  it('hands the JPEG off only after confirmation', async () => {
+    const onConfirm = vi.fn(), onCapture = vi.fn();
+    render(<CameraCapture onConfirm={onConfirm} onCapture={onCapture} labels={{ confirm: 'カードを作る' }} />);
     await open();
     fireEvent.click(screen.getByText('Take photo'));
-    await screen.findByAltText('Captured items for this scan');
+    await screen.findByAltText('Captured photo');
     expect(onCapture).toHaveBeenCalledOnce();
-    expect(onScan).not.toHaveBeenCalled();
-    expect(screen.getByText(/Retake it if needed/)).toBeTruthy();
+    expect(onConfirm).not.toHaveBeenCalled();
+    expect(screen.getByText(/Keep this photo or retake it/)).toBeTruthy();
     fireEvent.click(screen.getByText('Retake'));
     await act(async () => {}); ready();
-    expect(onScan).not.toHaveBeenCalled();
+    expect(onConfirm).not.toHaveBeenCalled();
     fireEvent.click(screen.getByText('Take photo'));
-    await screen.findByAltText('Captured items for this scan');
-    fireEvent.click(screen.getByText('スキャン'));
-    fireEvent.click(screen.getByText('スキャン'));
-    expect(onScan).toHaveBeenCalledOnce();
-    expect(onScan.mock.calls[0][0]).toMatchObject({ width: 864, height: 864 });
-    expect(onScan.mock.calls[0][0].blob).toBe(onCapture.mock.calls[1][0].blob);
+    await screen.findByAltText('Captured photo');
+    fireEvent.click(screen.getByText('カードを作る'));
+    fireEvent.click(screen.getByText('カードを作る'));
+    expect(onConfirm).toHaveBeenCalledOnce();
+    expect(onConfirm.mock.calls[0][0]).toMatchObject({ width: 864, height: 864 });
+    expect(onConfirm.mock.calls[0][0].blob).toBe(onCapture.mock.calls[1][0].blob);
   });
   it('shows permission recovery and allows another request', async () => {
     getUserMedia.mockRejectedValueOnce({ name: 'NotAllowedError' });
